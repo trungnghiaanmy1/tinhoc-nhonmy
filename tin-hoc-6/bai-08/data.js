@@ -1,0 +1,21 @@
+const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
+const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
+const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});
+const L='Phân biệt: vật em cầm, ký hiệu em thấy, điều em hiểu ra.',NHIN='Nhìn kỹ đồ vật đi cùng con số rồi chọn lại.',D='Chính xác! Con số đã cho em biết thêm một điều.';
+const so=(t,o)=>c(t,'<span class="big">39</span> nghĩa là gì?',o,0,NHIN,D);
+const DS=['Đúng','Sai'];
+const H=t=>`<h3 class="muccon">${t}</h3>`,TTDL=['Thông tin','Dữ liệu'];
+const bang=[['Hà Nội','43,8 11,2 73,2 39,0 157,2 200,7 438,6 298,3 248,3 177,1 23,8 65,9'],['Huế','201,0 126,6 34,1 119,2 127,9 134,2 258,7 78,2 216,6 325,9 484,5 560,5'],['Đà Nẵng','78,9 36,1 24,5 89,5 40,9 92,2 216,3 117,1 168,8 308,5 518,6 163,5']];
+const P=[
+{n:'1',t:'Khởi động',b:[canh([['🕊️','Bồ câu đưa thư'],['📮','Gửi bưu điện'],['📧','Gửi bằng máy tính']]),f('Nhận xét','Theo em, việc gửi thư đã thay đổi điều gì?')],chot:['Thư điện tử là cách trao đổi thông tin hiện đại.']},
+{n:'2.1',t:'Thư điện tử và tài khoản',b:[canh([['✍️','Soạn thư'],['📤','Gửi'],['🌐','Máy chủ thư'],['📥','Hộp thư người nhận']]),
+c('Thư bưu điện','Gửi thư qua bưu điện cần gì? (chọn nhiều)',['Địa chỉ người nhận','Phong bì, tem','Mật khẩu','Giấy viết'],[0,1,3],''),
+c('Địa chỉ sai','Địa chỉ thư nào KHÔNG đúng?',['khoa123@gmail.com','minhtuan.gmail.com','nmha@hnmu.edu.vn','thuyk39@yahoo.com'],1,''),
+m('Cấu tạo địa chỉ','Xét địa chỉ haiha1704@gmail.com.',[['Tên đăng nhập','Kí hiệu ngăn cách','Máy chủ thư']],[['haiha1704','Tên đăng nhập'],['@','Kí hiệu ngăn cách'],['gmail.com','Máy chủ thư']],'')],
+chot:['<b>Thư điện tử</b> được gửi và nhận bằng phương tiện điện tử.','Địa chỉ có dạng: tên đăng nhập@địa chỉ máy chủ, mỗi địa chỉ là duy nhất.','Dịch vụ thư: soạn, gửi, nhận, chuyển tiếp, lưu trữ, quản lí thư.']},
+{n:'2.2',t:'Ưu điểm và nhược điểm',b:[canh([['⚡','Gửi rất nhanh'],['📎','Kèm tệp'],['🦠','Virus'],['🗑️','Thư rác']]),m('Phân loại','',[['Ưu điểm','Nhược điểm']],[['Chi phí thấp','Ưu điểm'],['Gửi được cho nhiều người','Ưu điểm'],['Cần có mạng','Nhược điểm'],['Có thể gặp thư lừa đảo','Nhược điểm']],'')],chot:['Ưu: nhanh, rẻ, thuận tiện.','Nhược: cần mạng, có nguy cơ virus, thư rác, thư giả mạo.']},
+{n:'2.3',t:'Thực hành gửi thư',b:[canh([['🔑','Đăng nhập'],['📝','Compose'],['📤','Send'],['🚪','Sign out']]),
+m('Nút lệnh','',[['Compose','Subject','Send','Sign out']],[['Soạn thư mới','Compose'],['Ghi chủ đề','Subject'],['Gửi thư','Send'],['Đăng xuất','Sign out']],''),c('Mật khẩu','Với mật khẩu thư, em nên',['Ghi nhớ và giữ kín','Cho bạn thân biết','Dán lên màn hình'],0,'')],chot:['Đăng nhập → đọc hoặc soạn thư → gửi → đăng xuất.','Trẻ vị thành niên cần phụ huynh đồng ý và hỗ trợ khi tạo tài khoản.']},
+{n:'3',t:'Luyện tập',b:[c('Hạn chế','Hạn chế của thư điện tử là',['Không gửi được cho nhiều người','Gửi rất lâu','Phải phòng tránh virus, thư rác','Chi phí cao'],2,''),c('Thông tin đăng kí','Tạo tài khoản thường KHÔNG cần khai báo',['Họ tên','Ngày sinh','Địa chỉ nhà'],2,''),f('Nhiều tài khoản','Một người có thể mở nhiều tài khoản thư không? Vì sao em nghĩ vậy?')],chot:['Một người có thể có nhiều tài khoản, mỗi địa chỉ là duy nhất.']},
+{n:'4',t:'Vận dụng',b:[canh([['📧','“Bạn trúng thưởng!”'],['🔗','Bấm vào đây'],['⚠️','Người gửi lạ']]),c('Thư lạ','Nhận được thư như trên, em nên',['Không mở liên kết, xoá thư','Bấm xem ngay','Chuyển cho bạn bè'],0,''),f('Viết thư','Viết chủ đề và 2 câu nội dung thư chúc mừng bạn.')],chot:['Cảnh giác với thư lạ và tệp đính kèm.']}];
+hoanThien();

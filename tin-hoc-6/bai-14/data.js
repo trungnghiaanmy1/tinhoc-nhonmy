@@ -1,0 +1,16 @@
+const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
+const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
+const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});
+const L='Phân biệt: vật em cầm, ký hiệu em thấy, điều em hiểu ra.',NHIN='Nhìn kỹ đồ vật đi cùng con số rồi chọn lại.',D='Chính xác! Con số đã cho em biết thêm một điều.';
+const so=(t,o)=>c(t,'<span class="big">39</span> nghĩa là gì?',o,0,NHIN,D);
+const DS=['Đúng','Sai'];
+const H=t=>`<h3 class="muccon">${t}</h3>`,TTDL=['Thông tin','Dữ liệu'];
+const bang=[['Hà Nội','43,8 11,2 73,2 39,0 157,2 200,7 438,6 298,3 248,3 177,1 23,8 65,9'],['Huế','201,0 126,6 34,1 119,2 127,9 134,2 258,7 78,2 216,6 325,9 484,5 560,5'],['Đà Nẵng','78,9 36,1 24,5 89,5 40,9 92,2 216,3 117,1 168,8 308,5 518,6 163,5']];
+const C=(t,q,o,k=1)=>c(t,q,o.split('|'),k>1?[...Array(k).keys()]:0,''),M=(t,q,cols,d)=>m(t,q,[cols.split('|')],d.split(';').map(x=>x.split('=')),''),F=q=>f('Chia sẻ ý kiến',q),K=s=>canh(s.split(';').map(x=>x.split('~'))),S=(n,t,b,g)=>({n,t,b,chot:g.split('|')});
+const P=[S('1','Khởi động',[K('🧠~Sơ đồ;📝~Cảm nghĩ;▦~Danh sách;📔~Sổ'),F('Nhóm em đã có sản phẩm nào và ai phụ trách việc gì?')],'Sổ lưu niệm được ghép từ các sản phẩm đã làm.'),
+S('2.1','Tập hợp nội dung',[K('📄📄📄~Nhiều tệp;📥~Text from File;📔~Một tệp'),C('Ghép tệp','Lệnh ghép nội dung tệp khác vào là','Insert → Object → Text from File|File → Print|Home → Replace')],'Ghép tệp nhanh hơn gõ lại hay chép từng đoạn.'),
+S('2.2','Bổ sung nội dung',[K('👨‍👩‍👧~Thành viên;👩‍🏫~Giáo viên;🎉~Hoạt động;💌~Cảm nghĩ'),C('Đủ phần','Sổ cần những phần nào? (chọn nhiều)','Giới thiệu thành viên|Giáo viên|Hoạt động, sự kiện|Quảng cáo',3),M('Công cụ','','Chèn hình|Chèn bảng|Find and Replace','Thêm ảnh lớp=Chèn hình;Lập danh sách=Chèn bảng;Sửa một từ lặp lại=Find and Replace')],'Dùng định dạng, hình, bảng, tìm và thay thế để hoàn thiện.'),
+S('2.3','Tạo trang bìa',[K('➕~Insert;📕~Cover Page;🖼️~Thay hình'),C('Lệnh','Tạo trang bìa bằng','Insert → Cover Page|Insert → Table|File → New')],'Trang bìa thể hiện nội dung cuốn sổ.'),
+S('3','Hoàn thiện và báo cáo',[M('Điểm chấm','Theo phiếu đánh giá.','4 điểm|3 điểm|2 điểm|1 điểm','Đủ nội dung=4 điểm;Trình bày, định dạng=3 điểm;Hợp tác=2 điểm;Thuyết trình=1 điểm'),f('Giới thiệu','Vì sao nhóm em đưa nội dung này vào sổ?')],'Cả lớp góp ý, thống nhất bản chung.'),
+S('4','Vận dụng',[C('Chia sẻ','Chia sẻ sổ lưu niệm thế nào cho an toàn?','Chỉ gửi cho lớp, thầy cô, phụ huynh|Đăng công khai|Kèm địa chỉ, ngày sinh'),C('Ảnh và AI','Đưa ảnh bạn vào công cụ AI khi','Được bạn và người lớn đồng ý|Lúc nào cũng được|Bạn không biết')],'Tôn trọng thông tin cá nhân của người khác.')];
+hoanThien();

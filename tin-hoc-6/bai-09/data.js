@@ -1,0 +1,23 @@
+const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
+const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
+const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});
+const L='Phân biệt: vật em cầm, ký hiệu em thấy, điều em hiểu ra.',NHIN='Nhìn kỹ đồ vật đi cùng con số rồi chọn lại.',D='Chính xác! Con số đã cho em biết thêm một điều.';
+const so=(t,o)=>c(t,'<span class="big">39</span> nghĩa là gì?',o,0,NHIN,D);
+const DS=['Đúng','Sai'];
+const H=t=>`<h3 class="muccon">${t}</h3>`,TTDL=['Thông tin','Dữ liệu'];
+const bang=[['Hà Nội','43,8 11,2 73,2 39,0 157,2 200,7 438,6 298,3 248,3 177,1 23,8 65,9'],['Huế','201,0 126,6 34,1 119,2 127,9 134,2 258,7 78,2 216,6 325,9 484,5 560,5'],['Đà Nẵng','78,9 36,1 24,5 89,5 40,9 92,2 216,3 117,1 168,8 308,5 518,6 163,5']];
+const P=[
+{n:'1',t:'Khởi động',b:[canh([['🎮','Minh tải trò chơi lạ'],['⚠️','Máy cảnh báo'],['🙈','Minh bỏ qua'],['💻❌','Máy bị treo']]),f('Dự đoán','Vì sao máy của Minh bị hỏng?')],chot:['Cần thận trọng khi tải và cài phần mềm.']},
+{n:'2.1',t:'Tác hại và nguy cơ trên Internet',b:[canh([['🕵️','Lộ thông tin'],['🦠','Mã độc'],['🎣','Lừa đảo'],['📰','Tin sai'],['🎮','Nghiện mạng']]),
+c('Nguy cơ','Dùng Internet có thể gặp gì? (chọn nhiều)',['Bị lộ thông tin cá nhân','Máy nhiễm virus','Bị bắt nạt trên mạng','Máy tính tự cao thêm'],[0,1,2],''),
+c('Phương án sai','Tìm phương án SAI. Khi dùng Internet, em có thể',['Bị lôi kéo vào việc không lành mạnh','Gặp virus','Tin mọi nguồn thông tin trên mạng','Bị lợi dụng'],2,''),
+c('Nên làm','Việc nào được khuyến khích?',['Mở thư người lạ','Tải phần mềm không kiểm duyệt','Liên tục vào mạng xã hội','Tìm tư liệu làm bài'],3,'')],
+chot:['Thông tin cá nhân bị lộ; máy nhiễm virus, mã độc.','Bị lừa đảo, dụ dỗ, bắt nạt; tiếp nhận thông tin sai; nghiện Internet.']},
+{n:'2.2',t:'Quy tắc an toàn',b:[canh([['🛡️','Giữ an toàn'],['🚫🤝','Không gặp gỡ'],['✋','Đừng chấp nhận'],['✅','Kiểm tra'],['🗣️','Nói ra']]),
+m('Tình huống và quy tắc','',[['Giữ an toàn','Không gặp gỡ','Đừng chấp nhận','Kiểm tra độ tin cậy','Hãy nói ra']],[['Người lạ xin địa chỉ nhà','Giữ an toàn'],['Bạn trên mạng rủ đi chơi riêng','Không gặp gỡ'],['Nhận lời mời của tài khoản lạ','Đừng chấp nhận'],['Đọc một tin giật gân','Kiểm tra độ tin cậy'],['Bị đe doạ trên mạng','Hãy nói ra']],'')],chot:['Năm quy tắc: Giữ an toàn – Không gặp gỡ – Đừng chấp nhận – Kiểm tra độ tin cậy – Hãy nói ra.']},
+{n:'2.3',t:'An toàn thông tin',b:[canh([['📖','Minh quên đăng xuất'],['👤','Người khác dùng'],['✉️','Gửi nội dung xấu']]),
+c('Hậu quả','Chuyện gì có thể xảy ra với Minh? (chọn nhiều)',['Bị hiểu lầm','Mất uy tín','Lộ thông tin','Được thưởng'],[0,1,2],''),
+c('Mật khẩu mạnh','Mật khẩu nào mạnh nhất?',['123456','minh2014','Mi#7nh_Qx9!'],2,''),c('Chia sẻ','Bạn quen trên mạng xin ảnh và số điện thoại của bạn em. Em nên',['Không gửi, hỏi người lớn','Gửi ngay','Gửi một nửa'],0,'')],chot:['Cài phần mềm diệt virus, dùng mật khẩu mạnh, đăng xuất khi xong, không mở liên kết lạ.','Thông tin cá nhân, tập thể được pháp luật bảo vệ.']},
+{n:'3',t:'Luyện tập',b:[m('An toàn hay không?','',[['An toàn','Không an toàn']],[['Đăng ảnh thẻ học sinh lên mạng','Không an toàn'],['Đăng xuất ở máy dùng chung','An toàn'],['Hỏi cha mẹ khi gặp tin lạ','An toàn'],['Dùng một mật khẩu cho mọi nơi','Không an toàn']],''),f('Giữ bí mật','Nêu một cách giữ bí mật thông tin cá nhân.')],chot:['Nghĩ kĩ trước khi chia sẻ.']},
+{n:'4',t:'Vận dụng',b:[canh([['📱','Tin nhắn lạ'],['💰','Đòi mã xác nhận']]),c('Mã xác nhận','Có người xin mã xác nhận gửi về điện thoại, em',['Không cung cấp, báo người lớn','Đọc cho họ','Gửi ảnh chụp màn hình'],0,''),f('Quy tắc của em','Viết 2 quy tắc em sẽ thực hiện khi dùng Internet.')],chot:['Khi gặp chuyện trên mạng, hãy nói với người lớn tin cậy.']}];
+hoanThien();

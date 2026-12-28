@@ -24,3 +24,17 @@ H('2.2.2. Câu hỏi SGK trang 15'),f('Ổ đĩa','Quan sát hình, cho biết d
 chot:['Đo dung lượng bằng byte (B) và các bội KB, MB, GB, TB.','1 byte = 8 bit.','1 KB = 1024 B; 1 MB = 1024 KB; 1 GB = 1024 MB; 1 TB = 1024 GB.']},
 {n:'3',t:'Luyện tập',b:[c('Câu 1','Một GB xấp xỉ',['một nghìn byte','một triệu byte','một tỉ byte','một nghìn tỉ byte'],2,'1024 × 1024 × 1024.'),c('Câu 2','Một ảnh khoảng 12 MB. Thẻ nhớ 16 GB chứa được khoảng bao nhiêu ảnh?',['133','1 365','16 384','196 608'],1,'Đổi 16 GB ra MB rồi chia.')],chot:['Muốn ước lượng số tệp: đổi về cùng đơn vị rồi chia. 16 × 1024 = 16 384 MB; 16 384 : 12 ≈ 1 365 ảnh.']},
 {n:'4',t:'Vận dụng',b:[f('1. Máy em dùng','Kiểm tra và ghi lại dung lượng các ổ đĩa của máy em đang dùng.'),f('2. Mã hoá 8–15','Mã hoá các số 8 đến 15 (dãy 0–15) và nêu nhận xét.','1000, 1001, 1010, 1011, 1100, 1101, 1110, 1111: đều 4 bit, bắt đầu bằng 1.'),f('3. AI','Ảnh, giọng nói cần chuyển thành gì để AI xử lí được?','Phải số hoá thành dãy bit.')],chot:['Mọi dữ liệu đưa vào máy tính và AI đều được số hoá thành dãy bit.']}];
+
+P[0].b[0]=canh([["💡", "Đèn bật"], ["🌑", "Đèn tắt"], ["0️⃣1️⃣", "Hai trạng thái"], ["💻❓", "Máy tính hiểu sao?"]]);
+truoc(1,"CAFE","<div class=\"cuon\"><table><tr><th>Kí tự</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr><tr><th>Dãy bit</th><td>01000001</td><td>01000010</td><td>01000011</td><td>01000100</td><td>01000101</td><td>01000110</td></tr></table></div>");
+thay(1,"CAFE",c("Mã hoá chữ","Từ CAB được mã hoá thành dãy bit nào?",["01000011 01000001 01000010", "01000001 01000010 01000011", "01000011 01000010 01000001"],[0],''));
+truoc(1,"Hình trái tim","<div class=\"luoi\"><u></u><u class=\"d\"></u><u class=\"d\"></u><u></u><u></u><u class=\"d\"></u><u class=\"d\"></u><u></u><u class=\"d\"></u><u></u><u></u><u class=\"d\"></u><u class=\"d\"></u><u></u><u></u><u class=\"d\"></u><u class=\"d\"></u><u></u><u></u><u></u><u></u><u></u><u></u><u class=\"d\"></u><u></u><u class=\"d\"></u><u></u><u></u><u></u><u></u><u class=\"d\"></u><u></u><u></u><u class=\"d\"></u><u></u><u></u><u></u><u></u><u class=\"d\"></u><u></u><u></u><u></u><u class=\"d\"></u><u></u><u></u><u class=\"d\"></u><u></u><u></u><u></u><u></u><u class=\"d\"></u><u class=\"d\"></u><u class=\"d\"></u><u class=\"d\"></u><u></u><u></u><u></u><u></u><u></u><u class=\"d\"></u><u class=\"d\"></u><u></u><u></u><u></u></div><p style=\"text-align:center\">Ô tô màu = 1, ô trắng = 0</p>");
+thay(1,"Hình trái tim",c("Mã hoá hình","Dòng đầu tiên của hình trái tim là dãy bit nào?",["01100110", "10011001", "00111100", "11111111"],[0],''));
+thay(2,"Thiết bị nhớ",c("Thiết bị nhớ","Đĩa CD chứa được khoảng bao nhiêu?",["700 MB", "700 KB", "700 GB", "700 TB"],[0],''));
+truoc(2,"Ổ đĩa","<p>💽 C: tổng 109 GB, trống 37,9 GB<br>💽 E: tổng 111 GB, trống 48,2 GB<br>💽 F: tổng 169 GB, trống 153 GB<br>💽 G: tổng 186 GB, trống 27,2 GB</p>");
+thay(2,"Ổ đĩa",c("Ổ đĩa","Ổ nào còn trống nhiều nhất?",["C", "E", "F", "G"],[2],''));
+truoc(2,"Tệp ảnh","<p>🖼️ 0013: 372 KB · 🖼️ 0023: 482 KB · 🖼️ 0039: 1 100 KB · 🖼️ 0041: 846 KB</p>");
+thay(2,"Tệp ảnh",c("Tệp ảnh","Ảnh nào chiếm dung lượng lớn hơn 1 MB?",["0013", "0023", "0039", "0041"],[2],''));
+thay(4,"2. Mã hoá 8–15",c("Mã hoá số","Số 9 trong dãy 0–15 được mã hoá thành",["1001", "1010", "0110", "1100"],[0],''));
+thay(4,"3. AI",c("Dữ liệu cho AI","Ảnh và giọng nói phải chuyển thành gì để máy xử lí?",["Dãy bit", "Giấy in", "Âm thanh to hơn"],[0],''));
+hoanThien();

@@ -16,3 +16,13 @@ chot:['Internet là mạng liên kết các mạng máy tính trên khắp thế
 {n:'2.3',t:'Một số lợi ích của Internet',b:[H('Hoạt động 3'),f('Thói quen','Em thường truy cập Internet để làm gì?'),c('Chọn việc làm','Việc nào làm được với Internet? (chọn nhiều)',['Học ngoại ngữ trực tuyến','Nghe nhạc, xem phim','Chơi đá bóng để nâng cao sức khoẻ','Tìm tài liệu học tập','Gửi thư điện tử'],[0,1,3,4],'Việc nào cần ra sân?')],chot:['Trao đổi thông tin nhanh chóng, hiệu quả.','Học tập và làm việc trực tuyến.','Cung cấp tài liệu phong phú, tiện ích đời sống; vui chơi, giải trí.','Không nên truy cập Internet liên tục nhiều giờ.']},
 {n:'3',t:'Luyện tập',b:[c('Câu 1','Internet là mạng',['Nối hai máy tính','Nối máy tính trong một nước','Nối nhiều mạng máy tính trên phạm vi toàn cầu','Nối máy tính trong một thành phố'],2,'Xem 2.1.'),f('Câu 2','Để máy tính kết nối được Internet cần làm gì?','Đăng kí với nhà cung cấp dịch vụ Internet để được cài đặt, cấp quyền truy cập.')],chot:['Internet có phạm vi toàn cầu.']},
 {n:'4',t:'Vận dụng',b:[f('1. Ví dụ','Lấy ví dụ Internet có lợi cho học tập và giải trí.','Học trực tuyến, nghe nhạc.'),f('2. Phát triển','Vì sao Internet được dùng rộng rãi và ngày càng phát triển?','Nhiều dịch vụ, tiện lợi, dễ tiếp cận.'),f('3. AI','Công cụ AI em biết có cần Internet không? Câu trả lời của AI có luôn đúng không?','Nhiều công cụ cần Internet; cần kiểm chứng và dùng khi người lớn đồng ý.')],chot:['Dùng Internet và AI có chọn lọc, đúng mục đích.']}];
+
+P[0].b[0]=canh([["👩‍💼", "Mẹ An bận việc"], ["✈️", "Cần mua vé máy bay"], ["🏢", "Phòng vé ở xa"], ["💻❓", "Làm cách nào?"]]);
+thay(1,"Câu 1",c("Internet","Internet là gì?",["Mạng liên kết các mạng máy tính toàn cầu", "Một chiếc máy tính lớn", "Một phần mềm vẽ"],[0],''));
+thay(1,"Câu 2",c("Truy cập","Truy cập Internet em làm được gì? (chọn nhiều)",["Tìm kiếm thông tin", "Gửi thư", "Trồng cây thật", "Xem truyền hình"],[0, 1, 3],''));
+thay(1,"Truy cập",c("Kết nối","Muốn dùng Internet ở nhà cần đăng kí với ai?",["Nhà cung cấp dịch vụ Internet", "Bưu điện phát thư giấy", "Cửa hàng sách"],[0],''));
+thay(2,"Câu 2",c("Ẩn danh","Vì sao cần thận trọng với người lạ trên mạng?",["Họ có thể giấu danh tính", "Mạng không có điện", "Vì máy tính nặng"],[0],''));
+thay(3,"Thói quen",c("Dùng đúng mực","Thói quen nào tốt?",["Dùng vừa đủ, đúng mục đích", "Lướt mạng suốt đêm", "Gửi mật khẩu cho bạn mới quen"],[0],''));
+thay(5,"1. Ví dụ",c("Lợi ích","Việc nào là lợi ích cho học tập?",["Học trực tuyến", "Chơi game quên làm bài", "Chia sẻ tin chưa kiểm tra"],[0],''));
+thay(5,"2. Phát triển",c("Phát triển","Vì sao Internet được dùng rộng rãi? (chọn nhiều)",["Nhiều dịch vụ", "Dễ tiếp cận", "Không cần thiết bị nào", "Tiện lợi"],[0, 1, 3],''));
+hoanThien();

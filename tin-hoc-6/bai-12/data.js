@@ -1,0 +1,17 @@
+const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
+const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
+const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});
+const L='Phân biệt: vật em cầm, ký hiệu em thấy, điều em hiểu ra.',NHIN='Nhìn kỹ đồ vật đi cùng con số rồi chọn lại.',D='Chính xác! Con số đã cho em biết thêm một điều.';
+const so=(t,o)=>c(t,'<span class="big">39</span> nghĩa là gì?',o,0,NHIN,D);
+const DS=['Đúng','Sai'];
+const H=t=>`<h3 class="muccon">${t}</h3>`,TTDL=['Thông tin','Dữ liệu'];
+const bang=[['Hà Nội','43,8 11,2 73,2 39,0 157,2 200,7 438,6 298,3 248,3 177,1 23,8 65,9'],['Huế','201,0 126,6 34,1 119,2 127,9 134,2 258,7 78,2 216,6 325,9 484,5 560,5'],['Đà Nẵng','78,9 36,1 24,5 89,5 40,9 92,2 216,3 117,1 168,8 308,5 518,6 163,5']];
+const C=(t,q,o,k=1)=>c(t,q,o.split('|'),k>1?[...Array(k).keys()]:0,''),M=(t,q,cols,d)=>m(t,q,[cols.split('|')],d.split(';').map(x=>x.split('=')),''),F=q=>f('Chia sẻ ý kiến',q),K=s=>canh(s.split(';').map(x=>x.split('~'))),S=(n,t,b,g)=>({n,t,b,chot:g.split('|')});
+const P=[S('1','Khởi động',[K('📜~Danh sách dài;▦~Cùng nội dung dạng bảng'),F('Em chọn cách liệt kê hay bảng cho danh sách lớp? Vì sao?')],'Bảng giúp trình bày gọn, khoa học.'),
+S('2.1','Thông tin dạng bảng',['<div class="kv cuon"><table><tr><th>Trò chơi</th><th>Nam</th><th>Nữ</th><th>Cả lớp</th></tr><tr><th>Kéo co</th><td>19</td><td>16</td><td>35</td></tr><tr><th>Lò cò tiếp sức</th><td>9</td><td>18</td><td>27</td></tr></table></div>',C('Đọc bảng','Cả lớp thích trò nào nhất?','Kéo co|Lò cò tiếp sức'),C('Kích thước','Bảng trên có','4 cột, 3 hàng|3 cột, 4 hàng|2 cột, 2 hàng'),C('Ưu điểm','Bảng giúp em (chọn nhiều)','Tìm kiếm dễ|So sánh nhanh|Tổng hợp thông tin|Tự sửa lỗi chính tả',3)],'Bảng trình bày thông tin cô đọng; dễ tìm kiếm, so sánh, tổng hợp.'),
+S('2.2','Tạo bảng',[K('➕~Insert;▦~Table;🖱️~Kéo chọn ô'),C('Lệnh tạo','Tạo bảng bằng','Insert → Table|Home → Find|File → Print')],'Insert → Table: chọn số cột, số hàng.|Ô có thể chứa văn bản, hình ảnh.'),
+S('2.3','Định dạng bảng',[K('➕~Chèn;❌~Xoá;🔗~Gộp;✂️~Tách'),M('Lệnh','','Merge Cells|Split Cells|Delete Rows|Insert Above','Gộp ô=Merge Cells;Tách ô=Split Cells;Xoá hàng=Delete Rows;Chèn hàng phía trên=Insert Above')],'Dùng thẻ Layout để thêm, xoá, gộp, tách, căn lề ô.'),
+S('2.4','Thực hành danh sách lớp',[K('▦~4 cột 4 hàng;🔗~Gộp 4 ô;👩‍🏫~Giáo viên'),C('Ảnh bạn bè','Khi đưa ảnh bạn vào bảng, em phải','Được bạn đồng ý|Cứ đưa vào|Đăng lên mạng trước')],'Chỉ dùng ảnh khi được đồng ý.'),
+S('3','Luyện tập',[C('Thêm cột','Thêm cột “Tổng số” bên phải cột cuối dùng','Insert Right|Insert Left|Delete Columns')],'Chọn đúng vị trí trước khi chèn.'),
+S('4','Vận dụng',[C('AI lập bảng','AI lập bảng giúp em, cần kiểm tra (chọn nhiều)','Số liệu|Đủ hàng, cột|Màu áo của em',2),f('Thời khoá biểu','Nội dung nào trong sổ lưu niệm nên trình bày dạng bảng?')],'Bảng giúp so sánh, tra cứu.')];
+hoanThien();

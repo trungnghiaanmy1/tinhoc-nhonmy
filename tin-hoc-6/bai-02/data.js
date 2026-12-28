@@ -26,3 +26,15 @@ chot:['Máy tính có đủ bốn thành phần: thiết bị vào (thu nhận),
 {n:'3',t:'Luyện tập',b:[f('Câu 1','Vật mang tin xuất hiện trong hoạt động nào? Bộ nhớ có là vật mang tin không?','Lưu trữ thông tin; bộ nhớ là vật mang tin.'),
 m('Câu 2: Phân loại','',[HD],[['Quan sát đường đi của tàu biển','Thu nhận'],['Ghi chép sự kiện chuyến tham quan','Lưu trữ'],['Chuyển bài văn xuôi thành văn vần','Xử lí'],['Thuyết trình trước lớp','Truyền']],'Em đang làm gì với thông tin?')],chot:['Xác định hoạt động dựa vào việc đang làm với thông tin.']},
 {n:'4',t:'Vận dụng',b:[f('1. Chuyến đi xa','Phân tích các hoạt động xử lí thông tin khi lên kế hoạch cho một chuyến đi xa.','Tìm thời tiết → ghi lại → chọn ngày → báo gia đình.'),f('2. Lợi ích','Liệt kê lợi ích của máy tính trong một lĩnh vực (y tế, giáo dục, âm nhạc…).'),f('3. Trợ lí ảo (AI)','Khi trả lời bằng giọng nói, trợ lí ảo đã thực hiện những hoạt động nào?','Thu nhận, lưu trữ, xử lí, truyền; kết quả cần kiểm tra.')],chot:['Máy tính và AI hỗ trợ xử lí thông tin; con người cần kiểm tra kết quả.']}];
+
+P[0].b[0]=canh([["⚽", "Đặt bóng chấm phạt đền"], ["👀🧤", "Quan sát thủ môn"], ["🧠", "Chọn góc sút"], ["🦵⚽", "Chạy đà, sút"], ["🥅🎉", "Vào!"]]);
+thay(1,"Câu 2",c("Ghi nhớ","Thông tin nào được cầu thủ sử dụng khi đá phạt?",["Vị trí, động tác của thủ môn", "Màu ghế khán đài", "Giá vé xem"],[0],''));
+thay(1,"Câu 3",c("Xử lí","Bộ não tạo ra thông tin mới nào?",["Quyết định góc sút", "Tiếng reo cổ vũ", "Kích thước quả bóng"],[0],''));
+thay(1,"Câu 4",c("Hành động","Thông tin mới chuyển thành thao tác nào?",["Chân sút bóng", "Tai nghe còi", "Mắt nhắm lại"],[0],''));
+thay(1,"Qua đường",c("Qua đường","Khi qua đường, việc nào là XỬ LÍ thông tin?",["Nhìn thấy đèn", "Quyết định đi hay dừng", "Bước chân sang đường", "Nhớ luật giao thông"],[1],''));
+thay(2,"Ví dụ",c("Máy tính giúp ích","Máy tính hơn con người khi xử lí thông tin ở đâu? (chọn nhiều)",["Tính nhanh, chính xác", "Lưu trữ rất nhiều", "Tự biết buồn vui", "Làm việc bền bỉ"],[0, 1, 3],''));
+thay(3,"Câu 1",c("Vật mang tin","Bộ nhớ máy tính là vật mang tin dùng trong hoạt động nào?",["Lưu trữ", "Thu nhận", "Truyền", "Không hoạt động nào"],[0],''));
+thay(4,"2. Lợi ích",c("Trong y tế","Máy tính giúp bác sĩ việc gì? (chọn nhiều)",["Lưu hồ sơ bệnh án", "Phân tích ảnh chụp", "Ăn thay bệnh nhân", "Đặt lịch khám"],[0, 1, 3],''));
+thay(4,"3. Trợ lí ảo (AI)",c("Trợ lí ảo","Trợ lí ảo nghe em hỏi là hoạt động nào?",["Thu nhận", "Lưu trữ", "Xử lí", "Truyền"],[0],''));
+truoc(2,'Ghép thành phần',canh([['⌨️','Bàn phím'],['💾','Ổ nhớ'],['🧠','Chip'],['🖥️','Màn hình']]));
+hoanThien();

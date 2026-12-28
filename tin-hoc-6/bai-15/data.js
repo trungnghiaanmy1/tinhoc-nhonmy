@@ -1,0 +1,15 @@
+const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
+const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
+const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});
+const L='Phân biệt: vật em cầm, ký hiệu em thấy, điều em hiểu ra.',NHIN='Nhìn kỹ đồ vật đi cùng con số rồi chọn lại.',D='Chính xác! Con số đã cho em biết thêm một điều.';
+const so=(t,o)=>c(t,'<span class="big">39</span> nghĩa là gì?',o,0,NHIN,D);
+const DS=['Đúng','Sai'];
+const H=t=>`<h3 class="muccon">${t}</h3>`,TTDL=['Thông tin','Dữ liệu'];
+const bang=[['Hà Nội','43,8 11,2 73,2 39,0 157,2 200,7 438,6 298,3 248,3 177,1 23,8 65,9'],['Huế','201,0 126,6 34,1 119,2 127,9 134,2 258,7 78,2 216,6 325,9 484,5 560,5'],['Đà Nẵng','78,9 36,1 24,5 89,5 40,9 92,2 216,3 117,1 168,8 308,5 518,6 163,5']];
+const C=(t,q,o,k=1)=>c(t,q,o.split('|'),k>1?[...Array(k).keys()]:0,''),M=(t,q,cols,d)=>m(t,q,[cols.split('|')],d.split(';').map(x=>x.split('=')),''),F=q=>f('Chia sẻ ý kiến',q),K=s=>canh(s.split(';').map(x=>x.split('~'))),S=(n,t,b,g)=>({n,t,b,chot:g.split('|')});
+const P=[S('1','Khởi động',[K('🍋~Chanh;🍬~Đường;💧~Nước;🧊~Đá'),M('Pha nước chanh','Xếp đúng thứ tự.','Bước 1|Bước 2|Bước 3|Bước 4','Lấy 200 ml nước=Bước 1;Cho đường, khuấy tan=Bước 2;Vắt chanh, khuấy=Bước 3;Thêm đá=Bước 4'),F('Nếu cho đá trước rồi mới cho đường thì sao?')],'Làm đúng trình tự mới được kết quả mong muốn.'),
+S('2.1','Thuật toán',[K('📥~Đầu vào;⚙️~Các bước;📤~Đầu ra'),C('Khái niệm','Thuật toán là','Dãy chỉ dẫn rõ ràng, có trình tự để giải quyết nhiệm vụ|Một kết quả bất kì|Dãy dữ liệu đầu vào'),M('Pha chanh','','Đầu vào|Đầu ra','Chanh=Đầu vào;Đường=Đầu vào;Ly nước chanh=Đầu ra'),C('Ước chung lớn nhất','Thuật toán tìm ƯCLN của a, b có đầu vào là','Hai số a, b|ƯCLN|Phép chia')],'Thuật toán là dãy chỉ dẫn rõ ràng, có trình tự.|Đầu vào: dữ liệu ban đầu; đầu ra: kết quả.'),
+S('2.2','Mô tả thuật toán',[K('⬭~Bắt đầu, kết thúc;▱~Vào, ra;▭~Xử lí;➡️~Thứ tự'),M('Hình khối','','Bắt đầu/Kết thúc|Vào/Ra|Xử lí|Thứ tự bước','Hình elip=Bắt đầu/Kết thúc;Hình bình hành=Vào/Ra;Hình chữ nhật=Xử lí;Mũi tên=Thứ tự bước'),C('Câu sai','Câu nào SAI?','Mũi tên chỉ để trang trí|Mũi tên cho biết hướng đi|Mũi tên chỉ bước tiếp theo')],'Hai cách mô tả: liệt kê bằng ngôn ngữ tự nhiên và sơ đồ khối.'),
+S('3','Luyện tập',[M('Tính trung bình cộng a, b','','Bước 1|Bước 2|Bước 3|Bước 4','Nhập a, b=Bước 1;Tổng ← a + b=Bước 2;TBC ← Tổng : 2=Bước 3;Thông báo TBC=Bước 4')],'Nhập đầu vào → xử lí → trả đầu ra.'),
+S('4','Vận dụng',[C('Chạy thử','Điểm Toán 8, Văn 7, Anh 9. Điểm trung bình là','8|7|9'),f('Kiểm tra AI','Nhờ AI viết các bước giải, em kiểm tra thế nào?')],'Kiểm tra thuật toán bằng cách chạy thử với số cụ thể.')];
+hoanThien();

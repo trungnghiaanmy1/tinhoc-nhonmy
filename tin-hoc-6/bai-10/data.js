@@ -1,0 +1,16 @@
+const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
+const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
+const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});
+const L='Phân biệt: vật em cầm, ký hiệu em thấy, điều em hiểu ra.',NHIN='Nhìn kỹ đồ vật đi cùng con số rồi chọn lại.',D='Chính xác! Con số đã cho em biết thêm một điều.';
+const so=(t,o)=>c(t,'<span class="big">39</span> nghĩa là gì?',o,0,NHIN,D);
+const DS=['Đúng','Sai'];
+const H=t=>`<h3 class="muccon">${t}</h3>`,TTDL=['Thông tin','Dữ liệu'];
+const bang=[['Hà Nội','43,8 11,2 73,2 39,0 157,2 200,7 438,6 298,3 248,3 177,1 23,8 65,9'],['Huế','201,0 126,6 34,1 119,2 127,9 134,2 258,7 78,2 216,6 325,9 484,5 560,5'],['Đà Nẵng','78,9 36,1 24,5 89,5 40,9 92,2 216,3 117,1 168,8 308,5 518,6 163,5']];
+const C=(t,q,o,k=1)=>c(t,q,o.split('|'),k>1?[...Array(k).keys()]:0,''),M=(t,q,cols,d)=>m(t,q,[cols.split('|')],d.split(';').map(x=>x.split('=')),''),F=q=>f('Chia sẻ ý kiến',q),K=s=>canh(s.split(';').map(x=>x.split('~'))),S=(n,t,b,g)=>({n,t,b,chot:g.split('|')});
+const P=[S('1','Khởi động',[K('👵~50 tuổi;📔~Mở sổ lưu niệm;🥹~Xúc động'),F('Sổ lưu niệm của lớp nên có những gì để sau này em thấy xúc động?')],'Cần sắp xếp thông tin rõ ràng.'),
+S('2.1','Sơ đồ tư duy',[K('⭕~Chủ đề chính;🌿~Nhánh;🖼️~Từ khoá, hình'),C('Khái niệm','Sơ đồ tư duy trình bày thông tin bằng gì? (chọn nhiều)','Văn bản|Hình ảnh|Đường nối|Mùi hương',3),C('Lợi ích','Vì sao sơ đồ tư duy dễ nhớ?','Tận dụng khả năng ghi nhận hình ảnh của não|Vì viết thật dài|Vì chỉ dùng một màu')],'Sơ đồ tư duy trình bày thông tin trực quan bằng văn bản, hình ảnh và đường nối.|Giúp ghi nhớ, tổng hợp, phân tích vấn đề.'),
+S('2.2','Cách tạo sơ đồ tư duy',[K('✏️~Giấy, bút màu;🎯~Viết ở giữa;🌿~Vẽ nhánh'),M('Thứ tự vẽ','','Bước 1|Bước 2|Bước 3','Viết chủ đề chính ở giữa=Bước 1;Vẽ các chủ đề nhánh=Bước 2;Thêm ý chi tiết=Bước 3'),C('Vẽ tay','Ưu điểm của vẽ tay là gì?','Làm ở đâu cũng được, thể hiện phong cách riêng|Dễ sắp xếp, thêm bớt|Dễ đưa vào bài trình chiếu|Dễ gửi đi xa')],'Chủ đề chính ở giữa → chủ đề nhánh → ý chi tiết bằng từ khoá, hình ảnh.'),
+S('2.3','Thực hành bằng phần mềm',[K('💻~Mở phần mềm;📄~New;➕~Subtopic;💾~Save'),M('Nút lệnh','','New|Subtopic|Save','Tạo sơ đồ mới=New;Thêm chủ đề con=Subtopic;Lưu sơ đồ=Save')],'Phần mềm giúp tạo nhanh, dễ sửa, dễ chia sẻ.'),
+S('3','Luyện tập',[C('Nhánh an toàn','Sơ đồ “An toàn thông tin” gồm những nhánh nào? (chọn nhiều)','Nguy cơ|Quy tắc an toàn|Cách bảo vệ tài khoản|Món ăn',3),C('Chủ đề chính','Chủ đề chính nên đặt ở đâu?','Ở giữa|Góc dưới|Ngoài trang')],'Xác định chủ đề trước khi thêm nhánh.'),
+S('4','Vận dụng',[C('AI gợi ý','AI gợi ý các nhánh, em nên','Xem lại, chọn lọc ý đúng và phù hợp|Chép hết|Bỏ hết không đọc'),f('Ôn tập','Em sẽ vẽ sơ đồ tư duy cho môn nào? Nêu 3 nhánh.')],'Sơ đồ tư duy giúp ôn tập hiệu quả.')];
+hoanThien();

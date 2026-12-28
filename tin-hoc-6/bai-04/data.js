@@ -18,3 +18,16 @@ H('2.2.2. Kết nối không dây'),f('Cách kết nối','Kể một số cách
 chot:['<b>Thiết bị đầu cuối</b>: máy tính, điện thoại, máy in, máy ảnh…','<b>Thiết bị kết nối</b>: đường truyền dữ liệu, bộ chia, bộ chuyển mạch, bộ định tuyến…','<b>Phần mềm mạng</b>: ứng dụng truyền thông và phần mềm điều khiển truyền dữ liệu.','Kết nối không dây cho phép di chuyển mà vẫn giữ kết nối.']},
 {n:'3',t:'Luyện tập',b:[c('Câu 1','Máy tính kết nối với nhau để: (chọn nhiều)',['Chia sẻ thiết bị','Tiết kiệm điện','Trao đổi dữ liệu','Thuận lợi sửa chữa'],[0,2],'Xem lại 2.1.'),c('Câu 2','Thiết bị nào ở Hình 2.2 có kết nối không dây? (chọn nhiều)',['Máy tính để bàn','Máy tính xách tay','Điện thoại di động','Bộ định tuyến (trong hình)'],[1,2],'Quan sát Hình 2.2.')],chot:['Máy tính kết nối để trao đổi dữ liệu và dùng chung thiết bị.']},
 {n:'4',t:'Vận dụng',b:[f('1. Thư viện','Nêu hai cách khác để nối 5 máy tính thư viện thành một mạng.','Hình sao (qua bộ chuyển mạch), đường thẳng.'),f('2. Ở nhà','Điện thoại của bố, mẹ và máy tính xách tay cùng vào Internet có tạo thành mạng không? Chỉ ra thiết bị đầu cuối, thiết bị kết nối.','Có. Đầu cuối: điện thoại, máy tính; kết nối: bộ định tuyến không dây.'),f('3. AI','Trợ lí ảo có hoạt động được khi mất mạng không? Vì sao?','Nhiều trợ lí ảo cần mạng để gửi câu hỏi và nhận kết quả.')],chot:['Mạng máy tính có quanh ta và là nền tảng cho nhiều dịch vụ, kể cả AI.']}];
+
+P[0].b[0]=canh([["🛣️", "Làm đường mới"], ["🚚", "Xe qua lại"], ["🏪", "Chợ, cửa hàng mọc lên"], ["🏘️", "Phố xá đông vui"]]);
+thay(1,"Câu 1 và 2",c("Mạng lưới","Đâu là mạng lưới quanh ta? (chọn nhiều)",["Đường sắt", "Đường ống nước", "Lưới điện", "Một chiếc ghế"],[0, 1, 2],''));
+truoc(1,"Chia sẻ",canh([["💻", "Máy bạn An"], ["🔗", "Kết nối"], ["🖨️", "Máy in chung"], ["💻", "Máy bạn Bình"]]));
+thay(1,"Chia sẻ",c("Chia sẻ","Mạng máy tính chia sẻ được gì? (chọn nhiều)",["Dữ liệu", "Máy in", "Bánh mì", "Tệp ảnh"],[0, 1, 3],''));
+thay(1,"Lợi ích",c("Lợi ích","Việc nào nhờ có mạng máy tính?",["Gửi ảnh cho bạn ở xa", "Gọt bút chì", "Quét sân trường"],[0],''));
+truoc(2,'Phân loại thiết bị',canh([['💻','Máy tính xách tay'],['🖨️','Máy in'],['🔀','Bộ chuyển mạch'],['📱','Điện thoại'],['📡','Bộ định tuyến'],['🧵','Dây mạng']]));
+thay(2,"Cách kết nối",c("Không dây","Cách nào là kết nối không dây? (chọn nhiều)",["Wi-Fi", "Bluetooth", "Cáp mạng", "Dây USB"],[0, 1],''));
+thay(2,"Thuận tiện",c("Thuận tiện","Khi nào không dây tiện hơn có dây?",["Dùng điện thoại trên xe khách", "Sạc pin bằng dây", "Máy để bàn đặt cố định"],[0],''));
+truoc(3,'Câu 2',canh([['🖥️','Máy để bàn (cắm dây)'],['💻','Laptop dùng Wi-Fi'],['📱','Điện thoại di động'],['🔌','Bộ định tuyến chỉ có cổng dây']]));
+thay(4,"1. Thư viện",c("Thư viện","Nối 5 máy tính thư viện thành mạng cần thiết bị nào?",["Bộ chuyển mạch", "Máy chiếu", "Loa"],[0],''));
+thay(4,"3. AI",c("Mất mạng","Trợ lí ảo trực tuyến khi mất mạng sẽ",["Không gửi được câu hỏi đi", "Trả lời nhanh hơn", "Tự nối lại bằng pin"],[0],''));
+hoanThien();

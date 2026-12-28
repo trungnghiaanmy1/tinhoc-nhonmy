@@ -26,3 +26,12 @@ c('Câu 1','Các con số trong bảng là',['Thông tin','Dữ liệu'],1,'Đó
 chot:['Con số trong bảng là dữ liệu; điều rút ra khi đọc, so sánh các con số là thông tin. Thông tin giúp ta lựa chọn phù hợp.']},
 {n:'4',t:'Vận dụng',b:[f('1. Trang phục','Nêu ví dụ thông tin giúp em chọn trang phục phù hợp hơn.','Dự báo trời lạnh nên mặc áo ấm.'),f('2. Giao thông','Nêu ví dụ thông tin giúp em an toàn khi tham gia giao thông.','Đèn đỏ, biển báo giúp dừng lại đúng lúc.'),f('3. Học tập','Nêu ví dụ vật mang tin giúp ích cho việc học.','SGK, vở ghi, thẻ nhớ.'),f('4. AI biết từ đâu?','Xem thầy cô dùng Google Lens. Kết quả có đúng không? Em kiểm tra bằng cách nào?')],
 chot:['Dữ liệu được chứa trong vật mang tin; dữ liệu đem lại thông tin; thông tin đem lại hiểu biết, giúp con người lựa chọn và hành động đúng.','AI học từ dữ liệu; con người cần kiểm tra lại kết quả.']}];
+
+P[0].b[0]=canh([["✉️", "Minh nhận mật thư"], ["🔢", "16:00 · 0123456789"], ["🤔", "Nghĩa là gì?"]]);
+truoc(1,"Đọc HĐ1, SGK trang 5",canh([["🚶", "Minh đứng chờ"], ["🚦", "Đèn đi bộ xanh"], ["🚗✋", "Xe dừng hẳn"], ["🚸", "Minh qua đường"]]));
+thay(1,"Đọc HĐ1, SGK trang 5",c("Quan sát tình huống","Minh đã THẤY những gì? (chọn nhiều)",["Đèn đi bộ màu xanh", "Xe đã dừng hẳn", "Trời đang mưa", "Một con mèo"],[0, 1],''));
+thay(2,"Lớp em sắp đi dã ngoại",c("Chuẩn bị dã ngoại","Câu hỏi nào giúp lớp chuẩn bị tốt? (chọn nhiều)",["Hôm đó trời mưa hay nắng?", "Đi bằng xe gì, mất bao lâu?", "Bạn thích màu gì?", "Ở đó có gì để tham quan?"],[0, 1, 3],''));
+thay(4,"1. Trang phục",c("Trang phục","Thông tin nào giúp em chọn trang phục?",["Dự báo trời lạnh", "Giá một quyển vở", "Tên con đường"],[0],''));
+thay(4,"2. Giao thông",c("Giao thông","Thông tin nào giúp em đi đường an toàn? (chọn nhiều)",["Đèn tín hiệu", "Biển báo", "Màu cặp sách", "Tiếng còi xe"],[0, 1, 3],''));
+thay(4,"3. Học tập",c("Vật mang tin","Đâu là vật mang tin giúp em học? (chọn nhiều)",["Sách giáo khoa", "Vở ghi", "Niềm vui", "Thẻ nhớ"],[0, 1, 3],''));
+hoanThien();

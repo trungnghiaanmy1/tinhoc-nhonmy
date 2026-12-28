@@ -17,3 +17,14 @@ H('2.3.2. Thời tiết, thời sự, đánh dấu trang'),'<p>Xem thời tiết
 {n:'3',t:'Luyện tập',b:[c('Câu 1','Thông tin trên Internet được tổ chức',['Như trong sách','Thành văn bản rời rạc','Thành các trang siêu văn bản nối bởi liên kết','Tuỳ ý'],2,'Xem 2.1.'),
 m('Câu 2: Ghép','',[['sử dụng trình duyệt','website trên Internet','các trang web liên quan truy cập qua một địa chỉ','liên kết trỏ đến đó']],[['Website là tập hợp','các trang web liên quan truy cập qua một địa chỉ'],['Muốn chuyển đến trang khác ta nháy vào','liên kết trỏ đến đó'],['Để truy cập trang web cần','sử dụng trình duyệt'],['WWW là hệ thống các','website trên Internet']],'Xem 2.1 và 2.2.')],chot:['Website gồm các trang web; WWW gồm các website.']},
 {n:'4',t:'Vận dụng',b:[f('1. So sánh','Cách tổ chức thông tin trong sách và trên Internet khác nhau thế nào?','Sách theo thứ tự trang; web nối bằng liên kết.'),f('2. Về nhà','Truy cập hoahoctro.tienphong.vn và vtv7.vtv.vn, nêu các mục chính, lưu trang em thích.'),f('3. AI','Phần tóm tắt do AI tạo trên trang tìm kiếm có chắc đúng không? Em kiểm tra thế nào?','Không chắc; mở nguồn gốc, so với website uy tín, hỏi thầy cô.')],chot:['Luôn kiểm tra nguồn trước khi tin và chia sẻ.']}];
+
+P[0].b[0]=canh([["🕷️", "Nhện giăng tơ"], ["🕸️", "Các sợi nối nhau"], ["📄🔗📄", "Trang web liên kết"], ["🌐", "Toàn thế giới"]]);
+thay(1,"Câu 1",c("Cuốn sách","Thông tin trong sách được tổ chức theo",["Mục lục và thứ tự trang", "Liên kết bấm được", "Ngẫu nhiên"],[0],''));
+thay(1,"Câu 2",c("Dạng thông tin","Trang web có thể chứa gì? (chọn nhiều)",["Văn bản", "Video", "Liên kết", "Mùi hương"],[0, 1, 2],''));
+thay(1,"Câu 2",c("Website học tập","Địa chỉ nào là website?",["vi.wikipedia.org", "Lớp 6A1", "0123456789"],[0],''));
+thay(2,"Câu 1",c("Trình duyệt","Đâu là trình duyệt? (chọn nhiều)",["Google Chrome", "Cốc Cốc", "Microsoft Word", "Mozilla Firefox"],[0, 1, 3],''));
+thay(2,"Câu 2",c("Liên kết","Làm sao nhận ra một liên kết?",["Con trỏ chuột thành hình bàn tay", "Màn hình tắt", "Máy phát tiếng to"],[0],''));
+thay(3,"Ghi lại",c("Đánh dấu trang","Nút nào giúp lưu địa chỉ trang để xem lại?",["Dấu ngôi sao (Bookmark)", "Nút đóng cửa sổ", "Nút tải lại"],[0],''));
+thay(5,"1. So sánh",c("So sánh","Trang web khác sách ở điểm nào?",["Nối với nhau bằng liên kết", "Có chữ", "Có hình"],[0],''));
+thay(5,"3. AI",c("Kiểm chứng","Đọc tóm tắt do AI tạo, em nên làm gì?",["Mở nguồn gốc để kiểm tra", "Tin ngay", "Chia sẻ liền cho bạn"],[0],''));
+hoanThien();

@@ -1,0 +1,26 @@
+const canh=a=>'<div class="canh">'+a.map((x,i)=>`<div style="animation-delay:${i*.9}s"><i>${x[0]}</i>${x[1]}</div>`).join('<b>➜</b>')+'</div>';
+function thay(i,t,q){const b=P[i].b,j=b.findIndex(x=>x.k==='f'&&x.t===t);if(j>=0)b[j]=q}
+function truoc(i,t,h){const b=P[i].b,j=b.findIndex(x=>x.t===t);if(j>=0)b.splice(j,0,h)}
+function hoanThien(){let h=7;const rnd=n=>(h=(h*1103515245+12345)%2147483648)%n;
+const tron=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(rnd(1000)/1000*(i+1));[a[i],a[j]]=[a[j],a[i]]}if(a.every((x,i)=>x===i))a.reverse();return a};
+const sach=s=>s.replace(/\s*\(SGK[^)]*\)/g,'').replace(/(Đọc|Quan sát|Dùng|Xem)[^.?]*(mục|Hình|Bảng)\s*[\d.]*[\d]\.?\s*/g,'').replace(/SGK trang \d+/g,'').trim();
+P.forEach(p=>{let n=0;p.b=p.b.map(q=>{if(typeof q==='string')return q.startsWith('<h3')?q.replace(/Câu hỏi SGK trang \d+/,'Câu hỏi củng cố').replace(/Đọc hiểu và câu hỏi/,'Tìm hiểu thêm'):q;
+q.q=sach(q.q||'');q.t=`Câu ${++n}. `+sach(q.t).replace(/^Câu \d+( và \d+)?[:.]?\s*|^\d\.\s*/,'');
+if(q.k==='c'){const o=tron(q.o.length);q.a=q.a.map(a=>o.indexOf(a)).sort();q.o=o.map(i=>q.o[i])}
+if(q.k==='m'){q.r=tron(q.r.length).map(i=>q.r[i]);q.cols=q.cols.map(c=>c.every(x=>x.length<16)?c:tron(c.length).map(i=>c[i]))}
+return q})})}
+function hoiTen(room){return new Promise(xong=>{const d=document.createElement('div');d.className='phu';document.body.append(d);
+const nhap=(cu='')=>{d.innerHTML=`<div class="hopten"><div class="to">🎒</div><h2>Vào lớp học</h2><p class="ma">Mã lớp: <b>${esc(room)}</b></p><input maxlength="40" placeholder="Nhập họ và tên của em" value="${esc(cu)}"><button class="send">OK</button></div>`;
+const i=d.querySelector('input'),ok=()=>{const t=i.value.trim();if(t)hoi(t);else i.focus()};d.querySelector('button').onclick=ok;i.onkeydown=e=>{if(e.key==='Enter')ok()};i.focus()};
+const hoi=t=>{d.innerHTML=`<div class="hopten"><div class="to">🤔</div><h2>Em kiểm tra lại nhé</h2><p>Em có chắc chắn là:</p><p class="ma">Lớp <b>${esc(room)}</b><br>Họ tên <b>${esc(t)}</b></p><button>✏️ Sửa lại</button><button class="send">✅ Đúng rồi</button></div>`;
+const[s,y]=d.querySelectorAll('button');s.onclick=()=>nhap(t);y.onclick=()=>{d.remove();xong(t)}};nhap()})}
+const phan=p=>['1','3','4'].includes(p.n)?p.t:'phần '+p.n;
+const xoaDL=async p=>{if(DB)return put(p,null);const k='db/'+pp(p);Object.keys(localStorage).filter(x=>x===k||x.startsWith(k+'/')).forEach(x=>localStorage.removeItem(x))};
+const maHS=t=>'n_'+btoa(unescape(encodeURIComponent(t.trim().toLowerCase().replace(/\s+/g,' ').normalize()))).replace(/\//g,'_').replace(/\+/g,'-').replace(/=/g,'');
+let am;addEventListener('pointerdown',()=>{try{am=am||new AudioContext();am.resume()}catch(e){}});
+function keu(ns,loai){if(!am)return;ns.forEach((f,i)=>{const o=am.createOscillator(),g=am.createGain(),t=am.currentTime+i*.15;o.type=loai;o.frequency.value=f;g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g).connect(am.destination);o.start(t);o.stop(t+.3)})}
+let cho=Promise.resolve();
+function hieuUng(kieu,chu){cho=cho.then(()=>new Promise(xong=>{const d=document.createElement('div');d.className='bao '+kieu;d.innerHTML=`<div>${chu}</div>`+(kieu==='khen'?[...Array(70)].map((x,i)=>`<u style="left:${i*37%100}%;background:hsl(${i*47},90%,55%);animation-delay:${i%10/20}s"></u>`).join(''):'');document.body.append(d);
+if(kieu==='khen')keu([523,659,784,1047],'triangle');else if(kieu==='sai')keu([220,165],'sawtooth');else keu([1319,1760],'sine');setTimeout(()=>{d.remove();xong()},2000)}))}
+function baoHS(x,cu,s){for(const a in x){const n=x[a],o=cu[a]||{};if(JSON.stringify(n)===JSON.stringify(o))continue;const k=a.replace('_','.'),[i,j]=k.split('.'),q=P[i]?.b[j];if(!q)continue;const c=`CÂU ${q.t.match(/\d+/)} (${phan(P[i])})`.toUpperCase();
+if(n.lai&&n.lai!==o.lai)hieuUng('sai',`❌ ${c}: ĐÁP ÁN CHƯA ĐÚNG, EM THỬ TRẢ LỜI LẠI NHÉ!`);else if(q.k!=='f'&&n.l&&/khen/.test(n.m||''))hieuUng('khen',`🎉 CHÚC MỪNG EM ĐÃ ĐƯỢC KHEN VÌ LÀM ĐÚNG ${c}!`);else if(q.k!=='f'&&s['sai'+k])hieuUng('sai',`❌ ${c}: ĐÁP ÁN CHƯA ĐÚNG, EM THỬ TRẢ LỜI LẠI NHÉ!`);else hieuUng('tin',`🔔 THẦY CÔ ĐÃ NHẬN XÉT ${c} CỦA EM, EM HÃY VÀO XEM NHÉ!`)}}
