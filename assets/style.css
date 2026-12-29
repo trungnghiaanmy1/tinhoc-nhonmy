@@ -112,3 +112,8 @@ th{background:#1565c0;color:#fff;text-align:center!important;vertical-align:midd
 .khung aside #tab a.phu.hoi{margin-left:20px;font-size:12px;color:#334;border-left-style:dotted;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.kv{scroll-margin-top:12px}
 .moi button{color:#0b3d91;background:#fff;font-weight:800}
 .lop{display:flex;gap:4px;align-items:center}.lop button:first-child{flex:1;text-align:left;margin:2px 0}
+.bao>div{font-size:clamp(20px,3.6vw,30px);border-width:4px;max-width:560px;padding:20px}
+.banner{display:flex;gap:20px;align-items:center;flex-wrap:wrap;justify-content:center;text-align:center;background:linear-gradient(120deg,#0b3d91,#1565c0 60%,#1e9be0);color:#fff;border-radius:22px;padding:22px;box-shadow:0 8px 24px #0b3d9155}
+.banner img{width:120px;height:120px;border-radius:50%;background:#fff;padding:4px;object-fit:contain}.banner>div{flex:1;min-width:260px}.banner h1{color:#fff;font-size:clamp(20px,3.4vw,32px);margin:0}.banner .truong{display:inline-block;background:#fff;color:#0b3d91;font-weight:800;border-radius:30px;padding:4px 18px;margin:6px}.banner em{display:block;color:#ffe082;font-size:1.15em;font-weight:700}
+.tbai{width:100%;border:0;box-shadow:0 4px 14px #0b3d9122}.tbai td{border:0;padding:11px 14px;text-align:left;background:#cfe2ff}.tbai tr:nth-child(even) td{background:#eef6ff}.tbai tr:hover td{background:#ffefb0}.tbai td:first-child{width:80px;font-weight:800;color:#0b3d91;white-space:nowrap}.tbai td:nth-child(2){font-weight:700}.tbai td:last-child{text-align:right;white-space:nowrap}
+@media(max-width:600px){.tbai td:last-child{white-space:normal}}
