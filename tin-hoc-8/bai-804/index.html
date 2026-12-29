@@ -1,0 +1,74 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bài 4. Đạo đức và văn hoá trong sử dụng công nghệ số</title><link rel="stylesheet" href="../../assets/style.css">
+<body><header><div class="wrap"><div class="top"><a class="logo" href="../../index.html">💻 Phòng học Tin học</a></div><nav><a class="" href="../../index.html">Trang chủ</a><a href="../../tin-hoc-6/index.html">Tin học 6</a><a class="" href="../../tin-hoc-7/index.html">Tin học 7</a><a class="on" href="../../tin-hoc-8/index.html">Tin học 8</a><a class="" href="../../tin-hoc-9/index.html">Tin học 9</a></nav></div></header><div class="khung"><aside><b id="phong"></b><progress id="tien" value="0"></progress><div id="so_cau"></div><div id="luu"></div><button id="doi" hidden>👤 Đổi học sinh</button><div id="tab"></div></aside><main><h1>Bài 4. Đạo đức và văn hoá trong sử dụng công nghệ số</h1><div class="kv"><h3>🎯 Sau bài học này, em đạt được</h3><ul><li>Nhận biết biểu hiện vi phạm khi dùng công nghệ số.<li>Tạo sản phẩm số đúng pháp luật, có văn hoá.</ul></div><div class="kv" id="vao" hidden><h3>🚪 MÃ PHÒNG HỌC</h3><input id="ma" placeholder="Nhập mã thầy cô cho"> <button class="send" id="vp">Vào phòng</button><p id="bao">Chưa có mã thì em vẫn tự học được.</p></div><p id="nx" class="ok"></p><div id="bai"></div>
+<button id="xoa">Làm lại từ đầu</button></main></div>
+<script src="../../assets/db.js"></script><script src="../../assets/chung.js"></script><script src="data.js"></script><script>
+let KEY='tin8-bai04-v5';
+let s={};try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+let gv=false,cur=0,pick=null,left=0,timer;
+let hen,ID,TEN;
+let chua=false;
+const bao_luu=t=>{const e=document.getElementById('luu');if(e)e.textContent=t};
+let hang=Promise.resolve();
+const gui=()=>hang=hang.then(()=>{chua=false;return put(`phong/${ROOM}/hs/${ID}`,{ten:TEN,d:JSON.stringify(s)}).then(()=>bao_luu(DB?'✅ Đã lưu lên máy chủ':'⚠️ Chưa nối máy chủ: bài chỉ lưu trên máy này')).catch(()=>{chua=true;bao_luu('⚠️ Chưa gửi được, đang thử lại…')})});
+setInterval(()=>{if(ID&&chua)gui()},5000);
+addEventListener('pagehide',()=>{if(ID&&DB)fetch(`${DB.replace(/\/+$/,'')}/${pp('phong/'+ROOM+'/hs/'+ID)}.json`,{method:'PUT',keepalive:true,body:JSON.stringify({ten:TEN,d:JSON.stringify(s)})})});
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}if(ID){clearTimeout(hen);hen=setTimeout(gui,800)}};
+const tasks=i=>P[i].b.map((q,j)=>[q,i+'.'+j]).filter(x=>x[0].k);
+const done=([q,k])=>!!(s['ok'+k]||s['sai'+k]);
+const full=i=>tasks(i).length&&tasks(i).every(done);
+const mix=n=>[...Array(n).keys()].sort((a,b)=>(a*7+3)%n-(b*7+3)%n||a-b);
+let NX={};
+const loi=k=>{const n=NX[k.replace('.','_')];return n&&(n.m||n.l)?`<p class="loi">${n.l?'❤️ ':''}💬 ${esc(n.m||'Thầy cô thích câu trả lời của em!')}</p>`:''};
+function khoi(q,j,i){
+if(q[0]==='§')return `<details class="chot" id="d${i}-${j}"><summary>✎ Ghi nhớ (bấm để xem)</summary><p>${q.slice(1)}</p></details>`;
+if(!q.k)return q.startsWith('<h3')?q:`<div class="kv">${q}</div>`;
+const k=i+'.'+j,v=s[k]??(q.k==='f'?'':[]);let h='';
+if(q.k==='c')h=`<div class="abcd ${q.o.every(o=>o.length<22)?'ngan':''}">`+q.o.map((o,n)=>`<button data-c="${k}" data-n="${n}" class="${v.includes(n)?'on':''}"><b>${'ABCDEF'[n]}</b>${o}</button>`).join('')+'</div>';
+if(q.k==='m')h=q.r.map((r,a)=>`<div class="dong"><span>${r[0]}</span><span>${q.cols.map((col,b)=>{const n=a*q.cols.length+b;return col.every(o=>o.length<16)?col.map(o=>`<button data-seg="${k}" data-n="${n}" data-v="${o}" class="${v[n]===o?'on':''}">${o}</button>`).join(''):`<select data-m="${k}" data-n="${n}"><option value="">Chọn…</option>${col.map(o=>`<option ${v[n]===o?'selected':''}>${o}</option>`).join('')}</select>`}).join('')}</span></div>`).join('');
+if(q.k==='f')h=`<textarea rows="2" data-f="${k}" placeholder="Viết câu trả lời của em…"></textarea>`;
+const xong=s['ok'+k],sai=!xong&&s['sai'+k];
+const nop=xong||sai,fb='';
+return `<div class="kv"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${h}<button class="send ${nop?'da':''}" data-nop="${k}">${nop?'ĐÃ NỘP ✓':'NỘP CÂU TRẢ LỜI'}</button><button data-lai="${k}">↻ LÀM LẠI</button>${fb}${loi(k)}</div>`}
+function ve(){
+const mo=[...document.querySelectorAll('details[open]')].map(x=>x.id),ic=P.map(p=>({'1':'🚀','2.1':'📘','2.2':'💡','2.3':'🔍','2.4':'🛠️','3':'✏️','4':'🌍'})[p.n]);
+bai.innerHTML=P.map((p,i)=>(i===1?'<h1>📚 2. Hình thành kiến thức</h1>':'')+`<section id="m${i}"><h2>${ic[i]} ${p.n}. ${p.t}</h2>${p.b.map((q,j)=>khoi(q,j,i).replace('class="muccon"',`class="muccon" id="m${i}-${j}"`).replace('class="kv"',`class="kv" id="m${i}-${j}"`)).join('')}<details class="chot" id="c${i}"><summary>📌 Chốt kiến thức (bấm để xem)</summary><ul><li>${p.chot.join('<li>')}</ul></details></section>`).join('');
+mo.forEach(id=>{const x=id&&document.getElementById(id);if(x)x.open=true});
+bai.querySelectorAll('[data-f]').forEach(t=>{t.value=s[t.dataset.f]||'';t.oninput=()=>{s[t.dataset.f]=t.value;save()}});
+tab.innerHTML=P.map((p,i)=>`<a href="#m${i}">${ic[i]} ${p.n}. ${p.t}${full(i)?' ✅':''}</a>`+p.b.map((q,j)=>typeof q==='string'&&q.startsWith('<h3')?`<a class="phu" href="#m${i}-${j}">${q.replace(/<[^>]*>/g,'')}</a>`:q.k?`<a class="phu hoi" href="#m${i}-${j}">${q.t}</a>`:'').join('')).join('');
+const all=P.flatMap((p,i)=>tasks(i)),n=all.filter(([q,k])=>s['ok'+k]||s['sai'+k]).length;
+tien.max=all.length;tien.value=n;so_cau.textContent=`Đã làm ${n}/${all.length} câu`}
+function ve2(){const y=scrollY;save();ve();scrollTo(0,y)}
+bai.onchange=e=>{const d=e.target.dataset;if(d.m){(s[d.m]=s[d.m]||[])[d.n]=e.target.value;delete s['ok'+d.m];delete s['sai'+d.m];ve2()}};
+bai.onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,n=+d.n;
+if(d.lat){b.classList.toggle('on');return}
+if(d.lai){delete s[d.lai];delete s['ok'+d.lai];delete s['sai'+d.lai]}
+else if(d.seg){(s[d.seg]=s[d.seg]||[])[n]=d.v;delete s['ok'+d.seg];delete s['sai'+d.seg]}
+else if(d.c){delete s['ok'+d.c];delete s['sai'+d.c];const [i,j]=d.c.split('.'),v=s[d.c]||[];s[d.c]=P[i].b[j].a.length>1?(v.includes(n)?v.filter(x=>x!==n):[...v,n]):[n]}
+if(d.show){nhan.textContent=d.show.split(' ')[0]+' “7 giờ tập trung ở cổng trường”';return}
+if(d.off){const on=b.textContent[0]==='⚪';b.textContent=(on?'🟢':'⚪')+b.textContent.slice(1);b.nextElementSibling.textContent=on?d.onn:d.off;return}
+if(d.lai||d.seg||d.c){}
+else if(d.the){pick=+d.the}
+else if(d.gio){if(pick===null||!left)return alert(left?'Chọn một thẻ trước.':'Bấm Bắt đầu nhé.');(s[d.gio]=s[d.gio]||{})[pick]=n;pick=null}
+else if(d.time){s[d.time]={};left=90;clearInterval(timer);timer=setInterval(()=>{left--;const x=document.getElementById('dong');if(x)x.textContent=left+'s';if(left<=0)clearInterval(timer)},1000)}
+else if(d.c){const [i,j]=d.c.split('.'),q=P[i].b[j];let v=s[d.c]||[];s[d.c]=q.a.length>1?(v.includes(n)?v.filter(x=>x!==n):[...v,n]):[n]}
+else if(d.o){let v=s[d.o]||[];s[d.o]=v.includes(n)?v.filter(x=>x!==n):[...v,n]}
+else if(d.nop){const k=d.nop,[i,j]=k.split('.'),q=P[i].b[j],v=s[k];
+if(q.k==='f'){if(!(v||'').trim())return alert('Em viết câu trả lời trước nhé.');s['ok'+k]=true}
+else if(!(s['ok'+k]>0)){let ok;
+if(q.k==='c')ok=(v||[]).length===q.a.length&&q.a.every(x=>v.includes(x));
+if(q.k==='m'){const a=q.r.flatMap(r=>r.slice(1));ok=q.du?!!(v&&v[0]):a.every((x,n)=>v&&v[n]===x)}
+if(q.k==='o')ok=(v||[]).join()==='0,1,2,3';
+if(q.k==='g')ok=q.r.every((r,n)=>v&&v[n]===r[1]);
+if(ok)s['ok'+k]=s['sai'+k]?5:10;else s['sai'+k]=1}}
+else return;ve2()};
+xoa.onclick=()=>{if(confirm('Xóa bài làm trên máy này?')){s={};left=0;ve2()}};
+const vaoLop=async t=>{TEN=t;sessionStorage.setItem('ten'+ROOM,t);KEY+=ROOM+maHS(t);const id=maHS(t);let cu;
+try{cu=await get(`phong/${ROOM}/hs/${id}`)}catch(e){so_cau.textContent='⚠️ Chưa kết nối được, đang thử lại…';KEY=KEY.slice(0,-(ROOM+id).length);return setTimeout(()=>vaoLop(t),3000)}
+ID=id;s=cu?.d?JSON.parse(cu.d):{};
+phong.textContent=`Phòng ${ROOM} · ${TEN}`;doi.hidden=false;doi.onclick=async()=>{await gui();if(chua)return alert('Bài chưa gửi được, em đợi một chút.');sessionStorage.removeItem('ten'+ROOM);location.reload()};
+ve();gui();setInterval(async()=>{try{const x=await get(`phong/${ROOM}/nx/${ID}`)||{};if(document.activeElement.tagName==='TEXTAREA')return;const truoc=s._nx||{};NX=x;if(JSON.stringify(x)===JSON.stringify(truoc))return;
+baoHS(x,truoc,s);for(const a in x){const k=a.replace('_','.');if(x[a].lai&&s['lai'+k]!==x[a].lai){delete s[k];delete s['ok'+k];delete s['sai'+k];s['lai'+k]=x[a].lai}}s._nx=x;ve2()}catch(e){}},4000)};
+if(ROOM){const t=sessionStorage.getItem('ten'+ROOM);t?vaoLop(t):hoiTen(ROOM).then(vaoLop)}
+vao.hidden=!!ROOM;vp.onclick=async()=>{const R=ma.value.trim().toUpperCase().replace(/[^A-Z0-9-]/g,'');try{if(R&&await get(`phong/${R}/info`))location.search='?phong='+R;else bao.textContent='Chưa có phòng này.'}catch(e){bao.textContent='Không kết nối được.'}};
+ve();
+</script></body></html>
