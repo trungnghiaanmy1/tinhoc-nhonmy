@@ -24,3 +24,6 @@ Chỉ thêm câu ở cuối mục bằng `bo(...)`; chèn hay đổi thứ tự 
 - Khởi động có vấn đề rõ ràng. Minh hoạ bằng hình động, bảng; không bảo "xem SGK", không hỏi điều học sinh không thấy trên trang.
 - Đáp án không đoán được theo vị trí. Câu chốt trọn ý, 1–2 dòng.
 - Học sinh không được biết đúng, sai khi nộp.
+
+## Điều khiển hiển thị
+- `phong/<bài>/<mã lớp>/dk` = `{che:"tu"|"thay"|"chon", ds:[số thứ tự phần]}`. Trang học sinh đọc lại mỗi 3 giây.
