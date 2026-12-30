@@ -26,3 +26,5 @@ P[2].chot[1]="Định dạng trang là chọn hướng giấy, lề, khổ giấ
 P[3].chot[0]="Mỗi loại văn bản có cách trình bày riêng, nên em cần chọn lệnh định dạng cho đúng với loại đó.";
 P[4].chot[0]="Văn bản trình bày đúng thể thức sẽ gọn gàng, dễ đọc và thể hiện sự nghiêm túc của người viết.";
 P[5].chot[0]="Khi nhờ AI hỗ trợ viết, em không đưa họ tên, địa chỉ hay chuyện riêng của mình và bạn bè vào.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Lớp quyết định làm sổ lưu niệm. Bạn thì muốn viết tay, bạn lại muốn làm trên máy tính cho đẹp. Em đứng về phía nào?";

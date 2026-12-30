@@ -42,3 +42,5 @@ hoanThien();
 // Chốt kiến thức viết đầy đủ
 P[1].chot[2]="Thu nhận, lưu trữ, xử lí và truyền thông tin diễn ra nối tiếp nhau và hỗ trợ lẫn nhau trong mọi việc em làm.";
 P[3].chot[0]="Muốn biết đó là hoạt động nào, em hãy xem mình đang làm gì với thông tin: nhận vào, giữ lại, biến đổi hay chia sẻ.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Trận đấu còn đúng một quả phạt đền quyết định thắng thua. Cầu thủ chỉ có vài giây trước khi sút. Trong đầu bạn ấy đang diễn ra điều gì?";

@@ -31,3 +31,5 @@ P[1].chot[0]="Dùng Internet thiếu cẩn thận có thể khiến em bị lộ
 P[3].chot[1]="Thông tin của mỗi người và của tập thể được pháp luật bảo vệ, không ai được tự ý lấy hay phát tán.";
 P[4].chot[0]="Trước khi chia sẻ điều gì lên mạng, em hãy dừng lại nghĩ xem nó có đúng và có làm ai tổn thương không.";
 P[5].chot[0]="Khi gặp chuyện khiến em lo sợ trên mạng, hãy kể ngay với bố mẹ, thầy cô hoặc người lớn tin cậy.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Thấy một trò chơi lạ quảng cáo “miễn phí”, Minh tải về ngay. Máy hiện cảnh báo nhưng bạn bấm bỏ qua. Chuyện gì đã xảy ra sau đó?";

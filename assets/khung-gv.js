@@ -16,9 +16,9 @@ function xem(q){if(q.k==='c')return '<div class="abcd">'+q.o.map((o,n)=>`<button
 if(q.k==='m')return q.r.map(x=>`<div class="dong"><span>${x[0]}</span><span>${q.cols.map(c=>c.join(' / ')).join(' · ')}</span></div>`).join('');
 if(q.k==='o')return '<div class="xep">'+q.d.map(i=>`<div><span>${q.o[i]}</span></div>`).join('')+'</div>';
 return '<textarea rows="2" disabled placeholder="Học sinh viết câu trả lời…"></textarea>'}
-bai.innerHTML=P.map((p,i)=>`<section id="m${i}"><h2>${p.n}. ${p.t}</h2>${p.b.map((q,j)=>{if(!q.k){if(q[0]==='§')return `<div class="chot">✎ ${q.slice(1)}</div>`;return q.startsWith('<h3')?q.replace('class="muccon"',`class="muccon" id="m${i}-${j}"`):`<div class="kv">${q}</div>`}
+bai.innerHTML=P.map((p,i)=>`<section id="m${i}"><h2>${p.n}. ${p.t}</h2>${p.dan?`<p class="dan">💬 ${p.dan}</p>`:''}${p.b.map((q,j)=>{if(!q.k){if(q[0]==='§')return `<div class="chot">✎ ${q.slice(1)}</div>`;return q.startsWith('<h3')?q.replace('class="muccon"',`class="muccon" id="m${i}-${j}"`):`<div class="kv">${q}</div>`}
 return `<div class="kv" id="m${i}-${j}"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${xem(q)}<button class="send" data-tk="${i}.${j}">📊 Thống kê</button></div>`}).join('')}<details class="chot"><summary>📌 Chốt kiến thức</summary><ul><li>${p.chot.join('<li>')}</ul></details></section>`).join('');
-chieu.innerHTML=P.map(p=>`<div class="tt"><b>${p.n}</b><div><h3>${p.t}</h3>${p.chot.map(c=>`<p>${c}</p>`).join('')}</div></div>`).join('');to.onclick=()=>chieu.requestFullscreen();
+chieu.innerHTML=P.filter(p=>p.n.startsWith('2')).map((p,i)=>`<div class="tt"><b>${i+1}</b><div><h3>${p.t}</h3>${p.chot.map(c=>`<p>${c}</p>`).join('')}</div></div>`).join('');to.onclick=()=>chieu.requestFullscreen();
 tab.innerHTML='<a href="#link">🔗 Link lớp học</a><a href="#bc">📥 Tải báo cáo</a>'+P.map((p,i)=>`<a href="#m${i}">${p.n}. ${p.t}</a>`+p.b.map((q,j)=>typeof q==='string'&&q.startsWith('<h3')?`<a class="phu" href="#m${i}-${j}">${q.replace(/<[^>]*>/g,'')}</a>`:q.k?`<a class="phu hoi" href="#m${i}-${j}">${q.t}</a>`:'').join('')).join('')+'<a href="#tc">📘 Tóm tắt bài học</a><a href="#" id="tk">📈 Thống kê tiến trình</a>';
 const tra=(q,v)=>v==null?'':q.k==='o'?v.map(i=>q.o[i]).join(' → '):q.k==='c'?v.map(n=>'ABCDEF'[n]+'. '+q.o[n]).join(', '):q.k==='m'?q.r.map((x,a)=>x[0]+' → '+q.cols.map((c,b)=>v[a*q.cols.length+b]||'?').join(', ')).join('; '):v;
 const nx=(h,k)=>r.nx?.[h]?.[k.replace('.','_')]||{};
@@ -54,7 +54,9 @@ canh.hidden=!!DB;const dsLop=()=>lopCu(dslop,'../../');
 dsLop();
 mp.value=ROOM;moi.onclick=()=>mp.value='6A-'+Math.floor(1000+Math.random()*9000);
 mo.onclick=async()=>{const M=mp.value.trim().toUpperCase().replace(/[^A-Z0-9-]/g,'');if(mgv.value!=='1234')return bao.textContent='Sai mã giáo viên.';if(!M)return bao.textContent='Nhập mã phòng.';
-try{const cu=await get(`phong/${M}/info`).catch(()=>null);await put(`phong/${M}/info`,{gv:tgv.value,t:cu?.t||Date.now()});if(lsh.value.trim())await tho('phong/_cauhinh/sheet','PUT',lsh.value.trim());await ghiSheet({viec:cu?'Mở lại lớp':'Tạo lớp',bai:document.querySelector('main h1').textContent.slice(3),lop:M,gv:tgv.value,link:new URL('giaovien.html?phong='+M,location.href).href});await put(`phong/_lop/${M}`,{gv:tgv.value});sessionStorage.okgv=1;localStorage.setItem('gv',M);if(M===ROOM)chay();else location.search='?phong='+M}catch(e){bao.textContent='Không kết nối được.'}};
+try{const cu=await get(`phong/${M}/info`).catch(()=>null);await put(`phong/${M}/info`,{gv:tgv.value,t:cu?.t||Date.now()});if(lsh.value.trim())await tho('phong/_cauhinh/sheet','PUT',lsh.value.trim());lsh.value='';await baoSheet();await ghiSheet({viec:cu?'Mở lại lớp':'Tạo lớp',bai:document.querySelector('main h1').textContent.slice(3),lop:M,gv:tgv.value,link:new URL('giaovien.html?phong='+M,location.href).href});await put(`phong/_lop/${M}`,{gv:tgv.value});sessionStorage.okgv=1;localStorage.setItem('gv',M);if(M===ROOM)chay();else location.search='?phong='+M}catch(e){bao.textContent='Không kết nối được.'}};
 thanhMuc();
 if(ROOM&&localStorage.getItem('gv')===ROOM)chay();
-
+// Báo cho giáo viên biết link Google Sheet đã được lưu (không hiện link)
+const baoSheet=()=>tho('phong/_cauhinh/sheet').then(u=>{if(!u)return;lsh.placeholder='✅ Đã lưu link Google Sheet';lsh.title='Để trống nếu không đổi. Dán link mới để thay.'}).catch(()=>{});
+baoSheet();

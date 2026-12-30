@@ -25,3 +25,5 @@ P[1].chot[0]="Thuật toán là một dãy các chỉ dẫn rõ ràng, làm theo
 P[1].chot[1]="Đầu vào là những gì ta có lúc bắt đầu, còn đầu ra là kết quả nhận được sau khi làm xong.";
 P[3].chot[0]="Một thuật toán thường đi theo ba chặng: nhận đầu vào, xử lí qua các bước rồi trả ra kết quả.";
 P[4].chot[0]="Để biết thuật toán đúng hay chưa, em hãy chạy thử từng bước với vài con số cụ thể.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Trời nóng, em trai nhờ em pha giúp ly nước chanh nhưng em ấy chưa biết làm. Em cần hướng dẫn thế nào để em ấy làm đúng?";

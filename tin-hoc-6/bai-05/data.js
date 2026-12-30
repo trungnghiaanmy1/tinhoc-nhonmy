@@ -37,3 +37,5 @@ P[3].chot[1]="Nhờ Internet, em có thể học trực tuyến, còn nhiều ng
 P[3].chot[3]="Em không nên lên mạng liên tục nhiều giờ, vì dễ mỏi mắt, mệt người và ảnh hưởng đến việc học.";
 P[4].chot[0]="Internet có phạm vi toàn cầu, nghĩa là người ở bất cứ nước nào có kết nối đều có thể tham gia.";
 P[5].chot[0]="Khi dùng Internet và công cụ AI, em nên chọn lọc thông tin và chỉ dùng cho những mục đích đúng đắn.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Sắp đến Tết, mẹ An cần mua vé máy bay nhưng bận việc, phòng vé lại ở rất xa. Nếu là An, em giúp mẹ thế nào?";

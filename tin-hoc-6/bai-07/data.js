@@ -31,3 +31,5 @@ P[1].chot[2]="Chọn từ khoá sát với điều cần hỏi sẽ giúp em tì
 P[2].chot[1]="Hãy chọn thông tin đúng, phù hợp với việc đang làm và ghi rõ em lấy thông tin ấy ở đâu.";
 P[3].chot[0]="Từ khoá càng cụ thể thì danh sách kết quả càng gần với điều em thật sự muốn tìm.";
 P[4].chot[0]="Câu trả lời do AI tạo ra có thể sai, vì vậy em nên so sánh với nguồn uy tín trước khi sử dụng.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Em nghe được một bài hát rất hay ở quán gần nhà nhưng không biết tên, chỉ nhớ vài câu. Tối về, em muốn nghe lại cả bài.";

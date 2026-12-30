@@ -26,3 +26,5 @@ P[1].chot[1]="Sơ đồ tư duy giúp em nhớ lâu, tổng hợp được các 
 P[3].chot[0]="Vẽ sơ đồ bằng phần mềm giúp tạo nhanh, thêm bớt nhánh dễ dàng và gửi cho bạn bè thuận tiện.";
 P[4].chot[0]="Em nên xác định chủ đề chính trước, rồi mới lần lượt thêm các nhánh và ý chi tiết.";
 P[5].chot[0]="Dùng sơ đồ tư duy để hệ thống lại bài học sẽ giúp việc ôn tập nhẹ nhàng và hiệu quả hơn.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Một người 50 tuổi mở cuốn sổ lưu niệm thời đi học và xúc động khi nhớ lại bạn bè. Lớp mình cũng muốn làm một cuốn sổ như thế.";

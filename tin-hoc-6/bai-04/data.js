@@ -38,3 +38,5 @@ bo(`1 O Xếp việc lắp mạng ở nhà theo thứ tự hợp lí.|Chuẩn b�
 P[0].chot[0]="Các mạng lưới quanh ta có điểm chung là nối nhiều thành viên lại với nhau để cùng chia sẻ một thứ gì đó.";
 P[2].chot[0]="Thiết bị đầu cuối là những thiết bị em dùng trực tiếp để gửi và nhận thông tin, như máy tính, điện thoại, máy in.";
 P[2].chot[3]="Nhờ kết nối không dây, em có thể cầm thiết bị đi lại trong vùng phủ sóng mà vẫn giữ được mạng.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Trước đây xóm Lan đi lại khó khăn, ít người buôn bán. Từ khi có con đường mới, mọi thứ thay đổi hẳn. Việc kết nối đã đem lại điều gì?";

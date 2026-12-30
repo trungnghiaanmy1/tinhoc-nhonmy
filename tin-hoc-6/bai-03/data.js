@@ -44,3 +44,5 @@ P[1].chot[1]="Bit là đơn vị đo nhỏ nhất dùng khi lưu trữ; mỗi bi
 P[1].chot[2]="Dù là số, chữ, hình ảnh hay âm thanh, máy tính đều phải chuyển thành dãy bit thì mới lưu và xử lí được.";
 P[2].chot[0]="Dung lượng thông tin được đo bằng byte (B), lớn hơn nữa thì dùng các đơn vị KB, MB, GB và TB.";
 P[2].chot[1]="Cứ 8 bit ghép lại thì được 1 byte, đây là đơn vị cơ bản để tính dung lượng của tệp và thiết bị nhớ.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Em gõ một chữ, chụp một bức ảnh, nghe một bài hát trên máy tính. Thế nhưng bên trong máy chỉ toàn mạch điện. Làm sao mạch điện “hiểu” được những thứ đó?";

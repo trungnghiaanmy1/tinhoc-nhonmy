@@ -39,3 +39,5 @@ hoanThien();
 // Chốt kiến thức viết đầy đủ
 P[0].chot[2]="Khi đã hiểu chuyện đang diễn ra xung quanh, con người mới quyết định đúng và hành động cho phù hợp, an toàn.";
 P[4].chot[1]="Trí tuệ nhân tạo học từ rất nhiều dữ liệu nhưng vẫn có thể nhầm, nên em cần kiểm tra lại kết quả nó đưa ra.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Trên đường đi học, Minh nhặt được một mảnh giấy chỉ ghi vài con số. Bạn bè mỗi người đoán một kiểu. Em hãy cùng Minh giải mã nhé!";

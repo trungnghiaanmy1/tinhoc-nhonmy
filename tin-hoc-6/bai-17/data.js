@@ -24,3 +24,5 @@ P[0].chot[0]="Muốn người khác hay máy móc làm đúng ý mình, ta cần
 P[1].chot[0]="Chương trình là cách viết thuật toán bằng ngôn ngữ mà máy tính hiểu được và thực hiện theo.";
 P[1].chot[1]="Một chương trình thường nhận dữ liệu đầu vào, xử lí theo các lệnh rồi trả ra kết quả.";
 P[3].chot[0]="Em nên thử chương trình với nhiều bộ số khác nhau và so kết quả với điều mình dự đoán.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Trong trò “Bạn tả, tôi vẽ”, người vẽ không được nhìn tranh gốc, chỉ nghe tả rồi làm theo. Máy tính cũng “nghe lời” y như vậy.";

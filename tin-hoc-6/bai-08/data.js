@@ -32,3 +32,5 @@ P[2].chot[0]="Ưu điểm của thư điện tử là gửi rất nhanh, chi ph�
 P[2].chot[1]="Nhược điểm là phải có mạng mới dùng được và dễ gặp virus, thư rác hoặc thư giả mạo để lừa đảo.";
 P[3].chot[0]="Khi dùng thư, em đăng nhập, đọc hoặc soạn thư, gửi đi và nhớ đăng xuất nếu dùng máy chung.";
 P[5].chot[0]="Gặp thư lạ hoặc tệp đính kèm không rõ nguồn gốc, em đừng mở vì chúng có thể chứa mã độc.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Ngày xưa muốn báo tin cho người ở xa phải chờ nhiều ngày, có khi nhiều tuần. Hôm nay Nam cần gửi ảnh cho cô ở nước ngoài ngay trong buổi tối.";

@@ -28,3 +28,5 @@ P[2].chot[0]="Để cuốn sổ hoàn chỉnh, em vận dụng định dạng, c
 P[3].chot[0]="Trang bìa là phần người đọc thấy đầu tiên, cần cho biết cuốn sổ nói về điều gì, của lớp nào.";
 P[4].chot[0]="Cả lớp cùng xem, góp ý và chỉnh sửa để thống nhất một bản sổ lưu niệm chung.";
 P[5].chot[0]="Khi làm và chia sẻ sản phẩm, em phải giữ gìn thông tin cá nhân của thầy cô và bạn bè.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Nhóm em đã có sơ đồ, bài cảm nghĩ và danh sách lớp, nhưng mỗi thứ nằm một tệp riêng. Làm sao ghép thành một cuốn sổ hoàn chỉnh?";

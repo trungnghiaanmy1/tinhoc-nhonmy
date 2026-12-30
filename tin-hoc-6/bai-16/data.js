@@ -26,3 +26,5 @@ P[1].chot[0]="Cấu trúc tuần tự là các việc được thực hiện l�
 P[2].chot[1]="Chỉ cần ba cấu trúc tuần tự, rẽ nhánh và lặp là có thể mô tả được mọi thuật toán.";
 P[3].chot[0]="Cụm từ “nếu… thì” thường báo hiệu rẽ nhánh, còn “lặp lại… đến khi” báo hiệu cấu trúc lặp.";
 P[4].chot[0]="Các cấu trúc có thể lồng vào nhau, ví dụ trong một vòng lặp lại có bước kiểm tra điều kiện.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Giờ sinh hoạt, lớp chơi trò đoán từ: một bạn đọc phiếu, cả đội chỉ được gật hoặc lắc đầu. Trò chơi diễn ra theo “luật” nào?";

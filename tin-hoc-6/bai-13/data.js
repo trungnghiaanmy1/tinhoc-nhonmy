@@ -26,3 +26,5 @@ P[2].chot[0]="Vào Home → Find để tìm một từ, còn Home → Replace đ
 P[2].chot[1]="Replace All thay mọi chỗ cùng lúc, nên em cần đọc kiểm tra lại để tránh đổi nhầm.";
 P[3].chot[0]="Em thực hiện lần lượt từng bước: mở lệnh, gõ từ cần tìm, gõ từ thay thế rồi mới bấm thay.";
 P[4].chot[0]="Gợi ý sửa lỗi của máy không phải lúc nào cũng đúng, em hãy đọc kĩ trước khi chấp nhận.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="An đã gõ xong công thức kem dưa hấu rất dài. Đến lúc làm thì nhà chỉ có xoài, mà chữ “dưa hấu” lại xuất hiện ở khắp nơi.";

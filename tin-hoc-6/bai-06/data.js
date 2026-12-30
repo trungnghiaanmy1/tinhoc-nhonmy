@@ -35,3 +35,5 @@ P[0].chot[0]="Mạng thông tin toàn cầu (WWW) chỉ là một trong nhiều 
 P[2].chot[0]="Trình duyệt là phần mềm giúp em mở và xem các trang web, ví dụ Google Chrome, Cốc Cốc hay Firefox.";
 P[4].chot[0]="Nhiều trang web liên quan hợp thành một website, còn tất cả website liên kết với nhau tạo thành WWW.";
 P[5].chot[0]="Trước khi tin hoặc chia sẻ một thông tin, em luôn cần xem nó đến từ đâu và có đáng tin cậy không.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Sáng sớm, em thấy mạng nhện đọng sương: từ một điểm có thể đi sang rất nhiều điểm khác. Trên Internet cũng có một “mạng nhện” như thế.";

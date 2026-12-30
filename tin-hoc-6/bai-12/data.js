@@ -29,3 +29,5 @@ P[3].chot[0]="Khi đang chọn bảng, thẻ Layout cho phép thêm, xoá, gộp
 P[4].chot[0]="Em chỉ đưa ảnh của bạn vào sản phẩm khi bạn đã đồng ý, đó là cách tôn trọng quyền riêng tư.";
 P[5].chot[0]="Trước khi chèn hàng hoặc cột, em đặt con trỏ đúng ô và chọn đúng hướng cần thêm vào.";
 P[6].chot[0]="Bảng giúp ta so sánh các số liệu và tra cứu thông tin nhanh hơn nhiều so với viết thành đoạn dài.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Lớp trưởng ghi thông tin của hơn ba mươi bạn thành một đoạn dài. Cô hỏi ngày sinh của một bạn, lớp trưởng dò mãi chưa ra.";
