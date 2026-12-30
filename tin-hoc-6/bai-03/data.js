@@ -38,3 +38,8 @@ thay(2,"Tệp ảnh",c("Tệp ảnh","Ảnh nào chiếm dung lượng lớn hơ
 thay(4,"2. Mã hoá 8–15",c("Mã hoá số","Số 9 trong dãy 0–15 được mã hoá thành",["1001", "1010", "0110", "1100"],[0],''));
 thay(4,"3. AI",c("Dữ liệu cho AI","Ảnh và giọng nói phải chuyển thành gì để máy xử lí?",["Dãy bit", "Giấy in", "Âm thanh to hơn"],[0],''));
 hoanThien();
+// Chốt kiến thức viết đầy đủ
+P[1].chot[1]="Bit là đơn vị đo nhỏ nhất dùng khi lưu trữ; mỗi bit chỉ nhận một trong hai kí hiệu là 0 hoặc 1.";
+P[1].chot[2]="Dù là số, chữ, hình ảnh hay âm thanh, máy tính đều phải chuyển thành dãy bit thì mới lưu và xử lí được.";
+P[2].chot[0]="Dung lượng thông tin được đo bằng byte (B), lớn hơn nữa thì dùng các đơn vị KB, MB, GB và TB.";
+P[2].chot[1]="Cứ 8 bit ghép lại thì được 1 byte, đây là đơn vị cơ bản để tính dung lượng của tệp và thiết bị nhớ.";

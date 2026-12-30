@@ -35,3 +35,6 @@ thay(4,"1. Trang phục",c("Trang phục","Thông tin nào giúp em chọn trang
 thay(4,"2. Giao thông",c("Giao thông","Thông tin nào giúp em đi đường an toàn? (chọn nhiều)",["Đèn tín hiệu", "Biển báo", "Màu cặp sách", "Tiếng còi xe"],[0, 1, 3],''));
 thay(4,"3. Học tập",c("Vật mang tin","Đâu là vật mang tin giúp em học? (chọn nhiều)",["Sách giáo khoa", "Vở ghi", "Niềm vui", "Thẻ nhớ"],[0, 1, 3],''));
 hoanThien();
+// Chốt kiến thức viết đầy đủ
+P[0].chot[2]="Khi đã hiểu chuyện đang diễn ra xung quanh, con người mới quyết định đúng và hành động cho phù hợp, an toàn.";
+P[4].chot[1]="Trí tuệ nhân tạo học từ rất nhiều dữ liệu nhưng vẫn có thể nhầm, nên em cần kiểm tra lại kết quả nó đưa ra.";

@@ -20,3 +20,13 @@ c('Chọn lọc','Kết quả đứng đầu danh sách có luôn đúng không?
 {n:'3',t:'Luyện tập',b:[c('Dạng kết quả','Kết quả tìm kiếm là danh sách liên kết dạng',['Văn bản','Hình ảnh','Video','Văn bản, hình ảnh, video'],3,''),c('Thu hẹp','Từ khoá nào thu hẹp nhất về lớp vỏ Trái Đất?',['Trái Đất','Lớp vỏ Trái Đất','“lớp vỏ Trái Đất”'],2,''),f('Đặt từ khoá','Viết từ khoá để tìm cách phòng chống đuối nước cho học sinh.')],chot:['Từ khoá càng cụ thể, kết quả càng sát.']},
 {n:'4',t:'Vận dụng',b:[canh([['🏯','Văn Miếu'],['⛵','Vịnh Hạ Long']]),f('Thực hành','Tìm thông tin về Văn Miếu – Quốc Tử Giám, ghi một điều em biết và địa chỉ nguồn.'),c('Kiểm chứng AI','Gặp câu tóm tắt do AI tạo, em nên làm gì?',['So với một website uy tín','Chép ngay vào bài','Gửi cho cả lớp'],0,'')],chot:['AI có thể sai, cần kiểm tra trước khi dùng.']}];
 hoanThien();
+bo(`1 O Xếp các bước tìm lời bài hát.|Mở trình duyệt|Mở máy tìm kiếm|Gõ từ khoá|Chọn kết quả
+2.1 C Từ khoá tốt để tìm cách trồng hoa hồng là|cách trồng hoa hồng|hoa|trồng
+2.2 X Khi dùng hình tìm được cần (chọn nhiều)|Ghi nguồn|Kiểm tra quyền sử dụng|!Xoá tên tác giả
+3 M Muốn loại kết quả nào?|Ảnh Vịnh Hạ Long=Images|Tin mới nhất=News|Đoạn phim=Videos`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Kho thông tin trên Internet rất lớn, máy tìm kiếm giúp em tìm ra nội dung cần thiết chỉ trong vài giây.";
+P[1].chot[2]="Chọn từ khoá sát với điều cần hỏi sẽ giúp em tìm được kết quả nhanh và chính xác hơn.";
+P[2].chot[1]="Hãy chọn thông tin đúng, phù hợp với việc đang làm và ghi rõ em lấy thông tin ấy ở đâu.";
+P[3].chot[0]="Từ khoá càng cụ thể thì danh sách kết quả càng gần với điều em thật sự muốn tìm.";
+P[4].chot[0]="Câu trả lời do AI tạo ra có thể sai, vì vậy em nên so sánh với nguồn uy tín trước khi sử dụng.";

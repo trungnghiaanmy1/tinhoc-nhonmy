@@ -14,3 +14,14 @@ S('2.3','Thực hành',[K('⌨️~Nhập bài;🖼️~Insert Picture;🎨~Căn c
 S('3','Luyện tập',[C('Hướng trang','Đơn xin nghỉ học nên chọn hướng trang','Đứng (Portrait)|Ngang (Landscape)'),C('Thơ','Bài thơ lục bát trình bày cân đối nên','Căn giữa hoặc thụt lề đều|Căn lề phải|Viết liền một dòng')],'Trình bày đúng thể thức.'),
 S('4','Vận dụng',[C('AI và riêng tư','Nhờ AI gợi ý bài cảm nghĩ, em cần (chọn nhiều)','Viết bằng cảm xúc thật, sửa lại|Không đưa thông tin cá nhân cho AI|Nộp nguyên bài AI viết',2),f('Trang sổ','Em sẽ định dạng trang sổ lưu niệm của mình thế nào?')],'Không đưa thông tin cá nhân cho AI.')];
 hoanThien();
+bo(`2.1 X Đâu là thao tác biên tập văn bản? (chọn nhiều)|Sửa lỗi chính tả|Sao chép đoạn văn|!Tắt máy
+2.2 O Xếp các bước in văn bản.|Mở File|Chọn Print|Đặt số bản|Nhấn Print
+2.3 C Trước khi định dạng một đoạn, em cần|chọn đoạn đó|đóng tệp|in trước
+3 M Trình bày phần nào thế nào?|Tiêu đề bài=Căn giữa|Nội dung đoạn văn=Căn đều hai lề|Chữ kí cuối đơn=Căn phải`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Làm sổ lưu niệm trên máy tính giúp em dễ chỉnh sửa, chèn thêm ảnh và in ra nhiều bản đẹp.";
+P[2].chot[0]="Định dạng đoạn văn gồm căn lề, thụt lề dòng đầu và chỉnh khoảng cách giữa các dòng, các đoạn.";
+P[2].chot[1]="Định dạng trang là chọn hướng giấy, lề, khổ giấy; khi đã vừa ý thì vào File → Print để in.";
+P[3].chot[0]="Mỗi loại văn bản có cách trình bày riêng, nên em cần chọn lệnh định dạng cho đúng với loại đó.";
+P[4].chot[0]="Văn bản trình bày đúng thể thức sẽ gọn gàng, dễ đọc và thể hiện sự nghiêm túc của người viết.";
+P[5].chot[0]="Khi nhờ AI hỗ trợ viết, em không đưa họ tên, địa chỉ hay chuyện riêng của mình và bạn bè vào.";

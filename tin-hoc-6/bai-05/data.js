@@ -26,3 +26,13 @@ thay(3,"Thói quen",c("Dùng đúng mực","Thói quen nào tốt?",["Dùng vừ
 thay(5,"1. Ví dụ",c("Lợi ích","Việc nào là lợi ích cho học tập?",["Học trực tuyến", "Chơi game quên làm bài", "Chia sẻ tin chưa kiểm tra"],[0],''));
 thay(5,"2. Phát triển",c("Phát triển","Vì sao Internet được dùng rộng rãi? (chọn nhiều)",["Nhiều dịch vụ", "Dễ tiếp cận", "Không cần thiết bị nào", "Tiện lợi"],[0, 1, 3],''));
 hoanThien();
+bo(`1 O Xếp các bước đặt vé qua mạng.|Truy cập trang bán vé|Chọn chuyến bay|Điền thông tin|Thanh toán`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Có Internet, ta mua vé, học bài, chuyển tiền và làm nhiều việc khác mà không cần phải đến tận nơi.";
+P[1].chot[0]="Internet là mạng lớn nối các mạng máy tính ở khắp nơi trên thế giới lại với nhau để trao đổi thông tin.";
+P[1].chot[3]="Trên Internet có nhiều dịch vụ quen thuộc như trang web (WWW), máy tìm kiếm, thư điện tử và nhiều dịch vụ khác.";
+P[3].chot[0]="Internet giúp mọi người gửi và nhận thông tin với nhau nhanh chóng, dù đang ở rất xa nhau.";
+P[3].chot[1]="Nhờ Internet, em có thể học trực tuyến, còn nhiều người có thể làm việc từ xa ngay tại nhà.";
+P[3].chot[3]="Em không nên lên mạng liên tục nhiều giờ, vì dễ mỏi mắt, mệt người và ảnh hưởng đến việc học.";
+P[4].chot[0]="Internet có phạm vi toàn cầu, nghĩa là người ở bất cứ nước nào có kết nối đều có thể tham gia.";
+P[5].chot[0]="Khi dùng Internet và công cụ AI, em nên chọn lọc thông tin và chỉ dùng cho những mục đích đúng đắn.";

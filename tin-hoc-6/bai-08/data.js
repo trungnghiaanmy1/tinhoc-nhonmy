@@ -20,3 +20,14 @@ m('Nút lệnh','',[['Compose','Subject','Send','Sign out']],[['Soạn thư mớ
 {n:'4',t:'Vận dụng',b:[canh([['📧','“Bạn trúng thưởng!”'],['🔗','Bấm vào đây'],['⚠️','Người gửi lạ']]),c('Thư lạ','Nhận được thư như trên, em nên',['Không mở liên kết, xoá thư','Bấm xem ngay','Chuyển cho bạn bè'],0,''),f('Viết thư','Viết chủ đề và 2 câu nội dung thư chúc mừng bạn.')],chot:['Cảnh giác với thư lạ và tệp đính kèm.']}];
 P[3].b.push('<h3>Câu 3. THỰC HÀNH THỰC TẾ CÁCH TẠO THƯ ĐIỆN TỬ</h3>'.replace('<h3>','<b style="font-size:1.2em">').replace('</h3>','</b>')+'<p>Em vào trang thực hành để tập tạo tài khoản và gửi thư.</p><p><a class="nut" href="https://trungnghiaanmy1.github.io/tao_email/" target="_blank" rel="noopener">🚀 Vào trang thực hành</a></p>');
 hoanThien();
+bo(`1 O Xếp các cách gửi thư từ cũ đến mới.|Bồ câu đưa thư|Gửi qua bưu điện|Thư điện tử
+2.2 C Thư quảng cáo gửi hàng loạt ngoài ý muốn gọi là|thư rác|bản nháp|thư đã gửi
+2.3 O Xếp các bước gửi thư.|Đăng nhập|Soạn thư|Gửi thư|Đăng xuất`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Thư điện tử là cách trao đổi thông tin hiện đại, gửi đi gần như ngay lập tức qua mạng máy tính.";
+P[1].chot[0]="Thư điện tử là thư được soạn, gửi và nhận bằng các thiết bị điện tử như máy tính hoặc điện thoại.";
+P[1].chot[2]="Dịch vụ thư điện tử cho phép em soạn, gửi, nhận, chuyển tiếp thư, đồng thời lưu trữ và sắp xếp thư.";
+P[2].chot[0]="Ưu điểm của thư điện tử là gửi rất nhanh, chi phí thấp và dùng được ở bất cứ nơi nào có mạng.";
+P[2].chot[1]="Nhược điểm là phải có mạng mới dùng được và dễ gặp virus, thư rác hoặc thư giả mạo để lừa đảo.";
+P[3].chot[0]="Khi dùng thư, em đăng nhập, đọc hoặc soạn thư, gửi đi và nhớ đăng xuất nếu dùng máy chung.";
+P[5].chot[0]="Gặp thư lạ hoặc tệp đính kèm không rõ nguồn gốc, em đừng mở vì chúng có thể chứa mã độc.";

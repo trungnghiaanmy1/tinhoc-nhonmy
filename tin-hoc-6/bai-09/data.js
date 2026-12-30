@@ -21,3 +21,12 @@ c('Mật khẩu mạnh','Mật khẩu nào mạnh nhất?',['123456','minh2014',
 {n:'3',t:'Luyện tập',b:[m('An toàn hay không?','',[['An toàn','Không an toàn']],[['Đăng ảnh thẻ học sinh lên mạng','Không an toàn'],['Đăng xuất ở máy dùng chung','An toàn'],['Hỏi cha mẹ khi gặp tin lạ','An toàn'],['Dùng một mật khẩu cho mọi nơi','Không an toàn']],''),f('Giữ bí mật','Nêu một cách giữ bí mật thông tin cá nhân.')],chot:['Nghĩ kĩ trước khi chia sẻ.']},
 {n:'4',t:'Vận dụng',b:[canh([['📱','Tin nhắn lạ'],['💰','Đòi mã xác nhận']]),c('Mã xác nhận','Có người xin mã xác nhận gửi về điện thoại, em',['Không cung cấp, báo người lớn','Đọc cho họ','Gửi ảnh chụp màn hình'],0,''),f('Quy tắc của em','Viết 2 quy tắc em sẽ thực hiện khi dùng Internet.')],chot:['Khi gặp chuyện trên mạng, hãy nói với người lớn tin cậy.']}];
 hoanThien();
+bo(`1 M Máy của Minh có dấu hiệu gì?|Tự mở trang lạ=Nhiễm mã độc|Đòi nạp tiền để mở tệp=Tống tiền|Tin báo trúng thưởng=Lừa đảo
+2.3 X Ở máy dùng chung em cần (chọn nhiều)|Đăng xuất|Không lưu mật khẩu|!Để lại trang cá nhân đang mở
+3 C Nhận tệp lạ từ người không quen, em|không mở|mở xem thử|gửi cho bạn`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Trước khi tải hay cài một phần mềm, em cần xem nguồn có tin cậy không để tránh làm hỏng máy.";
+P[1].chot[0]="Dùng Internet thiếu cẩn thận có thể khiến em bị lộ thông tin cá nhân hoặc máy bị nhiễm virus, mã độc.";
+P[3].chot[1]="Thông tin của mỗi người và của tập thể được pháp luật bảo vệ, không ai được tự ý lấy hay phát tán.";
+P[4].chot[0]="Trước khi chia sẻ điều gì lên mạng, em hãy dừng lại nghĩ xem nó có đúng và có làm ai tổn thương không.";
+P[5].chot[0]="Khi gặp chuyện khiến em lo sợ trên mạng, hãy kể ngay với bố mẹ, thầy cô hoặc người lớn tin cậy.";

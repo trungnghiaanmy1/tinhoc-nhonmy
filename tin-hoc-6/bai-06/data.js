@@ -28,3 +28,9 @@ thay(3,"Ghi lại",c("Đánh dấu trang","Nút nào giúp lưu địa chỉ tra
 thay(5,"1. So sánh",c("So sánh","Trang web khác sách ở điểm nào?",["Nối với nhau bằng liên kết", "Có chữ", "Có hình"],[0],''));
 thay(5,"3. AI",c("Kiểm chứng","Đọc tóm tắt do AI tạo, em nên làm gì?",["Mở nguồn gốc để kiểm tra", "Tin ngay", "Chia sẻ liền cho bạn"],[0],''));
 hoanThien();
+bo(`1 O Xếp từ nhỏ đến lớn.|Trang web|Website|World Wide Web`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Mạng thông tin toàn cầu (WWW) chỉ là một trong nhiều dịch vụ trên Internet, không phải là toàn bộ Internet.";
+P[2].chot[0]="Trình duyệt là phần mềm giúp em mở và xem các trang web, ví dụ Google Chrome, Cốc Cốc hay Firefox.";
+P[4].chot[0]="Nhiều trang web liên quan hợp thành một website, còn tất cả website liên kết với nhau tạo thành WWW.";
+P[5].chot[0]="Trước khi tin hoặc chia sẻ một thông tin, em luôn cần xem nó đến từ đâu và có đáng tin cậy không.";

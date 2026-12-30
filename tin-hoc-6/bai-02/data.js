@@ -38,3 +38,6 @@ thay(4,"2. Lợi ích",c("Trong y tế","Máy tính giúp bác sĩ việc gì? (
 thay(4,"3. Trợ lí ảo (AI)",c("Trợ lí ảo","Trợ lí ảo nghe em hỏi là hoạt động nào?",["Thu nhận", "Lưu trữ", "Xử lí", "Truyền"],[0],''));
 truoc(2,'Ghép thành phần',canh([['⌨️','Bàn phím'],['💾','Ổ nhớ'],['🧠','Chip'],['🖥️','Màn hình']]));
 hoanThien();
+// Chốt kiến thức viết đầy đủ
+P[1].chot[2]="Thu nhận, lưu trữ, xử lí và truyền thông tin diễn ra nối tiếp nhau và hỗ trợ lẫn nhau trong mọi việc em làm.";
+P[3].chot[0]="Muốn biết đó là hoạt động nào, em hãy xem mình đang làm gì với thông tin: nhận vào, giữ lại, biến đổi hay chia sẻ.";

@@ -12,3 +12,14 @@ S('2.1','Chương trình máy tính',[K('🧠~Thuật toán;⌨️~Lập trình;
 S('2.2','Thực hành tính lãi, lỗ',['<div class="kv">🚩 Khi bấm cờ xanh → hỏi, đặt <b>a</b> (tiền bán) → hỏi, đặt <b>b</b> (vật liệu) → nếu a ≥ b thì nói <b>lãi a − b</b>, nếu không nói <b>lỗ b − a</b></div>',C('Thử 1','a = 500, b = 300 (nghìn đồng). Kết quả?','Lãi 200|Lỗ 200|Lãi 0'),C('Thử 2','a = 200, b = 250. Kết quả?','Lỗ 50|Lãi 50|Lãi 0'),C('Thử 3','a = 100, b = 100. Kết quả?','Lãi 0|Lỗ 100|Lãi 100')],'Xác định đầu vào, đầu ra → mô tả thuật toán → viết chương trình → chạy thử.'),
 S('3','Luyện tập – vận dụng',[C('Chạy thử','Vì sao cần chạy thử nhiều trường hợp?','Để kiểm tra chương trình đúng|Để máy chạy chậm|Để đổi màu màn hình'),f('Dự đoán','Nêu một bộ số để thử chương trình và dự đoán kết quả.')],'Thử nhiều trường hợp và dự đoán kết quả.')];
 hoanThien();
+bo(`1 O Xếp quá trình làm ra chương trình.|Hiểu bài toán|Nghĩ thuật toán|Viết chương trình|Chạy thử
+2.1 C Máy tính thực hiện chương trình|đúng theo từng lệnh|tuỳ ý thích|theo cảm xúc
+2.1 M Khối Scratch thuộc nhóm nào?|Khi bấm cờ xanh=Sự kiện|Hỏi và đợi=Cảm biến|Nói Xin chào=Hiển thị
+2.2 C Khối “nếu… thì… nếu không” là cấu trúc|rẽ nhánh|lặp|tuần tự
+3 C a = 900, b = 700 thì chương trình báo|Lãi 200|Lỗ 200|Lãi 1600
+3 X Khi chương trình sai, em nên (chọn nhiều)|Kiểm tra từng lệnh|Thử lại với số khác|!Xoá máy tính`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Muốn người khác hay máy móc làm đúng ý mình, ta cần đưa ra chỉ dẫn thật rõ ràng.";
+P[1].chot[0]="Chương trình là cách viết thuật toán bằng ngôn ngữ mà máy tính hiểu được và thực hiện theo.";
+P[1].chot[1]="Một chương trình thường nhận dữ liệu đầu vào, xử lí theo các lệnh rồi trả ra kết quả.";
+P[3].chot[0]="Em nên thử chương trình với nhiều bộ số khác nhau và so kết quả với điều mình dự đoán.";

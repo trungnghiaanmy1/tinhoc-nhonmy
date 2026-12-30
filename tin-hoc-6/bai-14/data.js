@@ -14,3 +14,16 @@ S('2.3','Tạo trang bìa',[K('➕~Insert;📕~Cover Page;🖼️~Thay hình'),C
 S('3','Hoàn thiện và báo cáo',[M('Điểm chấm','Theo phiếu đánh giá.','4 điểm|3 điểm|2 điểm|1 điểm','Đủ nội dung=4 điểm;Trình bày, định dạng=3 điểm;Hợp tác=2 điểm;Thuyết trình=1 điểm'),f('Giới thiệu','Vì sao nhóm em đưa nội dung này vào sổ?')],'Cả lớp góp ý, thống nhất bản chung.'),
 S('4','Vận dụng',[C('Chia sẻ','Chia sẻ sổ lưu niệm thế nào cho an toàn?','Chỉ gửi cho lớp, thầy cô, phụ huynh|Đăng công khai|Kèm địa chỉ, ngày sinh'),C('Ảnh và AI','Đưa ảnh bạn vào công cụ AI khi','Được bạn và người lớn đồng ý|Lúc nào cũng được|Bạn không biết')],'Tôn trọng thông tin cá nhân của người khác.')];
 hoanThien();
+bo(`1 O Xếp quy trình làm sổ lưu niệm.|Lên ý tưởng|Thu thập nội dung|Ghép và định dạng|Trình bày trước lớp
+2.1 C Trước khi ghép, các tệp nên|đặt tên rõ ràng, cùng thư mục|nằm rải rác|bị xoá
+2.2 X Ảnh trong sổ nên (chọn nhiều)|Rõ nét|Được bạn đồng ý|!Che kín chữ
+2.3 X Trang bìa nên có (chọn nhiều)|Tên sổ|Tên lớp, năm học|!Mật khẩu email
+3 C Nhận góp ý của nhóm bạn, em nên|lắng nghe và chỉnh sửa|bỏ qua hết|giận bạn
+4 C Gửi sổ bản mềm cho cả lớp nên dùng|thư điện tử của lớp|trang công khai lạ|tin rác`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Sổ lưu niệm của lớp được ghép từ những sản phẩm mà các nhóm đã làm ở các bài trước.";
+P[1].chot[0]="Dùng lệnh ghép nội dung từ tệp khác sẽ nhanh hơn và ít sai hơn so với gõ lại từng đoạn.";
+P[2].chot[0]="Để cuốn sổ hoàn chỉnh, em vận dụng định dạng, chèn hình, lập bảng và công cụ tìm, thay thế.";
+P[3].chot[0]="Trang bìa là phần người đọc thấy đầu tiên, cần cho biết cuốn sổ nói về điều gì, của lớp nào.";
+P[4].chot[0]="Cả lớp cùng xem, góp ý và chỉnh sửa để thống nhất một bản sổ lưu niệm chung.";
+P[5].chot[0]="Khi làm và chia sẻ sản phẩm, em phải giữ gìn thông tin cá nhân của thầy cô và bạn bè.";

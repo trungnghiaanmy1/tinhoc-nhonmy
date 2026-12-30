@@ -8,7 +8,7 @@ P.forEach(p=>{let n=0;p.b=p.b.map(q=>{if(typeof q==='string')return q.startsWith
 q.q=sach(q.q||'');q.t=`Câu ${++n}. `+sach(q.t).replace(/^Câu \d+( và \d+)?[:.]?\s*|^\d\.\s*/,'');
 if(q.k==='c'){const o=tron(q.o.length);q.a=q.a.map(a=>o.indexOf(a)).sort();q.o=o.map(i=>q.o[i])}
 if(q.k==='m'){q.r=tron(q.r.length).map(i=>q.r[i]);q.cols=q.cols.map(c=>c.every(x=>x.length<16)?c:tron(c.length).map(i=>c[i]))}
-return q})})}
+if(q.k==='o')q.d=tron(q.o.length);return q})})}
 function hoiTen(room){return new Promise(xong=>{const d=document.createElement('div');d.className='phu';document.body.append(d);
 const nhap=(cu='')=>{d.innerHTML=`<div class="hopten"><div class="to">🎒</div><h2>Vào lớp học</h2><p class="ma">Mã lớp: <b>${esc(room)}</b></p><input maxlength="40" placeholder="Nhập họ và tên của em" value="${esc(cu)}"><button class="send">OK</button></div>`;
 const i=d.querySelector('input'),ok=()=>{const t=i.value.trim();if(t)hoi(t);else i.focus()};d.querySelector('button').onclick=ok;i.onkeydown=e=>{if(e.key==='Enter')ok()};i.focus()};
@@ -26,3 +26,14 @@ function hieuUng(kieu,chu){cho=cho.then(()=>new Promise(xong=>{const d=document.
 if(kieu==='khen'){keu([523,659,784,1047],'triangle');voTay()}else if(kieu==='sai')keu([220,165],'sawtooth');else keu([1319,1760],'sine');setTimeout(()=>{d.remove();xong()},4000)}))}
 function baoHS(x,cu,s){for(const a in x){const n=x[a],o=cu[a]||{};if(JSON.stringify(n)===JSON.stringify(o))continue;const k=a.replace('_','.'),[i,j]=k.split('.'),q=P[i]?.b[j];if(!q)continue;const c=`CÂU ${q.t.match(/\d+/)} (${phan(P[i])})`.toUpperCase();
 if(n.lai&&n.lai!==o.lai)hieuUng('sai',`❌ ${c}: ĐÁP ÁN CHƯA ĐÚNG, EM THỬ TRẢ LỜI LẠI NHÉ!`);else if(q.k!=='f'&&n.l&&/khen/.test(n.m||''))hieuUng('khen',`🎉 CHÚC MỪNG EM ĐÃ ĐƯỢC KHEN VÌ LÀM ĐÚNG ${c}!`);else if(q.k!=='f'&&s['sai'+k])hieuUng('sai',`❌ ${c}: ĐÁP ÁN CHƯA ĐÚNG, EM THỬ TRẢ LỜI LẠI NHÉ!`);else hieuUng('tin',`🔔 THẦY CÔ ĐÃ NHẬN XÉT ${c} CỦA EM, EM HÃY VÀO XEM NHÉ!`)}}
+const xepHTML=(q,k,v)=>'<div class="xep">'+v.map((x,i)=>`<div draggable="true" data-drag="${k}" data-i="${i}"><b>${i+1}</b><span>${q.o[x]}</span><p><button data-mv="${k}" data-i="${i}" data-to="${i-1}">◀</button><button data-mv="${k}" data-i="${i}" data-to="${i+1}">▶</button></p></div>`).join('')+'</div><small>Kéo thả thẻ hoặc bấm ◀ ▶ để sắp xếp.</small>';
+const doi_cho=(v,i,j)=>{if(j<0||j>=v.length)return v;const w=[...v];w.splice(j,0,...w.splice(i,1));return w};
+function thanhMuc(){const n=document.createElement('nav');n.className='thanhmuc';n.innerHTML=P.map((p,i)=>`<a href="#m${i}">${['1','3','4'].includes(p.n)?'':p.n+' '}${p.t}</a>`).join('');document.getElementById('bai').before(n)}
+// Thêm câu hỏi vào cuối mỗi mục, giữ nguyên thứ tự câu cũ để không lệch bài đã lưu
+function bo(text){text.trim().split('\n').forEach(dong=>{const[dau,...r]=dong.split('|'),[,n,k,hoi]=dau.match(/^(\S+) (\w) (.*)$/),p=P.find(x=>x.n===n);let h=[...hoi].reduce((a,c)=>(a*31+c.charCodeAt(0))%99991,7);
+const tron=m=>{const a=[...Array(m).keys()];for(let i=m-1;i>0;i--){h=(h*75+74)%65537;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}if(a.every((x,i)=>x===i))a.reverse();return a};
+const so=`Câu ${p.b.filter(x=>x.k).length+1}. `;let q;
+if(k==='C'||k==='X'){const o=r.map(x=>x.replace(/^!/,'')),dung=k==='C'?[0]:r.flatMap((x,i)=>x[0]==='!'?[]:[i]),t=tron(o.length);q={k:'c',t:so+(k==='C'?'Chọn đáp án':'Chọn nhiều đáp án'),q:hoi,o:t.map(i=>o[i]),a:dung.map(i=>t.indexOf(i)).sort(),h:''}}
+else if(k==='O')q={k:'o',t:so+'Kéo thả sắp xếp',q:hoi,o:r,d:tron(r.length)};
+else{const c=r.map(x=>x.split('='));q={k:'m',t:so+'Ghép đôi',q:hoi,cols:[[...new Set(c.map(x=>x[1]))].sort()],r:tron(c.length).map(i=>c[i]),h:''}}
+p.b.push(q)})}

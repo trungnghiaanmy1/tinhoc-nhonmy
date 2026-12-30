@@ -13,3 +13,15 @@ S('2.2','Cấu trúc lặp',[K('🐱~Mèo;👣~Đi 10 bước;🧱❓~Chạm bi�
 S('3','Luyện tập',[C('Nhận dạng lặp','Câu nào là cấu trúc lặp?','Còn bài chưa làm thì làm tiếp đến khi hết|Nếu mai mưa, em mang áo mưa|Nếu được nghỉ thì du lịch, không thì ở nhà'),C('Thư lạ','“Nếu thư người lạ có tệp đính kèm thì không mở” là','Rẽ nhánh dạng thiếu|Lặp|Tuần tự')],'“Nếu… thì” là rẽ nhánh; “đến khi…” là lặp.'),
 S('4','Vận dụng',[C('Điểm danh','Gọi tên đến hết danh sách, ai không trả lời thì đánh dấu vắng. Cần dùng (chọn nhiều)','Cấu trúc lặp|Cấu trúc rẽ nhánh|Không cần cấu trúc nào',2),f('Ví dụ của em','Nêu một việc hằng ngày có cấu trúc lặp và điều kiện dừng.')],'Các cấu trúc có thể lồng vào nhau.')];
 hoanThien();
+bo(`1 O Xếp một lượt chơi.|Đọc phiếu|Nghe trả lời|Kiểm tra đúng sai|Cộng điểm nếu đúng
+2.1 C “Đọc số, viết số, đọc to số” là cấu trúc|tuần tự|rẽ nhánh|lặp
+2.1 C Trong sơ đồ khối, điều kiện được vẽ bằng hình|thoi|elip|tròn
+2.2 C “Vỗ tay 5 lần” là việc|lặp 5 lần|rẽ nhánh|làm một lần
+3 M Cấu trúc nào?|Tưới đến khi đất đủ ẩm=Lặp|Nếu đói thì ăn=Rẽ nhánh|Mở cửa rồi bước vào=Tuần tự
+4 C Lặp mà không có điều kiện kết thúc thì|không bao giờ dừng|dừng ngay|chạy một lần`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Trong cuộc sống có việc chỉ làm khi đủ điều kiện, lại có việc phải lặp đi lặp lại nhiều lần.";
+P[1].chot[0]="Cấu trúc tuần tự là các việc được thực hiện lần lượt, hết việc này mới đến việc kế tiếp.";
+P[2].chot[1]="Chỉ cần ba cấu trúc tuần tự, rẽ nhánh và lặp là có thể mô tả được mọi thuật toán.";
+P[3].chot[0]="Cụm từ “nếu… thì” thường báo hiệu rẽ nhánh, còn “lặp lại… đến khi” báo hiệu cấu trúc lặp.";
+P[4].chot[0]="Các cấu trúc có thể lồng vào nhau, ví dụ trong một vòng lặp lại có bước kiểm tra điều kiện.";

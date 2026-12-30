@@ -14,3 +14,14 @@ S('2.3','Thực hành bằng phần mềm',[K('💻~Mở phần mềm;📄~New;�
 S('3','Luyện tập',[C('Nhánh an toàn','Sơ đồ “An toàn thông tin” gồm những nhánh nào? (chọn nhiều)','Nguy cơ|Quy tắc an toàn|Cách bảo vệ tài khoản|Món ăn',3),C('Chủ đề chính','Chủ đề chính nên đặt ở đâu?','Ở giữa|Góc dưới|Ngoài trang')],'Xác định chủ đề trước khi thêm nhánh.'),
 S('4','Vận dụng',[C('AI gợi ý','AI gợi ý các nhánh, em nên','Xem lại, chọn lọc ý đúng và phù hợp|Chép hết|Bỏ hết không đọc'),f('Ôn tập','Em sẽ vẽ sơ đồ tư duy cho môn nào? Nêu 3 nhánh.')],'Sơ đồ tư duy giúp ôn tập hiệu quả.')];
 hoanThien();
+bo(`1 X Trang sổ lưu niệm dễ xem khi (chọn nhiều)|Có chủ đề rõ|Chia thành nhóm ý|!Viết liền một đoạn
+2.1 M Thành phần trong sơ đồ tư duy.|Tên lớp em ở giữa=Chủ đề chính|Thầy cô=Nhánh|Cô chủ nhiệm=Ý chi tiết
+2.2 C Trên mỗi nhánh nên viết|từ khoá ngắn gọn|cả đoạn văn|không viết gì
+2.3 O Xếp thao tác dùng phần mềm.|Mở phần mềm|Đặt chủ đề chính|Thêm nhánh|Lưu tệp
+3 C Muốn thêm ý nhỏ cho một nhánh, em|chọn nhánh đó rồi thêm chủ đề con|tạo tệp mới|xoá nhánh`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Khi có nhiều ý tưởng và thông tin, ta cần sắp xếp rõ ràng thì mới dễ theo dõi và ghi nhớ.";
+P[1].chot[1]="Sơ đồ tư duy giúp em nhớ lâu, tổng hợp được các ý chính và nhìn thấy mối liên hệ giữa chúng.";
+P[3].chot[0]="Vẽ sơ đồ bằng phần mềm giúp tạo nhanh, thêm bớt nhánh dễ dàng và gửi cho bạn bè thuận tiện.";
+P[4].chot[0]="Em nên xác định chủ đề chính trước, rồi mới lần lượt thêm các nhánh và ý chi tiết.";
+P[5].chot[0]="Dùng sơ đồ tư duy để hệ thống lại bài học sẽ giúp việc ôn tập nhẹ nhàng và hiệu quả hơn.";

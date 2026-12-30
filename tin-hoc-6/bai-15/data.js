@@ -13,3 +13,14 @@ S('2.2','Mô tả thuật toán',[K('⬭~Bắt đầu, kết thúc;▱~Vào, ra;
 S('3','Luyện tập',[M('Tính trung bình cộng a, b','','Bước 1|Bước 2|Bước 3|Bước 4','Nhập a, b=Bước 1;Tổng ← a + b=Bước 2;TBC ← Tổng : 2=Bước 3;Thông báo TBC=Bước 4')],'Nhập đầu vào → xử lí → trả đầu ra.'),
 S('4','Vận dụng',[C('Chạy thử','Điểm Toán 8, Văn 7, Anh 9. Điểm trung bình là','8|7|9'),f('Kiểm tra AI','Nhờ AI viết các bước giải, em kiểm tra thế nào?')],'Kiểm tra thuật toán bằng cách chạy thử với số cụ thể.')];
 hoanThien();
+bo(`1 X Đâu là việc có trình tự rõ ràng? (chọn nhiều)|Gấp áo|Nấu cơm|!Một đám mây trôi
+2.1 C Đầu ra của việc nấu cơm là|nồi cơm chín|gạo|nước
+2.2 O Xếp thuật toán rửa tay.|Làm ướt tay|Xoa xà phòng|Chà sạch|Xả nước|Lau khô
+3 C Tính diện tích hình chữ nhật, đầu vào là|chiều dài, chiều rộng|diện tích|chu vi
+4 M Phân biệt trong bài toán tìm số lớn hơn.|Hai số a, b=Đầu vào|So sánh a với b=Bước xử lí|Số lớn hơn=Đầu ra`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Muốn có kết quả như mong đợi, ta phải thực hiện các bước theo đúng trình tự của công việc.";
+P[1].chot[0]="Thuật toán là một dãy các chỉ dẫn rõ ràng, làm theo đúng thứ tự thì giải quyết được nhiệm vụ.";
+P[1].chot[1]="Đầu vào là những gì ta có lúc bắt đầu, còn đầu ra là kết quả nhận được sau khi làm xong.";
+P[3].chot[0]="Một thuật toán thường đi theo ba chặng: nhận đầu vào, xử lí qua các bước rồi trả ra kết quả.";
+P[4].chot[0]="Để biết thuật toán đúng hay chưa, em hãy chạy thử từng bước với vài con số cụ thể.";

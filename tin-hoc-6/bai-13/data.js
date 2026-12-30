@@ -13,3 +13,15 @@ S('2.2','Thực hành',[K('🔎~Find;🔁~Replace;✅~Kiểm tra lại'),M('Phí
 S('3','Luyện tập',[M('Thứ tự thay thế','','Bước 1|Bước 2|Bước 3|Bước 4|Bước 5','Nháy thẻ Home=Bước 1;Chọn Replace=Bước 2;Gõ từ cần tìm=Bước 3;Gõ từ thay thế=Bước 4;Nháy nút Replace=Bước 5'),C('Xem kết quả','Muốn xem lần lượt các kết quả tìm được, em','Nháy mũi tên lên, xuống ở khung Navigation|Đóng tệp|In tệp')],'Thực hiện đúng thứ tự.'),
 S('4','Vận dụng',[C('AI sửa lỗi','Gợi ý sửa lỗi của AI em nên','Đọc lại rồi mới chấp nhận|Chấp nhận hết|Không bao giờ xem'),f('Sổ lưu niệm','Nêu một trường hợp em cần thay thế từ trong sổ lưu niệm.')],'Đọc kĩ trước khi chấp nhận.')];
 hoanThien();
+bo(`1 O Xếp các việc khi đổi công thức kem.|Mở tệp|Tìm “dưa hấu”|Thay bằng “xoài”|Đọc kiểm tra lại
+2.1 C Công cụ Find giúp em|tìm vị trí từ cần tìm|vẽ hình|in ảnh
+2.2 C Chỉ muốn thay một số chỗ, em dùng|Replace từng chỗ|Replace All|Delete
+3 M Phím nào cho việc gì?|Ctrl + F=Tìm|Ctrl + H=Thay thế|Ctrl + Z=Hoàn tác
+4 C Thay “an” bằng “bình” bằng Replace All có thể|đổi nhầm cả chữ trong từ khác|luôn đúng|không đổi gì`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Muốn đổi một từ trong văn bản, em có thể tự tìm sửa từng chỗ hoặc dùng công cụ có sẵn.";
+P[1].chot[0]="Công cụ Find and Replace giúp tìm và thay từ trong cả tài liệu nhanh chóng, hạn chế bỏ sót.";
+P[2].chot[0]="Vào Home → Find để tìm một từ, còn Home → Replace để thay từ đó bằng từ khác.";
+P[2].chot[1]="Replace All thay mọi chỗ cùng lúc, nên em cần đọc kiểm tra lại để tránh đổi nhầm.";
+P[3].chot[0]="Em thực hiện lần lượt từng bước: mở lệnh, gõ từ cần tìm, gõ từ thay thế rồi mới bấm thay.";
+P[4].chot[0]="Gợi ý sửa lỗi của máy không phải lúc nào cũng đúng, em hãy đọc kĩ trước khi chấp nhận.";

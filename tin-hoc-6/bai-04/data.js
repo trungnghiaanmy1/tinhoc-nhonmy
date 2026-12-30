@@ -31,3 +31,9 @@ truoc(3,'Câu 2',canh([['🖥️','Máy để bàn (cắm dây)'],['💻','Lapto
 thay(4,"1. Thư viện",c("Thư viện","Nối 5 máy tính thư viện thành mạng cần thiết bị nào?",["Bộ chuyển mạch", "Máy chiếu", "Loa"],[0],''));
 thay(4,"3. AI",c("Mất mạng","Trợ lí ảo trực tuyến khi mất mạng sẽ",["Không gửi được câu hỏi đi", "Trả lời nhanh hơn", "Tự nối lại bằng pin"],[0],''));
 hoanThien();
+bo(`1 O Xếp việc lắp mạng ở nhà theo thứ tự hợp lí.|Chuẩn bị thiết bị|Nối thiết bị với bộ định tuyến|Bật nguồn|Kiểm tra truy cập
+2.2 M Thiết bị này làm gì?|Máy tính=Đầu cuối|Bộ chia=Kết nối|Phần mềm truyền thông=Phần mềm mạng`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Các mạng lưới quanh ta có điểm chung là nối nhiều thành viên lại với nhau để cùng chia sẻ một thứ gì đó.";
+P[2].chot[0]="Thiết bị đầu cuối là những thiết bị em dùng trực tiếp để gửi và nhận thông tin, như máy tính, điện thoại, máy in.";
+P[2].chot[3]="Nhờ kết nối không dây, em có thể cầm thiết bị đi lại trong vùng phủ sóng mà vẫn giữ được mạng.";
