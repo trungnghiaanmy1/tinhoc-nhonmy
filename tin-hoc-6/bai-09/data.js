@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 9, "ten": "An toàn thông tin trên Internet", "khoa": "tin6-bai09-v5", "muctieu": ["Biết tác hại, nguy cơ khi dùng Internet.", "Nêu và thực hiện được quy tắc an toàn.", "Bảo vệ và chia sẻ thông tin an toàn."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 15, "ten": "Thuật toán", "khoa": "tin6-bai15-v5", "muctieu": ["Nêu được khái niệm thuật toán, đầu vào, đầu ra.", "Mô tả được thuật toán bằng liệt kê và sơ đồ khối."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

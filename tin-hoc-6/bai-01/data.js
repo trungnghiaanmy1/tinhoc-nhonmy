@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 1, "ten": "Thông tin và dữ liệu", "khoa": "tin6-bai01-v5", "muctieu": ["Nhận biết sự khác nhau giữa thông tin và dữ liệu.", "Phân biệt thông tin với vật mang tin.", "Nêu được ví dụ về mối quan hệ giữa thông tin và dữ liệu.", "Nêu được ví dụ về tầm quan trọng của thông tin."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

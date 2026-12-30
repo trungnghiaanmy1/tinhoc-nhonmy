@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 4, "ten": "Mạng máy tính", "khoa": "tin6-bai04-v5", "muctieu": ["Nêu được mạng máy tính là gì và lợi ích của nó.", "Kể được tên những thành phần chính của mạng máy tính.", "Nêu được ví dụ mạng không dây tiện dụng hơn mạng có dây."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

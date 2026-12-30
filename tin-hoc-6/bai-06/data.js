@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 6, "ten": "Mạng thông tin toàn cầu", "khoa": "tin6-bai06-v5", "muctieu": ["Trình bày sơ lược WWW, website, địa chỉ website, trình duyệt.", "Xem và nêu được thông tin chính trên trang web.", "Khai thác được thông tin trên một số trang web thông dụng."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

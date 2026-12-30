@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 12, "ten": "Trình bày thông tin ở dạng bảng", "khoa": "tin6-bai12-v5", "muctieu": ["Trình bày được thông tin ở dạng bảng.", "Tạo và chỉnh sửa được bảng."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

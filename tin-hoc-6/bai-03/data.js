@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 3, "ten": "Thông tin trong máy tính", "khoa": "tin6-bai03-v5", "muctieu": ["Giải thích được việc biểu diễn thông tin chỉ với hai kí hiệu 0 và 1.", "Biết bit là đơn vị nhỏ nhất trong lưu trữ thông tin.", "Nêu được tên và độ lớn các đơn vị đo dung lượng.", "Ước lượng được khả năng lưu trữ của các thiết bị nhớ."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

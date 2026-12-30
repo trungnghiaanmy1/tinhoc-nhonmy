@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 5, "ten": "Internet", "khoa": "tin6-bai05-v5", "muctieu": ["Biết Internet là gì.", "Nêu được một số đặc điểm chính của Internet.", "Nêu được một số lợi ích chính của Internet."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 14, "ten": "Hoàn thiện sổ lưu niệm", "khoa": "tin6-bai14-v5", "muctieu": ["Ghép được các nội dung đã có.", "Bổ sung nội dung, tạo trang bìa và trình bày sản phẩm."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

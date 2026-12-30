@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 16, "ten": "Các cấu trúc điều khiển", "khoa": "tin6-bai16-v5", "muctieu": ["Nhận biết cấu trúc tuần tự, rẽ nhánh, lặp.", "Mô tả được thuật toán có các cấu trúc đó."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

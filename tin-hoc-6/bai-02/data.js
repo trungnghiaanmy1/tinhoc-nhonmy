@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 2, "ten": "Xử lí thông tin", "khoa": "tin6-bai02-v5", "muctieu": ["Nêu được các hoạt động cơ bản trong xử lí thông tin.", "Giải thích được máy tính là công cụ hiệu quả để xử lí thông tin, nêu được ví dụ."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

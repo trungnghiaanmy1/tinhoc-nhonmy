@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 6, "so": 8, "ten": "Thư điện tử", "khoa": "tin6-bai08-v5", "muctieu": ["Biết thư điện tử, tài khoản, địa chỉ thư.", "Nêu được ưu, nhược điểm; đăng nhập, soạn, gửi, đăng xuất được."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});
