@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 8, "so": 3, "ten": "Khai thác thông tin số", "khoa": "tin8-bai03-v5", "muctieu": ["Tìm và đánh giá được thông tin.", "Xử lí, trình bày thông tin phục vụ chủ đề."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

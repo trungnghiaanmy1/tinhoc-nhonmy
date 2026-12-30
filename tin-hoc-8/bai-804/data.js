@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 8, "so": 4, "ten": "Đạo đức và văn hoá trong sử dụng công nghệ số", "khoa": "tin8-bai04-v5", "muctieu": ["Nhận biết biểu hiện vi phạm khi dùng công nghệ số.", "Tạo sản phẩm số đúng pháp luật, có văn hoá."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

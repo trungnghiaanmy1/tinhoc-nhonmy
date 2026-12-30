@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 7, "so": 2, "ten": "Phần mềm máy tính", "khoa": "tin7-bai02-v5", "muctieu": ["Phân biệt được hệ điều hành và phần mềm ứng dụng.", "Nhận biết loại tệp qua phần mở rộng."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

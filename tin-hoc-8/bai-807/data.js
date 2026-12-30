@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 8, "so": 7, "ten": "Trình bày dữ liệu bằng biểu đồ", "khoa": "tin8-bai07-v5", "muctieu": ["Chọn được loại biểu đồ phù hợp.", "Tạo và hoàn thiện được biểu đồ."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

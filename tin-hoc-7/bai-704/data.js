@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 7, "so": 4, "ten": "Mạng xã hội và kênh trao đổi thông tin", "khoa": "tin7-bai04-v5", "muctieu": ["Nêu được một số kênh trao đổi thông tin.", "Dùng mạng xã hội đúng độ tuổi, an toàn."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

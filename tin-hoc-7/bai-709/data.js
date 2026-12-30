@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 7, "so": 9, "ten": "Trình bày bảng tính", "khoa": "tin7-bai09-v5", "muctieu": ["Định dạng được số, ngày tháng.", "Chèn, xoá, ẩn, hiện hàng cột; gộp ô."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

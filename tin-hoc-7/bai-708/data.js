@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 7, "so": 8, "ten": "Công cụ hỗ trợ tính toán", "khoa": "tin7-bai08-v5", "muctieu": ["Sử dụng được SUM, AVERAGE, MIN, MAX, COUNT."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

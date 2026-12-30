@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 8, "so": 5, "ten": "Sử dụng bảng tính giải quyết bài toán thực tế", "khoa": "tin8-bai05-v5", "muctieu": ["Phân biệt địa chỉ tương đối và tuyệt đối.", "Sao chép công thức đúng để tính toán."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

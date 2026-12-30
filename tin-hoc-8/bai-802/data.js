@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 8, "so": 2, "ten": "Thông tin trong môi trường số", "khoa": "tin8-bai02-v5", "muctieu": ["Nêu được đặc điểm của thông tin số.", "Nhận biết thông tin đáng tin cậy."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

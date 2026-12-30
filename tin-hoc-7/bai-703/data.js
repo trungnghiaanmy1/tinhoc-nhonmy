@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 7, "so": 3, "ten": "Quản lí dữ liệu trong máy tính", "khoa": "tin7-bai03-v5", "muctieu": ["Đặt tên, tổ chức tệp và thư mục hợp lí.", "Biết sao lưu, đặt mật khẩu, phòng chống virus."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});

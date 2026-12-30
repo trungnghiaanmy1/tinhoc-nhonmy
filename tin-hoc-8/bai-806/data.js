@@ -1,3 +1,4 @@
+const BAI_HOC={"khoi": 8, "so": 6, "ten": "Sắp xếp và lọc dữ liệu", "khoa": "tin8-bai06-v5", "muctieu": ["Sắp xếp được dữ liệu theo tiêu chí.", "Lọc được dữ liệu theo điều kiện."]};
 const c=(t,q,o,a,h,ok)=>({k:'c',t,q,o,a:[].concat(a),h,ok});
 const m=(t,q,cols,r,h,ok)=>({k:'m',t,q,cols,r,h,ok});
 const f=(t,q,mau,tu)=>({k:'f',t,q,mau,tu});
