@@ -29,3 +29,5 @@ P[1].chot[1]="Nếu bị bắt nạt trên mạng, em đừng im lặng chịu �
 P[2].chot[0]="Em chỉ xem những trang phù hợp lứa tuổi, gặp nội dung xấu thì đóng ngay và báo người lớn.";
 P[4].chot[0]="Hãy cẩn thận khi phát ngôn, khi nhận lời kết bạn và trước khi bấm vào một liên kết lạ.";
 P[5].chot[0]="Ứng xử có văn hoá và dùng Internet điều độ giúp em vừa học tốt vừa giữ gìn sức khoẻ.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Tối qua, nhóm chat lớp liên tục có tin chê một bạn. Sáng nay bạn ấy đã rời nhóm và ngồi một mình. Nếu là em, em sẽ làm gì?";

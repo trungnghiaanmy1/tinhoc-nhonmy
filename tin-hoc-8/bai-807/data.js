@@ -27,3 +27,5 @@ P[0].chot[0]="Nhìn vào biểu đồ, ta thấy ngay giá trị nào lớn, nh�
 P[2].chot[0]="Em chọn dữ liệu, vào Insert → Charts, rồi dùng Chart Elements để thêm tiêu đề và nhãn.";
 P[3].chot[0]="Cần tính toán đầy đủ các số liệu trước, sau đó mới dùng chúng để vẽ biểu đồ.";
 P[4].chot[0]="Tuỳ điều muốn trình bày là so sánh, xu hướng hay tỉ lệ mà em chọn loại biểu đồ cho phù hợp.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Chủ nhiệm câu lạc bộ cần báo cáo số thành viên trước toàn trường. Người nghe chỉ có vài giây để nhìn mỗi trang chiếu.";

@@ -25,3 +25,5 @@ bo(`1 O Xếp hành trình một bức ảnh.|Chụp ảnh|Lưu vào máy|Đăng
 P[0].chot[0]="Thông tin số rất dễ sao chép, lan truyền và chỉnh sửa, nên cần cẩn thận khi sử dụng.";
 P[3].chot[0]="Sự kiện là điều có thể kiểm chứng được, còn ý kiến là suy nghĩ riêng của mỗi người.";
 P[4].chot[0]="Khi dựa trên thông tin đúng và đáng tin cậy, ta mới đưa ra được quyết định đúng đắn.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Bà ngoại cất một tấm ảnh giấy cũ đã ố vàng. Cậu ở xa cũng muốn có tấm ảnh ấy. Em giúp gia đình bằng cách nào?";

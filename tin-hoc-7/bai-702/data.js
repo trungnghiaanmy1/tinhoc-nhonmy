@@ -26,3 +26,5 @@ P[0].chot[0]="Máy tính cần cả phần cứng lẫn phần mềm thì mới 
 P[2].chot[0]="Phần mềm ứng dụng giúp em làm những việc cụ thể như soạn văn bản, vẽ tranh hay tính điểm.";
 P[3].chot[0]="Hệ điều hành quản lí chung cả máy, còn phần mềm ứng dụng chỉ phục vụ từng công việc riêng.";
 P[4].chot[0]="Mỗi công việc hợp với một loại phần mềm, chọn đúng phần mềm sẽ làm nhanh và đẹp hơn.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Nhà bạn Hoa vừa mua máy tính mới, đủ màn hình, bàn phím, chuột. Hoa háo hức bật lên để làm văn nhưng máy chưa làm được gì.";

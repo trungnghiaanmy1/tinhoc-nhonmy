@@ -18,6 +18,7 @@ Tạo thư mục bài mới (ví dụ từ bai-901 trở đi), thay danh sách t
 Chỉ thêm câu ở cuối mục bằng `bo(...)`; chèn hay đổi thứ tự câu cũ sẽ làm lệch bài đã lưu.
 
 ## Quy tắc soạn bài
+- Mỗi bài có tình huống mở đầu `P[0].dan` (không thêm vào `P[0].b`). Tóm tắt bài học tự lấy tên và chốt của các mục 2.x.
 - Ít nhất 15 hoạt động tương tác; ít nhất 3 dạng trắc nghiệm; có kéo thả hoặc trò chơi nhỏ.
 - Tự luận không quá 30%: khởi động nên có 1 câu dự đoán gắn với tình huống; luyện tập hoặc vận dụng 1–2 câu.
 - Khởi động có vấn đề rõ ràng. Minh hoạ bằng hình động, bảng; không bảo "xem SGK", không hỏi điều học sinh không thấy trên trang.

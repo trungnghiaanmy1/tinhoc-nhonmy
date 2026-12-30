@@ -21,3 +21,5 @@ P[0].chot[1]="Bảng tính có sẵn nhiều hàm giúp tính nhanh trên cả m
 P[2].chot[1]="Khi tính trung bình, ô trống và ô chứa chữ được bỏ qua, chỉ những ô có số mới được tính.";
 P[3].chot[0]="Cùng một kết quả có thể viết công thức theo nhiều cách, em nên chọn cách ngắn gọn nhất.";
 P[4].chot[0]="Hàm giúp ta tính nhanh, chính xác và tự cập nhật kết quả khi dữ liệu thay đổi.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Bạn lớp trưởng gõ công thức cộng từng ô một. Danh sách càng dài công thức càng rối, chỉ sót một ô là sai cả bảng.";

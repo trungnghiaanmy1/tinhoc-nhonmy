@@ -21,3 +21,5 @@ P[0].chot[1]="Nếu muốn bản in có đường kẻ, em phải kẻ viền ch
 P[1].chot[0]="Kẻ viền và đóng khung đúng chỗ giúp bảng in ra rõ ràng, dễ theo dõi từng hàng, từng cột.";
 P[2].chot[1]="Em chỉ bấm in khi bản xem trước đã đúng ý, như vậy sẽ không lãng phí giấy mực.";
 P[3].chot[0]="Một bảng tính hoàn chỉnh cần số liệu đúng, trình bày rõ ràng và có đường viền khi in.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Trên màn hình, bảng của em có đường lưới rất rõ. Nhưng khi in ra giấy để dán lên bảng lớp thì các đường kẻ biến mất.";

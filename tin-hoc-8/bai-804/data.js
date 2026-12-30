@@ -28,3 +28,5 @@ P[1].chot[0]="Mỗi người cần sử dụng công nghệ số có trách nhi�
 P[2].chot[0]="Sản phẩm số em tạo ra phải lịch sự, trung thực, không vi phạm bản quyền và đúng pháp luật.";
 P[3].chot[0]="Em cần nhận ra những hành vi vi phạm để tự mình tránh và nhắc nhở bạn bè.";
 P[4].chot[0]="Mỗi việc làm đúng đắn trên mạng của em đều góp phần xây dựng xã hội số lành mạnh.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Giờ ra chơi, một bạn chụp lén bạn khác đang ngủ gật rồi đăng lên mạng cho vui. Người trong ảnh biết được và rất buồn.";

@@ -20,3 +20,5 @@ P[2].chot[0]="Muốn nhập dữ liệu, em chọn một ô, gõ nội dung vào
 P[2].chot[2]="Các lệnh chỉnh phông chữ, màu sắc và căn lề nằm trong nhóm Font và Alignment của thẻ Home.";
 P[3].chot[0]="Em nên nhấn Ctrl + S thường xuyên để lưu tệp, phòng khi mất điện hoặc máy bị lỗi.";
 P[4].chot[0]="Bảng tính giúp ích cho nhiều việc hằng ngày như theo dõi điểm số, chi tiêu hay lịch trực.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Lớp 7A tham gia trồng cây. Lớp trưởng ghi số cây từng tổ ra giấy, cộng tay, sai lại tẩy xoá. Có công cụ nào đỡ vất vả hơn?";

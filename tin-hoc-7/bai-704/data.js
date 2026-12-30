@@ -28,3 +28,5 @@ P[1].chot[1]="Mạng xã hội thường là một website nơi mỗi người l
 P[2].chot[0]="Khi dùng mạng xã hội, em giữ kín thông tin riêng và chỉ tham gia khi đã đủ tuổi quy định.";
 P[3].chot[0]="Dùng mạng xã hội vào việc xấu có thể làm hại người khác và chính mình phải chịu hậu quả.";
 P[4].chot[0]="Mạng xã hội vừa mang lại nhiều lợi ích vừa có nguy cơ, tuỳ vào cách mỗi người sử dụng.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Lớp vừa có ảnh sinh hoạt rất đẹp. Lan muốn cả lớp nhận được ngay trong hôm nay. Bạn ấy nên gửi bằng cách nào?";

@@ -24,3 +24,5 @@ bo(`1 O Xếp cách tính cột Thành tiền.|Nhập đơn giá, số lượng|
 P[0].chot[0]="Với bảng nhiều hàng, em chỉ cần viết công thức một lần rồi sao chép cho các hàng còn lại.";
 P[3].chot[0]="Sau khi sao chép công thức, em xem lại vài ô để chắc địa chỉ và kết quả đều đúng.";
 P[4].chot[0]="Bảng tính giúp ta giải quyết nhiều bài toán thực tế như tính tiền hàng hay tổng kết số liệu.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Căng tin trường có hàng trăm mặt hàng. Cuối ngày cô bán hàng phải tính tiền từng món bằng máy tính cầm tay, rất dễ nhầm.";

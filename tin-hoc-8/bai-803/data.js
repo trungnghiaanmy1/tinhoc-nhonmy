@@ -29,3 +29,5 @@ P[2].chot[0]="Em tìm bằng từ khoá phù hợp và ghi lại địa chỉ tr
 P[3].chot[0]="Chỉ đưa vào sản phẩm những thông tin phù hợp chủ đề, đáng tin và chưa bị lỗi thời.";
 P[4].chot[0]="Từ khoá nêu càng rõ điều cần tìm thì kết quả nhận được càng sát với nhu cầu.";
 P[5].chot[0]="Em nên so sánh thông tin từ nhiều nguồn khác nhau trước khi tin và sử dụng.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Nhóm em được giao làm bài trình chiếu về tiết kiệm điện. Gõ từ khoá xong, hàng triệu kết quả hiện ra, mỗi nơi nói một kiểu.";

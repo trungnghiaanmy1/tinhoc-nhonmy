@@ -37,3 +37,5 @@ hoanThien();
 // Chốt kiến thức viết đầy đủ
 P[2].chot[0]="Trước khi dùng thiết bị mới, em đọc kĩ hướng dẫn của nhà sản xuất để dùng đúng và an toàn.";
 P[2].chot[2]="Nơi đặt máy cần gọn gàng, sạch sẽ, khô ráo để thiết bị bền và tránh chập điện.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Đang học trực tuyến, An hăng hái phát biểu nhưng cô và các bạn chỉ thấy miệng An mấp máy. Em hãy giúp An tìm lỗi.";

@@ -26,3 +26,5 @@ P[0].chot[0]="Dữ liệu cần được tổ chức thành hàng, cột rõ rà
 P[3].chot[0]="Muốn lọc dữ liệu, em chọn Data → Filter rồi đánh dấu những giá trị cần hiển thị.";
 P[4].chot[0]="Sắp xếp làm thay đổi thứ tự các hàng, còn lọc chỉ giữ lại những hàng em muốn xem.";
 P[5].chot[0]="Sắp xếp và lọc được dùng khi xếp điểm thi đua, tìm sách thư viện và nhiều việc khác.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Thư viện phát phiếu khảo sát thói quen đọc sách và thu về hàng trăm câu trả lời. Cô thủ thư cần biết kết quả thật nhanh.";

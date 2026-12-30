@@ -27,3 +27,5 @@ P[1].chot[0]="Tên tệp và thư mục nên ngắn gọn, dễ nhớ và nhìn 
 P[1].chot[1]="Chương trình máy tính cũng được lưu dưới dạng tệp, thường có đuôi .exe, .com, .bat hoặc .msi.";
 P[3].chot[0]="Trước khi xoá tệp hay thư mục, em cần kiểm tra kĩ để không mất dữ liệu còn cần dùng.";
 P[4].chot[0]="Muốn dữ liệu an toàn, em nên kết hợp sao lưu, đặt mật khẩu và dùng phần mềm chống virus.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Minh cần gấp một tấm ảnh bình minh để nộp bài. Trong máy có hàng trăm tệp tên IMG001, IMG002… nằm chung một chỗ.";

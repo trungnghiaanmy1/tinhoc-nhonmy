@@ -26,3 +26,5 @@ P[0].chot[0]="Con người chế tạo công cụ tính toán vì muốn tính n
 P[3].chot[0]="Máy tính đã làm thay đổi cách chúng ta học tập, làm việc, chữa bệnh và mua bán hằng ngày.";
 P[4].chot[0]="Em cần nhớ đúng trình tự: máy tính cơ học ra đời trước, sau đó mới đến máy tính điện tử.";
 P[5].chot[0]="Công nghệ máy tính vẫn không ngừng phát triển và tiếp tục làm thay đổi cuộc sống con người.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Lớp được đi tham quan bảo tàng công nghệ. Một góc trưng bày bị xếp lộn xộn và hướng dẫn viên nhờ em sắp lại giúp.";

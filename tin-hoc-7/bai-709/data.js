@@ -19,3 +19,5 @@ hoanThien();
 P[1].chot[1]="Định dạng chỉ làm đổi cách hiển thị cho dễ nhìn, còn giá trị thật trong ô vẫn giữ nguyên.";
 P[3].chot[0]="Trước khi rút ra kết luận từ bảng, em cần kiểm tra số liệu đã đúng và đủ hay chưa.";
 P[4].chot[0]="Bảng được trình bày tốt giúp người xem đọc và so sánh số liệu nhanh chóng, chính xác.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Hai bạn nộp hai bảng tiền quỹ có cùng số liệu. Cô chỉ nhìn lướt đã khen một bảng. Vì sao vậy?";

@@ -24,3 +24,5 @@ P[2].chot[0]="Trong công thức, em nên ghi địa chỉ ô thay vì gõ số,
 P[2].chot[1]="Khi số trong các ô thay đổi, máy lập tức tính lại kết quả mà em không phải sửa công thức.";
 P[4].chot[0]="Nếu công thức không chạy, em kiểm tra xem đã có dấu = ở đầu và địa chỉ ô đã đúng chưa.";
 P[5].chot[0]="Công thức giúp tính toán nhanh, hạn chế nhầm lẫn khi làm việc với nhiều số liệu.";
+// Tình huống mở đầu (không làm lệch bài đã lưu)
+P[0].dan="Sau đợt trồng cây thứ hai, cô cần biết ngay tổng số cây của mỗi lớp. Số liệu còn có thể thay đổi bất cứ lúc nào.";
