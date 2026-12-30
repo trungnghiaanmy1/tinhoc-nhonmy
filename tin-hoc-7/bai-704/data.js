@@ -14,3 +14,16 @@ S('2.2','Sử dụng mạng xã hội',[K('👤~Tạo hồ sơ;👀~Xem;📤~Đ�
 S('3','Luyện tập',[C('Sai mục đích','Đăng ảnh bạn để chế giễu có thể','Gây hậu quả cho bạn và cho chính mình|Không ảnh hưởng gì|Được khen')],'Dùng sai mục đích gây hậu quả.'),
 S('4','Vận dụng',[C('Website','Website nào cũng là mạng xã hội?','Không|Đúng vậy'),f('Hai mặt','Nêu một lợi ích và một nguy cơ của mạng xã hội.')],'Mạng xã hội có hai mặt.')];
 hoanThien();
+bo(`1 O Xếp cách báo tin họp lớp.|Soạn nội dung|Chọn nhóm lớp|Gửi|Kiểm tra phản hồi
+2.1 M Chọn kênh phù hợp.|Gửi bài kèm tệp cho thầy=Thư điện tử|Hỏi đáp theo chủ đề=Diễn đàn|Nói chuyện khẩn cấp=Điện thoại
+2.2 C Người lạ xin kết bạn, em nên|không chấp nhận|đồng ý ngay|gửi số điện thoại
+2.2 X Trước khi đăng ảnh, nên tự hỏi (chọn nhiều)|Bạn trong ảnh đồng ý chưa?|Ảnh có lộ địa chỉ không?|!Ảnh được mấy tim?
+3 C Tin chưa rõ nguồn trên mạng, em|kiểm tra trước khi chia sẻ|chia sẻ ngay|thêm thắt cho hấp dẫn
+4 C Mật khẩu mạng xã hội nên|giữ kín, không dùng chung|cho bạn thân|đăng lên trang`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Internet mang đến nhiều kênh giúp chúng ta trao đổi thông tin với nhau rất nhanh.";
+P[1].chot[0]="Thư điện tử, diễn đàn và mạng xã hội là những kênh trao đổi thông tin phổ biến trên Internet.";
+P[1].chot[1]="Mạng xã hội thường là một website nơi mỗi người lập hồ sơ riêng để kết nối và chia sẻ.";
+P[2].chot[0]="Khi dùng mạng xã hội, em giữ kín thông tin riêng và chỉ tham gia khi đã đủ tuổi quy định.";
+P[3].chot[0]="Dùng mạng xã hội vào việc xấu có thể làm hại người khác và chính mình phải chịu hậu quả.";
+P[4].chot[0]="Mạng xã hội vừa mang lại nhiều lợi ích vừa có nguy cơ, tuỳ vào cách mỗi người sử dụng.";

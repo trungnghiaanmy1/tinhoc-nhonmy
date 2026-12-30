@@ -14,3 +14,16 @@ S('2.2','Tạo sản phẩm số có đạo đức',[K('✅~Xin phép;✍️~Ghi
 S('3','Luyện tập',[M('Vi phạm không?','','Vi phạm|Không vi phạm','Đăng tin chưa kiểm chứng gây hoang mang=Vi phạm;Tự chụp cảnh sân trường để làm báo tường=Không vi phạm;Mạo danh bạn để nhắn tin=Vi phạm')],'Nhận ra hành vi vi phạm.'),
 S('4','Vận dụng',[C('Đùa vui','Bạn rủ ghép ảnh chế giễu người khác, em','Từ chối và khuyên bạn|Làm cùng|Đăng giúp'),f('Cam kết','Viết một điều em cam kết khi dùng công nghệ số.')],'Góp phần tạo xã hội số lành mạnh.')];
 hoanThien();
+bo(`1 O Xếp cách làm đúng khi chụp ảnh bạn.|Xin phép bạn|Chụp ảnh|Cho bạn xem lại|Đăng khi bạn đồng ý
+2.1 C Đọc trộm tin nhắn của bạn là|vi phạm quyền riêng tư|trò vui|việc nên làm
+2.1 X Hậu quả của vi phạm (chọn nhiều)|Làm người khác tổn thương|Có thể bị xử phạt|!Được khen thưởng
+2.2 M Nên làm gì?|Dùng ảnh trên mạng=Xin phép, ghi nguồn|Viết bình luận=Lời lẽ lịch sự|Trích số liệu=Kiểm tra chính xác
+3 C Sao chép bài văn trên mạng nộp làm bài mình là|vi phạm bản quyền, thiếu trung thực|bình thường|sáng tạo
+3 C Phát hiện video bạo lực, em|báo cáo, không chia sẻ|gửi cho nhóm|tải về
+4 X Sản phẩm số tốt (chọn nhiều)|Đúng sự thật|Tôn trọng người khác|!Câu khách bằng tin giả`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Khi ghi hình hay đăng ảnh người khác, em phải xin phép và tôn trọng ý muốn của họ.";
+P[1].chot[0]="Mỗi người cần sử dụng công nghệ số có trách nhiệm, không làm tổn hại đến người khác.";
+P[2].chot[0]="Sản phẩm số em tạo ra phải lịch sự, trung thực, không vi phạm bản quyền và đúng pháp luật.";
+P[3].chot[0]="Em cần nhận ra những hành vi vi phạm để tự mình tránh và nhắc nhở bạn bè.";
+P[4].chot[0]="Mỗi việc làm đúng đắn trên mạng của em đều góp phần xây dựng xã hội số lành mạnh.";

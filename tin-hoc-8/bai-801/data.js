@@ -14,4 +14,14 @@ S('2.2','Máy tính điện tử',[K('💡~Đèn điện tử;🔹~Bán dẫn;�
 S('2.3','Máy tính thay đổi thế giới',[K('🏥~Y tế;🎓~Giáo dục;💰~Kinh tế'),M('Ứng dụng','','Y tế|Giáo dục|Kinh tế','Chụp cắt lớp chẩn đoán=Y tế;Học trực tuyến=Giáo dục;Thanh toán điện tử=Kinh tế')],'Máy tính làm thay đổi cách học, làm việc, chữa bệnh, mua bán.'),
 S('3','Luyện tập',[M('Đúng hay sai?','','Đúng|Sai','Máy của Pascal dùng đèn điện tử=Sai;Bán dẫn ra đời sau đèn điện tử=Đúng;Máy tính ngày nay to hơn ENIAC=Sai')],'Nắm đúng trình tự phát triển.'),
 S('4','Vận dụng',[C('Thiết bị quanh em','Thiết bị nào cũng là máy tính?','Điện thoại thông minh|Thước kẻ|Bút chì'),f('Dự báo','Theo em, máy tính tương lai sẽ làm được gì? Dựa vào đâu em nghĩ vậy?')],'Công nghệ tiếp tục thay đổi cuộc sống.')];
+P[0].b=[canh([['🏫','Viện bảo tàng công nghệ'],['📦','4 hiện vật bị xếp lộn xộn'],['🧑‍🔧','Em là người sắp lại']]),{k:'o',t:'Xếp theo thời gian xuất hiện',q:'Xếp các công cụ tính toán từ CŨ NHẤT đến MỚI NHẤT.',o:['🧮 Bàn tính','⚙️ Máy tính cơ khí Pascal','🏢 Máy ENIAC dùng đèn điện tử','📱 Điện thoại thông minh']},P[0].b.find(x=>x.k==='f')];
 hoanThien();
+bo(`2.1 C Máy tính cơ học hoạt động nhờ|bánh răng, cơ cấu cơ khí|chip xử lí|mạng Internet
+2.3 X Máy tính giúp giáo dục (chọn nhiều)|Học từ xa|Tra cứu tài liệu|!Làm bài hộ để chép
+3 O Xếp linh kiện theo lịch sử.|Đèn điện tử|Bóng bán dẫn|Mạch tích hợp|Vi xử lí
+4 C Đồng hồ thông minh có thể xem là máy tính vì|có bộ xử lí và nhận, xử lí dữ liệu|đeo trên tay|có dây`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Con người chế tạo công cụ tính toán vì muốn tính nhanh hơn, đúng hơn và tính được số lớn.";
+P[3].chot[0]="Máy tính đã làm thay đổi cách chúng ta học tập, làm việc, chữa bệnh và mua bán hằng ngày.";
+P[4].chot[0]="Em cần nhớ đúng trình tự: máy tính cơ học ra đời trước, sau đó mới đến máy tính điện tử.";
+P[5].chot[0]="Công nghệ máy tính vẫn không ngừng phát triển và tiếp tục làm thay đổi cuộc sống con người.";

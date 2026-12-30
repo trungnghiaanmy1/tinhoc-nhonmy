@@ -14,3 +14,14 @@ S('2.2','Phần mềm ứng dụng',[K('📄~.docx;📊~.xlsx;🖼️~.jpg;🎵~
 S('3','Luyện tập',[M('Phân loại','','Hệ điều hành|Ứng dụng','Android=Hệ điều hành;Linux=Hệ điều hành;PowerPoint=Ứng dụng;Zalo=Ứng dụng')],'Hệ điều hành khác phần mềm ứng dụng.'),
 S('4','Vận dụng',[C('Tạo nội dung','Muốn sửa nội dung tệp văn bản, em dùng','Phần mềm soạn thảo|Chỉ hệ điều hành|Loa'),f('Máy của em','Kể hai phần mềm ứng dụng em hay dùng và công dụng của chúng.')],'Chọn đúng phần mềm cho công việc.')];
 hoanThien();
+bo(`1 O Xếp thứ tự khi dùng máy tính.|Bật máy|Hệ điều hành khởi động|Mở phần mềm ứng dụng|Làm việc
+2.1 C Máy tính không có hệ điều hành thì|người dùng rất khó sử dụng|chạy nhanh hơn|tự soạn văn
+2.1 X Hệ điều hành cho điện thoại là (chọn nhiều)|Android|iOS|!Excel
+2.2 M Dùng phần mềm nào?|Soạn đơn=Word|Tính điểm=Excel|Làm bài trình chiếu=PowerPoint
+3 C Tệp “nhac.mp3” là tệp|âm thanh|hình ảnh|văn bản
+4 C Đổi phần mở rộng tệp tuỳ tiện có thể|làm không mở được tệp|làm tệp đẹp hơn|tăng tốc máy`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Máy tính cần cả phần cứng lẫn phần mềm thì mới làm được việc theo yêu cầu của con người.";
+P[2].chot[0]="Phần mềm ứng dụng giúp em làm những việc cụ thể như soạn văn bản, vẽ tranh hay tính điểm.";
+P[3].chot[0]="Hệ điều hành quản lí chung cả máy, còn phần mềm ứng dụng chỉ phục vụ từng công việc riêng.";
+P[4].chot[0]="Mỗi công việc hợp với một loại phần mềm, chọn đúng phần mềm sẽ làm nhanh và đẹp hơn.";

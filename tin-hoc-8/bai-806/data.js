@@ -15,3 +15,13 @@ S('2.3','Lọc dữ liệu',[K('🔽~Data → Filter;✅~Chọn giá trị;🙈~
 S('3','Luyện tập',[C('Chọn công cụ','Chỉ muốn xem học sinh lớp 8A1, em dùng','Lọc|Sắp xếp|In')],'Sắp xếp đổi thứ tự; lọc chỉ hiển thị.'),
 S('4','Vận dụng',[C('Lọc số','Muốn lọc các giá trị lớn hơn 5, chọn','Number Filters|Merge Cells|Spelling'),f('Ứng dụng','Nêu một việc ở lớp, trường cần sắp xếp hoặc lọc dữ liệu.')],'Ứng dụng: xếp điểm thi đua, lọc sách thư viện.')];
 hoanThien();
+bo(`1 O Xếp các bước xử lí khảo sát.|Thu thập phiếu|Nhập vào bảng|Sắp xếp hoặc lọc|Rút ra kết luận
+2.1 X Bảng dữ liệu tốt cần (chọn nhiều)|Có hàng tiêu đề|Mỗi cột một loại dữ liệu|!Nhiều ô gộp lộn xộn
+2.2 C Sắp tên theo A to Z, đứng đầu là|An|Minh|Hà
+3 M Dùng công cụ nào?|Xếp hạng điểm thi đua=Sắp xếp|Chỉ xem sách khoa học=Lọc
+4 C Bỏ lọc để xem lại toàn bộ, em|chọn Clear ở Data|xoá bảng|đóng máy`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Dữ liệu cần được tổ chức thành hàng, cột rõ ràng thì mới khai thác và phân tích được.";
+P[3].chot[0]="Muốn lọc dữ liệu, em chọn Data → Filter rồi đánh dấu những giá trị cần hiển thị.";
+P[4].chot[0]="Sắp xếp làm thay đổi thứ tự các hàng, còn lọc chỉ giữ lại những hàng em muốn xem.";
+P[5].chot[0]="Sắp xếp và lọc được dùng khi xếp điểm thi đua, tìm sách thư viện và nhiều việc khác.";

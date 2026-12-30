@@ -14,3 +14,15 @@ S('2.2','Tạo biểu đồ',[K('🖱️~Chọn dữ liệu;➕~Insert;📊~Char
 S('3','Luyện tập',[C('Tính tổng','Tổng số bạn trong bảng được tính bằng hàm','SUM|MAX|COUNTIF')],'Tính trước, vẽ sau.'),
 S('4','Vận dụng',[C('Đọc xu hướng','Đường biểu đồ doanh thu đi lên liên tục cho thấy','Doanh thu tăng|Doanh thu giảm|Không đổi'),f('Dữ liệu của em','Em muốn vẽ biểu đồ cho dữ liệu nào? Chọn loại gì?')],'Chọn biểu đồ theo điều muốn trình bày.')];
 hoanThien();
+bo(`1 O Xếp việc làm báo cáo câu lạc bộ.|Thu thập số liệu|Lập bảng|Vẽ biểu đồ|Nhận xét
+2.1 C Muốn so sánh số sách của 4 lớp, chọn biểu đồ|cột|đoạn thẳng|không cần
+2.1 C Muốn thấy chiều cao thay đổi theo năm, chọn|đoạn thẳng|quạt tròn|bảng màu
+2.2 C Chú giải (Legend) giúp|biết màu nào ứng với gì|tính tổng|sắp xếp
+3 X Biểu đồ rõ ràng cần (chọn nhiều)|Tiêu đề|Nhãn dữ liệu|!Thật nhiều hiệu ứng
+3 C Đổi số liệu trong bảng thì biểu đồ|tự cập nhật|giữ nguyên|bị xoá
+4 C Phần lớn nhất trên biểu đồ quạt là|phần chiếm tỉ lệ cao nhất|phần đầu tiên|phần màu đỏ`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Nhìn vào biểu đồ, ta thấy ngay giá trị nào lớn, nhỏ mà không phải đọc từng con số.";
+P[2].chot[0]="Em chọn dữ liệu, vào Insert → Charts, rồi dùng Chart Elements để thêm tiêu đề và nhãn.";
+P[3].chot[0]="Cần tính toán đầy đủ các số liệu trước, sau đó mới dùng chúng để vẽ biểu đồ.";
+P[4].chot[0]="Tuỳ điều muốn trình bày là so sánh, xu hướng hay tỉ lệ mà em chọn loại biểu đồ cho phù hợp.";

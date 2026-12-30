@@ -14,3 +14,12 @@ S('2.2','Địa chỉ tuyệt đối',[K('📌~$E$1;📋~Sao chép;🔒~Vẫn l�
 S('3','Thực hành và luyện tập',[C('Tính toán','A2 = 7000, B2 = 10, A3 = 5000, B3 = 20. Tổng của =A2*B2 và =A3*B3 là','170000|70000|100000'),M('Đúng hay sai?','','Đúng|Sai','Địa chỉ tương đối đổi khi sao chép=Đúng;$A$1 đổi khi sao chép=Sai')],'Kiểm tra kết quả sau khi sao chép.'),
 S('4','Vận dụng',[C('Lỗi thường gặp','Sao chép công thức tính phần trăm ra lỗi chia cho 0, nguyên nhân thường là','Ô tổng chưa dùng địa chỉ tuyệt đối|Máy hết pin|Chữ quá nhỏ'),f('Bài toán của em','Nêu một bài toán thực tế em muốn tính bằng bảng tính.')],'Bảng tính giúp giải bài toán thực tế.')];
 hoanThien();
+bo(`1 O Xếp cách tính cột Thành tiền.|Nhập đơn giá, số lượng|Viết công thức ở ô đầu|Sao chép xuống dưới|Kiểm tra kết quả
+2.1 C Sao chép =B2+C2 xuống 2 hàng được|=B4+C4|=B2+C2|=D2+E2
+2.2 C Phím đổi nhanh kiểu địa chỉ khi sửa công thức là|F4|F1|Esc
+3 C Sao chép =$A$1*B1 xuống 1 hàng được|=$A$1*B2|=$A$2*B2|=$A$1*B1
+4 M Cần loại địa chỉ nào?|Đơn giá từng hàng=Tương đối|Tỉ giá chung một ô=Tuyệt đối`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Với bảng nhiều hàng, em chỉ cần viết công thức một lần rồi sao chép cho các hàng còn lại.";
+P[3].chot[0]="Sau khi sao chép công thức, em xem lại vài ô để chắc địa chỉ và kết quả đều đúng.";
+P[4].chot[0]="Bảng tính giúp ta giải quyết nhiều bài toán thực tế như tính tiền hàng hay tổng kết số liệu.";

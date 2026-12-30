@@ -28,6 +28,7 @@ if(q.k==='m')h=q.r.map((r,a)=>`<div class="dong"><span>${r[0]}</span><span>${q.c
 if(q.k==='f')h=`<textarea rows="2" data-f="${k}" placeholder="Viết câu trả lời của em…"></textarea>`;
 const xong=s['ok'+k],sai=!xong&&s['sai'+k];
 const nop=xong||sai,fb='';
+if(q.k==='o')h=xepHTML(q,k,s[k]||q.d);
 return `<div class="kv"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${h}<button class="send ${nop?'da':''}" data-nop="${k}">${nop?'ĐÃ NỘP ✓':'NỘP CÂU TRẢ LỜI'}</button><button data-lai="${k}">↻ LÀM LẠI</button>${fb}${loi(k)}</div>`}
 function ve(){
 const mo=[...document.querySelectorAll('details[open]')].map(x=>x.id),ic=P.map(p=>({'1':'🚀','2.1':'📘','2.2':'💡','2.3':'🔍','2.4':'🛠️','3':'✏️','4':'🌍'})[p.n]);
@@ -40,6 +41,7 @@ tien.max=all.length;tien.value=n;so_cau.textContent=`Đã làm ${n}/${all.length
 function ve2(){const y=scrollY;save();ve();scrollTo(0,y)}
 bai.onchange=e=>{const d=e.target.dataset;if(d.m){(s[d.m]=s[d.m]||[])[d.n]=e.target.value;delete s['ok'+d.m];delete s['sai'+d.m];ve2()}};
 bai.onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,n=+d.n;
+if(d.mv){const[i,j]=d.mv.split('.');s[d.mv]=doi_cho(s[d.mv]||P[i].b[j].d,+d.i,+d.to);delete s['ok'+d.mv];delete s['sai'+d.mv];return ve2()}
 if(d.lat){b.classList.toggle('on');return}
 if(d.lai){delete s[d.lai];delete s['ok'+d.lai];delete s['sai'+d.lai]}
 else if(d.seg){(s[d.seg]=s[d.seg]||[])[n]=d.v;delete s['ok'+d.seg];delete s['sai'+d.seg]}
@@ -57,7 +59,7 @@ if(q.k==='f'){if(!(v||'').trim())return alert('Em viết câu trả lời trư�
 else if(!(s['ok'+k]>0)){let ok;
 if(q.k==='c')ok=(v||[]).length===q.a.length&&q.a.every(x=>v.includes(x));
 if(q.k==='m'){const a=q.r.flatMap(r=>r.slice(1));ok=q.du?!!(v&&v[0]):a.every((x,n)=>v&&v[n]===x)}
-if(q.k==='o')ok=(v||[]).join()==='0,1,2,3';
+if(q.k==='o'){const w=v||q.d;s[k]=w;ok=w.every((x,i)=>x===i)}
 if(q.k==='g')ok=q.r.every((r,n)=>v&&v[n]===r[1]);
 if(ok)s['ok'+k]=s['sai'+k]?5:10;else s['sai'+k]=1}}
 else return;ve2()};
@@ -70,5 +72,7 @@ ve();gui();setInterval(async()=>{try{const x=await get(`phong/${ROOM}/nx/${ID}`)
 baoHS(x,truoc,s);for(const a in x){const k=a.replace('_','.');if(x[a].lai&&s['lai'+k]!==x[a].lai){delete s[k];delete s['ok'+k];delete s['sai'+k];s['lai'+k]=x[a].lai}}s._nx=x;ve2()}catch(e){}},4000)};
 if(ROOM){const t=sessionStorage.getItem('ten'+ROOM);t?vaoLop(t):hoiTen(ROOM).then(vaoLop)}
 vao.hidden=!!ROOM;vp.onclick=async()=>{const R=ma.value.trim().toUpperCase().replace(/[^A-Z0-9-]/g,'');try{if(R&&await get(`phong/${R}/info`))location.search='?phong='+R;else bao.textContent='Chưa có phòng này.'}catch(e){bao.textContent='Không kết nối được.'}};
-ve();
+let keo;bai.ondragstart=e=>{keo=e.target.closest('[data-drag]')};bai.ondragover=e=>{if(e.target.closest('[data-drag]'))e.preventDefault()};
+bai.ondrop=e=>{const t=e.target.closest('[data-drag]');if(!t||!keo||t.dataset.drag!==keo.dataset.drag)return;e.preventDefault();const k=t.dataset.drag,[i,j]=k.split('.');s[k]=doi_cho(s[k]||P[i].b[j].d,+keo.dataset.i,+t.dataset.i);delete s['ok'+k];delete s['sai'+k];ve2()};
+ve();thanhMuc();
 </script></body></html>

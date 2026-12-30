@@ -33,3 +33,6 @@ c('Camera','Người đứng trước camera có biết em đang xem không?',['
 c('Máy in lạ','Máy in in kí hiệu lạ do virus. Cần diệt virus ở đâu?',['Ở máy tính gửi lệnh in','Ở tờ giấy','Ở dây điện'],0,''),
 f('Quy tắc phòng máy','Đề xuất 2 quy tắc sử dụng phòng máy an toàn.')],chot:['Thiết bị vào đưa dữ liệu, mệnh lệnh vào; thiết bị ra đưa thông tin ra.','Kết nối đúng cách và sử dụng an toàn để tránh hỏng thiết bị, mất dữ liệu.']}];
 hoanThien();
+// Chốt kiến thức viết đầy đủ
+P[2].chot[0]="Trước khi dùng thiết bị mới, em đọc kĩ hướng dẫn của nhà sản xuất để dùng đúng và an toàn.";
+P[2].chot[2]="Nơi đặt máy cần gọn gàng, sạch sẽ, khô ráo để thiết bị bền và tránh chập điện.";

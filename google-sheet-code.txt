@@ -1,0 +1,7 @@
+function doPost(e) {
+  var d = JSON.parse(e.postData.contents);
+  var sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  if (sh.getLastRow() === 0) sh.appendRow(['Thời gian','Việc','Bài học','Mã lớp','Giáo viên','Số HS','Đúng','Sai','Link trang giáo viên']);
+  sh.appendRow([new Date(), d.viec, d.bai, d.lop, d.gv, d.so, d.dung, d.sai, d.link]);
+  return ContentService.createTextOutput('ok');
+}

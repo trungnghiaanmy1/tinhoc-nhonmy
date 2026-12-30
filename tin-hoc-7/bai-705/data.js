@@ -15,3 +15,16 @@ S('2.3','Phòng tránh nghiện Internet',[K('🎮~Chơi suốt đêm;😵~Mệt
 S('3','Luyện tập',[C('Kết bạn','Người lạ gửi lời mời và liên kết, em','Không bấm, hỏi người lớn|Bấm ngay|Gửi thông tin cho họ')],'Cẩn trọng khi nói, kết bạn, bấm liên kết.'),
 S('4','Vận dụng',[C('Giúp bạn','Bạn em có biểu hiện nghiện game, em','Trò chuyện, rủ bạn chơi thể thao, báo người lớn khi cần|Mặc kệ|Rủ chơi thêm'),f('Thông điệp','Viết một câu khẩu hiệu về ứng xử trên mạng.')],'Ứng xử văn hoá, dùng Internet hợp lí.')];
 hoanThien();
+bo(`1 O Xếp cách xử lí khi thấy tin chê bạn.|Không hùa theo|Lưu lại bằng chứng|Báo người lớn|Động viên bạn
+2.1 M Câu nhắn nào phù hợp?|Bạn góp ý giúp mình nhé=Lịch sự|Đồ ngốc!=Không lịch sự|Cảm ơn bạn nhiều=Lịch sự
+2.2 X Thông tin không phù hợp gồm (chọn nhiều)|Bạo lực|Cờ bạc|!Bài giảng
+2.3 C Trước khi ngủ nên|cất điện thoại|chơi thêm vài ván|xem đến sáng
+3 C Bạn bị nói xấu trên nhóm, em|không tham gia và giúp bạn|bấm thích|chụp gửi nơi khác
+4 X Sở thích giúp bớt phụ thuộc mạng (chọn nhiều)|Đọc sách|Chơi thể thao|!Lướt video thêm`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Một lời nói thiếu suy nghĩ trên mạng cũng có thể làm người khác buồn và tổn thương lâu dài.";
+P[1].chot[0]="Khi trò chuyện trên mạng, em luôn dùng lời lẽ lịch sự như đang nói chuyện trực tiếp.";
+P[1].chot[1]="Nếu bị bắt nạt trên mạng, em đừng im lặng chịu đựng mà hãy nhờ người lớn giúp đỡ.";
+P[2].chot[0]="Em chỉ xem những trang phù hợp lứa tuổi, gặp nội dung xấu thì đóng ngay và báo người lớn.";
+P[4].chot[0]="Hãy cẩn thận khi phát ngôn, khi nhận lời kết bạn và trước khi bấm vào một liên kết lạ.";
+P[5].chot[0]="Ứng xử có văn hoá và dùng Internet điều độ giúp em vừa học tốt vừa giữ gìn sức khoẻ.";

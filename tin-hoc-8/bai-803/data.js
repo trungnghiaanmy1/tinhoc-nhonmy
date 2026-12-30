@@ -15,3 +15,16 @@ S('2.3','Xử lí và trao đổi',[K('✂️~Chọn lọc;📊~Trình bày;📤
 S('3','Luyện tập',[C('Từ khoá','Từ khoá tốt nhất cho đề tài là','biện pháp tiết kiệm điện ở trường học|điện|hay')],'Từ khoá càng cụ thể càng sát.'),
 S('4','Vận dụng',[C('Hai nguồn lệch nhau','Hai nguồn đưa số liệu khác nhau, em','Tìm thêm nguồn chính thức để đối chiếu|Chọn số lớn hơn|Cộng lại'),f('Sản phẩm','Nêu chủ đề em muốn trình bày và hai nguồn sẽ dùng.')],'Đối chiếu nhiều nguồn.')];
 hoanThien();
+bo(`1 O Xếp quy trình làm bài tìm hiểu.|Xác định chủ đề|Tìm thông tin|Chọn lọc, đánh giá|Trình bày
+2.1 C Trước khi tìm kiếm cần biết|mục đích và người xem|màu trang chiếu|cỡ chữ
+2.2 C Thông tin từ 10 năm trước về giá điện|có thể đã lỗi thời|luôn đúng|mới nhất
+2.3 M Trình bày dạng nào?|Số liệu so sánh=Biểu đồ|Cách làm từng bước=Danh sách|Cảnh thực tế=Ảnh
+3 X Dấu hiệu nguồn tốt (chọn nhiều)|Có tác giả rõ|Có ngày đăng|!Đầy quảng cáo giật gân
+4 C Dùng nội dung AI gợi ý cần|kiểm tra lại với nguồn chính thức|chép nguyên|không cần đọc`);
+// Chốt kiến thức viết đầy đủ
+P[0].chot[0]="Trước khi tìm kiếm, em cần biết rõ mình tìm để làm gì thì mới chọn được thông tin phù hợp.";
+P[1].chot[0]="Khi làm sản phẩm, em xác định chủ đề, mục đích và người xem trước rồi mới lập dàn ý.";
+P[2].chot[0]="Em tìm bằng từ khoá phù hợp và ghi lại địa chỉ trang, tên nguồn cùng thời gian đăng.";
+P[3].chot[0]="Chỉ đưa vào sản phẩm những thông tin phù hợp chủ đề, đáng tin và chưa bị lỗi thời.";
+P[4].chot[0]="Từ khoá nêu càng rõ điều cần tìm thì kết quả nhận được càng sát với nhu cầu.";
+P[5].chot[0]="Em nên so sánh thông tin từ nhiều nguồn khác nhau trước khi tin và sử dụng.";
