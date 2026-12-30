@@ -32,6 +32,14 @@ const xong=s['ok'+k],sai=!xong&&s['sai'+k];
 const nop=xong||sai,fb='';
 if(q.k==='o')h=xepHTML(q,k,s[k]||q.d);
 return `<div class="kv"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${h}<button class="send ${nop?'da':''}" data-nop="${k}">${nop?'ĐÃ NỘP ✓':'NỘP CÂU TRẢ LỜI'}</button><button data-lai="${k}">↻ LÀM LẠI</button>${fb}${loi(k)}</div>`}
+// Điều khiển của giáo viên: MO=null là tự do, mảng là các phần được xem, false là đang chờ tải
+let MO=ROOM?false:null;
+const duocXem=i=>MO===null||!!MO&&MO.includes(i);
+function apMo(){bai.querySelectorAll(':scope>section').forEach((x,i)=>x.hidden=!duocXem(i));
+const h=bai.querySelector(':scope>h1');if(h)h.hidden=!P.some((p,i)=>p.n.startsWith('2')&&duocXem(i));
+document.querySelectorAll('#tab a,.thanhmuc a').forEach(a=>a.hidden=!duocXem(parseInt(a.getAttribute('href').slice(2))));
+let t=document.getElementById('cho');if(!t){t=document.createElement('p');t.id='cho';t.className='dan';bai.before(t)}
+t.hidden=MO===null;t.textContent=MO===false?'⏳ Đang tải bài…':MO&&MO.length?'👨‍🏫 Em đang học theo phần thầy cô mở.':'⏳ Em chờ thầy cô mở bài nhé.'}
 function ve(){
 const mo=[...document.querySelectorAll('details[open]')].map(x=>x.id),ic=P.map(p=>({'1':'🚀','2.1':'📘','2.2':'💡','2.3':'🔍','2.4':'🛠️','3':'✏️','4':'🌍'})[p.n]);
 bai.innerHTML=P.map((p,i)=>(i===1?'<h1>📚 2. Hình thành kiến thức</h1>':'')+`<section id="m${i}"><h2>${ic[i]} ${p.n}. ${p.t}</h2>${p.dan?`<p class="dan">💬 ${p.dan}</p>`:''}${p.b.map((q,j)=>khoi(q,j,i).replace('class="muccon"',`class="muccon" id="m${i}-${j}"`).replace('class="kv"',`class="kv" id="m${i}-${j}"`)).join('')}<details class="chot" id="c${i}"><summary>📌 Chốt kiến thức (bấm để xem)</summary><ul><li>${p.chot.join('<li>')}</ul></details></section>`).join('');
@@ -39,7 +47,7 @@ mo.forEach(id=>{const x=id&&document.getElementById(id);if(x)x.open=true});
 bai.querySelectorAll('[data-f]').forEach(t=>{t.value=s[t.dataset.f]||'';t.oninput=()=>{s[t.dataset.f]=t.value;save()}});
 tab.innerHTML=P.map((p,i)=>`<a href="#m${i}">${ic[i]} ${p.n}. ${p.t}${full(i)?' ✅':''}</a>`+p.b.map((q,j)=>typeof q==='string'&&q.startsWith('<h3')?`<a class="phu" href="#m${i}-${j}">${q.replace(/<[^>]*>/g,'')}</a>`:q.k?`<a class="phu hoi" href="#m${i}-${j}">${q.t}</a>`:'').join('')).join('');
 const all=P.flatMap((p,i)=>tasks(i)),n=all.filter(([q,k])=>s['ok'+k]||s['sai'+k]).length;
-tien.max=all.length;tien.value=n;so_cau.textContent=`Đã làm ${n}/${all.length} câu`}
+tien.max=all.length;tien.value=n;so_cau.textContent=`Đã làm ${n}/${all.length} câu`;apMo()}
 function ve2(){const y=scrollY;save();ve();scrollTo(0,y)}
 bai.onchange=e=>{const d=e.target.dataset;if(d.m){(s[d.m]=s[d.m]||[])[d.n]=e.target.value;delete s['ok'+d.m];delete s['sai'+d.m];ve2()}};
 bai.onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,n=+d.n;
@@ -77,4 +85,6 @@ vao.hidden=!!ROOM;vp.onclick=async()=>{const R=ma.value.trim().toUpperCase().rep
 let keo;bai.ondragstart=e=>{keo=e.target.closest('[data-drag]')};bai.ondragover=e=>{if(e.target.closest('[data-drag]'))e.preventDefault()};
 bai.ondrop=e=>{const t=e.target.closest('[data-drag]');if(!t||!keo||t.dataset.drag!==keo.dataset.drag)return;e.preventDefault();const k=t.dataset.drag,[i,j]=k.split('.');s[k]=doi_cho(s[k]||P[i].b[j].d,+keo.dataset.i,+t.dataset.i);delete s['ok'+k];delete s['sai'+k];ve2()};
 ve();thanhMuc();
-
+apMo();
+if(ROOM){let cu;const xemDK=async()=>{try{const d=await get(`phong/${ROOM}/dk`),moi=!d||d.che==='tu'?null:Object.values(d.ds||{}),j=JSON.stringify(moi);
+if(j!==cu){const dau=cu===undefined;cu=j;MO=moi;apMo();if(!dau&&MO&&MO.length)document.getElementById('m'+MO[0])?.scrollIntoView()}}catch(e){}setTimeout(xemDK,3000)};xemDK()}

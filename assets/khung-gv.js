@@ -1,7 +1,7 @@
 // KHUNG TRANG GIÁO VIÊN dùng chung cho mọi bài. Nội dung bài nằm trong data.js
 const TIEU_DE=`Bài ${BAI_HOC.so}. ${BAI_HOC.ten}`;
 document.title='Giáo viên · '+TIEU_DE;
-document.body.innerHTML="<header><div class=\"wrap\"><div class=\"top\"><a class=\"logo\" href=\"../../index.html\">💻 Phòng học Tin học</a></div><nav><a class=\"\" href=\"../../index.html\">Trang chủ</a><a class=\"\" href=\"../../tin-hoc-6/index.html\">Tin học 6</a><a class=\"\" href=\"../../tin-hoc-7/index.html\">Tin học 7</a><a class=\"\" href=\"../../tin-hoc-8/index.html\">Tin học 8</a><a class=\"\" href=\"../../tin-hoc-9/index.html\">Tin học 9</a></nav></div></header><div class=\"khung\"><aside class=\"gvk\"><details id=\"dn\" open><summary><b id=\"ten\">🔑 Mở buổi học</b></summary>Mã giáo viên<input id=\"mgv\" type=\"password\">Mã phòng học<input id=\"mp\" placeholder=\"Ví dụ: 6A1-T1\"><button id=\"moi\">Tạo mã mới</button><br>Tên giáo viên<input id=\"tgv\">Link Google Sheet (dán một lần)<input id=\"lsh\" placeholder=\"https://script.google.com/…/exec\"><button class=\"send\" id=\"mo\">Mở buổi học</button><p id=\"bao\"></p></details><div id=\"dslop\"></div><div id=\"tab\"></div></aside>\n<main><h1>👩‍🏫 {TEN}</h1><p class=\"loi\" id=\"canh\" hidden>⚠️ Web chưa nối máy chủ nên không nhận được bài từ máy khác. Cần dán địa chỉ Firebase vào assets/db.js.</p><div id=\"link\"></div><p><button class=\"send\" id=\"bc\">📥 Tải báo cáo Word</button> <span id=\"bcs\"></span></p><div id=\"bai\"></div><section id=\"tc\"><h2>📘 Tóm tắt bài học</h2><button id=\"to\">Phóng to toàn màn hình</button><div id=\"chieu\" class=\"kv\"></div></section></main></div><dialog id=\"hop\"></dialog>\n".replaceAll('{TEN}',TIEU_DE).replaceAll('{KHOI}',BAI_HOC.khoi).replace('{MT}',BAI_HOC.muctieu.map(x=>'<li>'+x).join(''));
+document.body.innerHTML="<header><div class=\"wrap\"><div class=\"top\"><a class=\"logo\" href=\"../../index.html\">💻 Phòng học Tin học</a></div><nav><a class=\"\" href=\"../../index.html\">Trang chủ</a><a class=\"\" href=\"../../tin-hoc-6/index.html\">Tin học 6</a><a class=\"\" href=\"../../tin-hoc-7/index.html\">Tin học 7</a><a class=\"\" href=\"../../tin-hoc-8/index.html\">Tin học 8</a><a class=\"\" href=\"../../tin-hoc-9/index.html\">Tin học 9</a></nav></div></header><div class=\"khung\"><aside class=\"gvk\"><details id=\"dn\" open><summary><b id=\"ten\">🔑 Mở buổi học</b></summary>Mã giáo viên<input id=\"mgv\" type=\"password\">Mã phòng học<input id=\"mp\" placeholder=\"Ví dụ: 6A1-T1\"><button id=\"moi\">Tạo mã mới</button><br>Tên giáo viên<input id=\"tgv\">Link Google Sheet (dán một lần)<input id=\"lsh\" placeholder=\"https://script.google.com/…/exec\"><button class=\"send\" id=\"mo\">Mở buổi học</button><p id=\"bao\"></p></details><div id=\"dkhien\"></div><div id=\"dslop\"></div><div id=\"tab\"></div></aside>\n<main><h1>👩‍🏫 {TEN}</h1><p class=\"loi\" id=\"canh\" hidden>⚠️ Web chưa nối máy chủ nên không nhận được bài từ máy khác. Cần dán địa chỉ Firebase vào assets/db.js.</p><div id=\"link\"></div><p><button class=\"send\" id=\"bc\">📥 Tải báo cáo Word</button> <span id=\"bcs\"></span></p><div id=\"bai\"></div><section id=\"tc\"><h2>📘 Tóm tắt bài học</h2><button id=\"to\">Phóng to toàn màn hình</button><div id=\"chieu\" class=\"kv\"></div></section></main></div><dialog id=\"hop\"></dialog>\n".replaceAll('{TEN}',TIEU_DE).replaceAll('{KHOI}',BAI_HOC.khoi).replace('{MT}',BAI_HOC.muctieu.map(x=>'<li>'+x).join(''));
 document.querySelector(`nav a[href="../../tin-hoc-${BAI_HOC.khoi}/index.html"]`)?.classList.add('on');
 
 const Q=P.flatMap((p,i)=>p.b.map((q,j)=>({q,k:i+'.'+j})).filter(x=>x.q.k));
@@ -44,12 +44,24 @@ hop.querySelectorAll('.bang input').forEach(i=>{if(i.dataset.i!==h)i.closest('tr
 const dung=q.k==='c'?tra(q,q.a):q.k==='m'?tra(q,q.r.flatMap(x=>x.slice(1))):q.k==='o'?q.o.join(' → '):'';
 hop.querySelector('.bang').insertAdjacentHTML('beforebegin',`${dung?`<p class="loi">Đáp án đúng: ${dung}</p>`:''}<button data-a="tt">← Bảng tiến trình</button>`)});
 tk.onclick=e=>{e.preventDefault();if(!mo_)return alert('Thầy cô mở buổi học trước nhé.');tienTrinh()};
+// Bảng điều khiển phần bài học sinh được xem
+async function dieuKhien(){const o=document.getElementById('dkhien');if(!o)return;
+let d;try{d=await get(`phong/${ROOM}/dk`)}catch(e){o.textContent='⚠️ Chưa tải được điều khiển, thầy cô tải lại trang.';return}
+let che=d?.che||'tu',ds=Object.values(d?.ds||{}),loi='';
+const ve=()=>{o.innerHTML=`<div class="dk"><b>🎛️ Học sinh được xem</b>${[['tu','🔓 Tự do'],['thay','👨‍🏫 Theo thầy cô'],['chon','☑️ Tùy chọn']].map(([v,t])=>`<button data-che="${v}" class="${che===v?'on':''}">${t}</button>`).join('')}
+${che==='tu'?'<small>Học sinh xem toàn bài.</small>':`<small>${che==='thay'?'Bấm phần thầy cô đang giảng:':'Bấm để mở hoặc khoá từng phần:'}</small>${P.map((p,i)=>`<button data-p="${i}" class="${ds.includes(i)?'on':''}">${ds.includes(i)?'👁️':'🔒'} ${p.n}. ${p.t}</button>`).join('')}`}<small class="no">${loi}</small></div>`};
+let hang=Promise.resolve();
+o.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.che){che=b.dataset.che;if(che==='thay')ds=ds.length?[Math.min(...ds)]:[0]}
+else{const i=+b.dataset.p;if(che==='thay'){ds=[i];document.getElementById('m'+i).scrollIntoView()}else ds=ds.includes(i)?ds.filter(x=>x!==i):[...ds,i].sort((a,c)=>a-c)}
+loi='';ve();const gt={che,ds};hang=hang.then(()=>put(`phong/${ROOM}/dk`,gt)).catch(()=>{loi='⚠️ Chưa gửi được, thầy cô bấm lại.';ve()})};
+ve()}
 function chay(){put(`phong/_lop/${ROOM}`,{gv:tgv.value}).then(dsLop).catch(()=>{});mo_=true;dn.open=false;ten.innerHTML=`Phòng ${esc(ROOM)} · <span id="sohs">0</span> HS`;
 const u=new URL('index.html?phong='+ROOM,location.href).href;link.innerHTML=`<div class="moi"><div><h2>📲 Mời học sinh vào lớp ${esc(ROOM)}</h2>Quét mã QR hoặc mở đường link:<code>${esc(u)}</code><button id="cp">📋 Sao chép link</button> <small>Bấm mã QR để phóng to</small></div><div id="qr"></div></div>`;cp.onclick=()=>navigator.clipboard.writeText(u).then(()=>cp.textContent='Đã sao chép ✅');
 if(window.QRCode){new QRCode(qr,{text:u,width:400,height:400});qr.onclick=()=>qr.classList.toggle('lon')}
 if(location.search.includes('tiendo'))document.querySelector('header')?.remove();
 if(location.search.includes('tiendo'))document.querySelector('.khung').outerHTML='<main><h1>📈 Thống kê tiến trình</h1><div id="TD"></div></main>';
-tai();setInterval(tai,5000)}
+tai();setInterval(tai,5000);dieuKhien()}
 canh.hidden=!!DB;const dsLop=()=>lopCu(dslop,'../../');
 dsLop();
 mp.value=ROOM;moi.onclick=()=>mp.value='6A-'+Math.floor(1000+Math.random()*9000);
