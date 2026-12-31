@@ -48,14 +48,19 @@ tk.onclick=e=>{e.preventDefault();if(!mo_)return alert('Thầy cô mở buổi h
 async function dieuKhien(){const o=document.getElementById('dkhien');if(!o)return;
 let d;try{d=await get(`phong/${ROOM}/dk`)}catch(e){o.textContent='⚠️ Chưa tải được điều khiển, thầy cô tải lại trang.';return}
 let che=d?.che||'tu',ds=Object.values(d?.ds||{}),loi='';
+const ten=i=>P[i]?`${P[i].n}. ${P[i].t}`:'';
 const ve=()=>{o.innerHTML=`<div class="dk"><b>🎛️ Học sinh được xem</b>${[['tu','🔓 Tự do'],['thay','👨‍🏫 Theo thầy cô'],['chon','☑️ Tùy chọn']].map(([v,t])=>`<button data-che="${v}" class="${che===v?'on':''}">${t}</button>`).join('')}
-${che==='tu'?'<small>Học sinh xem toàn bài.</small>':`<small>${che==='thay'?'Bấm phần thầy cô đang giảng:':'Bấm để mở hoặc khoá từng phần:'}</small>${P.map((p,i)=>`<button data-p="${i}" class="${ds.includes(i)?'on':''}">${ds.includes(i)?'👁️':'🔒'} ${p.n}. ${p.t}</button>`).join('')}`}<small class="no">${loi}</small></div>`};
-let hang=Promise.resolve();
+${che==='tu'?'<small>Học sinh xem toàn bài.</small>':che==='thay'?`<small>Tự theo màn hình thầy cô. Học sinh đang thấy: <b>${ten(ds[0])}</b></small>`:`<small>Bấm để mở hoặc khoá từng phần:</small>${P.map((p,i)=>`<button data-p="${i}" class="${ds.includes(i)?'on':''}">${ds.includes(i)?'👁️':'🔒'} ${ten(i)}</button>`).join('')}`}<small class="no">${loi}</small></div>`};
+let hang=Promise.resolve(),hen;
+const gui=()=>{loi='';ve();const gt={che,ds};hang=hang.then(()=>put(`phong/${ROOM}/dk`,gt)).catch(()=>{loi='⚠️ Chưa gửi được, thầy cô bấm lại chế độ.';ve()})};
+// Phần đang hiện trên màn hình giáo viên: phần cuối cùng đã cuộn qua giữa màn hình
+const dang=()=>{let r=0;P.forEach((p,i)=>{const x=document.getElementById('m'+i);if(x&&x.getBoundingClientRect().top<=innerHeight*.5)r=i});return r};
+addEventListener('scroll',()=>{clearTimeout(hen);hen=setTimeout(()=>{if(che!=='thay')return;const i=dang();if(ds[0]!==i){ds=[i];gui()}},400)},true);
 o.onclick=e=>{const b=e.target.closest('button');if(!b)return;
-if(b.dataset.che){che=b.dataset.che;if(che==='thay')ds=ds.length?[Math.min(...ds)]:[0]}
-else{const i=+b.dataset.p;if(che==='thay'){ds=[i];document.getElementById('m'+i).scrollIntoView()}else ds=ds.includes(i)?ds.filter(x=>x!==i):[...ds,i].sort((a,c)=>a-c)}
-loi='';ve();const gt={che,ds};hang=hang.then(()=>put(`phong/${ROOM}/dk`,gt)).catch(()=>{loi='⚠️ Chưa gửi được, thầy cô bấm lại.';ve()})};
-ve()}
+if(b.dataset.che){che=b.dataset.che;if(che==='thay')ds=[dang()]}
+else{const i=+b.dataset.p;ds=ds.includes(i)?ds.filter(x=>x!==i):[...ds,i].sort((a,c)=>a-c)}
+gui()};
+ve();if(che==='thay')document.getElementById('m'+ds[0])?.scrollIntoView()}
 function chay(){put(`phong/_lop/${ROOM}`,{gv:tgv.value}).then(dsLop).catch(()=>{});mo_=true;dn.open=false;ten.innerHTML=`Phòng ${esc(ROOM)} · <span id="sohs">0</span> HS`;
 const u=new URL('index.html?phong='+ROOM,location.href).href;link.innerHTML=`<div class="moi"><div><h2>📲 Mời học sinh vào lớp ${esc(ROOM)}</h2>Quét mã QR hoặc mở đường link:<code>${esc(u)}</code><button id="cp">📋 Sao chép link</button> <small>Bấm mã QR để phóng to</small></div><div id="qr"></div></div>`;cp.onclick=()=>navigator.clipboard.writeText(u).then(()=>cp.textContent='Đã sao chép ✅');
 if(window.QRCode){new QRCode(qr,{text:u,width:400,height:400});qr.onclick=()=>qr.classList.toggle('lon')}
