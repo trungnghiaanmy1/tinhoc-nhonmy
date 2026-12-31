@@ -24,10 +24,9 @@ const nx=(h,k)=>r.nx?.[h]?.[k.replace('.','_')]||{};
 const gui=(h,k,them)=>put(`phong/${ROOM}/nx/${h}/${k.replace('.','_')}`,Object.assign(nx(h,k),them,{t:Date.now()}));
 async function cua(k){await tai();dang=k;const x=Q.find(y=>y.k===k),q=x.q,tl=q.k==='f',N=hs.length;
 const nop=hs.filter(h=>st(h,x)[0]),d=nop.filter(h=>st(h,x)[0]==='v').length,sai=nop.filter(h=>st(h,x)[0]==='x').length,pt=n=>N?Math.round(n*100/N):0;
-hop.innerHTML=`<div style="text-align:right"><button data-a="moi">↻ Cập nhật</button><button data-a="dong">✕ Đóng</button></div><h2>📊 ${q.t}</h2><p>${q.q||''}</p><p>Phòng ${esc(ROOM)} · Đã nộp ${nop.length}/${N} học sinh</p>
-<div class="dong"><div class="tron" style="background:conic-gradient(${tl?`#ffd54f 0 ${pt(nop.length)}%,#ddd 0`:`#188038 0 ${pt(d)}%,#d93025 0 ${pt(d+sai)}%,#ddd 0`})"><b>${pt(tl?nop.length:d)}%</b></div><div>${tl?`🟨 Đã làm: ${nop.length}/${N}`:`🟩 Đúng: ${d}/${N} (${pt(d)}%)<br>🟥 Sai: ${sai}/${N} (${pt(sai)}%)`}<br>⬜ Chưa nộp: ${N-nop.length}</div></div>
-${tl?'':'<button data-a="khen">⭐ Khen cả nhóm làm đúng</button><button data-a="lai">🔁 Yêu cầu em làm sai làm lại</button>'}
-<table class="bang"><tr><th>Học sinh</th><th>Câu trả lời</th><th>Nhận xét của thầy cô</th><th>Bạn bè</th></tr>${hs.map(h=>{const[c,t]=st(h,x),n=nx(h.id,k);return `<tr><th>${esc(h.ten)}</th><td>${t} ${c?esc(tra(q,h.s[k])):'<i>Chưa nộp</i>'}</td><td>${chonMau()}<input data-i="${h.id}" value="${esc(n.m)}"><button data-g="${h.id}">Gửi</button>${tl?`<button data-l="${h.id}">${n.l?'❤️ Đã thích':'👍 Thích'}</button>`:''}</td><td>${Object.entries(r.dg?.[h.id]?.[k.replace('.','_')]||{}).map(([ai,v])=>`<div>${v.l?'❤️ ':''}<b>${esc(v.ten)}</b> ${esc(v.m||'')} <button data-bo="${h.id}/${k.replace('.','_')}/${ai}" title="Xoá">✕</button></div>`).join('')}</td></tr>`}).join('')}</table><p id="kqg" class="ok"></p>`;
+hop.innerHTML=`<div class="hd"><h2>📊 ${q.t}</h2><span><button data-a="moi">↻ Cập nhật</button><button data-a="dong">✕ Đóng</button></span></div><p>${q.q||''}</p><p><small>Phòng ${esc(ROOM)} · Đã nộp ${nop.length}/${N} học sinh</small></p>
+<div class="tke"><div class="tron" style="background:conic-gradient(${tl?`#ffd54f 0 ${pt(nop.length)}%,#ddd 0`:`#188038 0 ${pt(d)}%,#d93025 0 ${pt(d+sai)}%,#ddd 0`})"><b>${pt(tl?nop.length:d)}%</b></div><span>${tl?`🟨 Đã làm: ${nop.length}/${N}`:`🟩 Đúng: ${d}/${N} (${pt(d)}%)</span><span>🟥 Sai: ${sai}/${N} (${pt(sai)}%)`}</span><span>⬜ Chưa nộp: ${N-nop.length}</span>${tl?'':'<button data-a="khen">⭐ Khen cả nhóm làm đúng</button><button data-a="lai">🔁 Yêu cầu em làm sai làm lại</button>'}</div>
+<table class="bang"><tr><th>Học sinh</th><th>Câu trả lời</th><th>Nhận xét của thầy cô</th><th>Bạn bè</th></tr>${hs.map(h=>{const[c,t]=st(h,x),n=nx(h.id,k);return `<tr><th>${esc(h.ten)}</th><td>${t} ${c?esc(tra(q,h.s[k])):'<i>Chưa nộp</i>'}</td><td><div class="nx"><textarea data-i="${h.id}" rows="2" placeholder="Thầy cô tự gõ nhận xét…">${esc(n.m)}</textarea><div>${chonMau()}${tl?`<button data-l="${h.id}">${n.l?'❤️ Đã thích':'👍 Thích'}</button>`:''}<button class="gui" data-g="${h.id}">Gửi</button></div></div></td><td>${Object.entries(r.dg?.[h.id]?.[k.replace('.','_')]||{}).map(([ai,v])=>`<div>${v.l?'❤️ ':''}<b>${esc(v.ten)}</b> ${esc(v.m||'')} <button data-bo="${h.id}/${k.replace('.','_')}/${ai}" title="Xoá">✕</button></div>`).join('')}</td></tr>`}).join('')}</table><p id="kqg" class="ok"></p>`;
 if(!hop.open)hop.showModal()}
 let CH={};
 const veCheo=()=>bai.querySelectorAll('[data-cheo]').forEach(b=>{const on=CH[b.dataset.cheo];b.textContent=on?'✅ Đang mở đánh giá chéo (bấm để đóng)':'🤝 Mở đánh giá chéo';b.classList.toggle('on',!!on)});
@@ -35,7 +34,7 @@ bai.onclick=async e=>{const c=e.target.dataset.cheo;if(c){if(!mo_)return alert('
 hop.onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,k=dang,x=Q.find(y=>y.k===k);
 if(d.a==='dong')return hop.close();if(d.a==='moi')return o?xemO(o.h,o.k):cua(k);
 if(d.bo){try{await tho(`phong/${ROOM}/dg/${d.bo}`,'DELETE');b.parentNode.remove()}catch(e){alert('Chưa xoá được.')}return}
-try{if(d.g)await gui(d.g,k,{m:hop.querySelector(`input[data-i="${d.g}"]`).value});
+try{if(d.g)await gui(d.g,k,{m:hop.querySelector(`textarea[data-i="${d.g}"]`).value});
 else if(d.l){await gui(d.l,k,{l:1});b.textContent='❤️ Đã thích'}
 else{const c=d.a==='khen'?'v':'x';for(const h of hs.filter(h=>st(h,x)[0]===c))await gui(h.id,k,c==='v'?{m:'Thầy cô khen em làm đúng! 👏',l:1}:{m:'Em hãy làm lại nhé!',lai:Date.now()})}
 kqg.textContent='Đã gửi ✅'}catch(e){kqg.textContent='⚠️ Chưa gửi được.'}};
@@ -44,7 +43,7 @@ async function tienTrinh(){await tai();hop.innerHTML=`<div style="text-align:rig
 // o khác null: đang xem một ô của bảng tiến trình, đóng thì quay về bảng
 let o=null;
 async function xemO(h,k){const q=Q.find(x=>x.k===k).q;await cua(k);o={h,k};
-hop.querySelectorAll('.bang input').forEach(i=>{if(i.dataset.i!==h)i.closest('tr').remove()});hop.querySelectorAll('[data-a="khen"],[data-a="lai"]').forEach(b=>b.remove());
+hop.querySelectorAll('.bang textarea').forEach(i=>{if(i.dataset.i!==h)i.closest('tr').remove()});hop.querySelectorAll('[data-a="khen"],[data-a="lai"]').forEach(b=>b.remove());
 const dung=q.k==='c'?tra(q,q.a):q.k==='m'?tra(q,q.r.flatMap(x=>x.slice(1))):q.k==='o'?q.o.join(' → '):'';
 if(dung)hop.querySelector('.bang').insertAdjacentHTML('beforebegin',`<p class="loi">Đáp án đúng: ${dung}</p>`)}
 hop.addEventListener('click',e=>{if(e.target.dataset.a==='tt')return tienTrinh();const td=e.target.closest('td[data-k]');if(td)xemO(td.dataset.h,td.dataset.k)});

@@ -36,16 +36,16 @@ return `<div class="kv"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${h}<bu
 let CH={},DG={};
 function banBe(k,nop){const K=k.replace('.','_'),n=Object.values(DG[K]||{}),tim=n.filter(x=>x.l).length;
 const nhan=(tim?`<p>❤️ ${tim} bạn thích bài của em</p>`:'')+n.filter(x=>x.m).map(x=>`<p class="loi">💬 <b>${esc(x.ten)}</b>: ${esc(x.m)}</p>`).join('');
-return nhan+(ID&&CH[K]?nop?`<button data-xb="${k}">🤝 Xem và nhận xét bài bạn</button>`:'<p><small>🤝 Em nộp câu trả lời rồi mới xem được bài bạn.</small></p>':'')}
+return nhan+(ID&&CH[K]?nop?`<button class="xemban" data-xb="${k}">❤️ Xem và nhận xét bài bạn</button>`:'<p><small>🤝 Em nộp câu trả lời rồi mới xem được bài bạn.</small></p>':'')}
 const hopBan=document.body.appendChild(document.createElement('dialog'));
 async function moBan(k){const K=k.replace('.','_'),[i,j]=k.split('.'),q=P[i].b[j];let hs,dg;
 try{hs=await get(`phong/${ROOM}/hs`)||{};dg=await get(`phong/${ROOM}/dg`)||{}}catch(e){return alert('Chưa tải được, em thử lại.')}
 const ds=Object.entries(hs).filter(([id])=>id!==ID).map(([id,x])=>({id,ten:x.ten,s:JSON.parse(x.d||'{}')})).filter(x=>x.s['ok'+k]||x.s['sai'+k]);
 hopBan.innerHTML=`<div style="text-align:right"><button data-dong>✕ Đóng</button></div><b>${q.t}</b><p>${q.q||''}</p>`+(ds.map(x=>{const c=dg[x.id]?.[K]?.[ID]||{},t=Object.values(dg[x.id]?.[K]||{}).filter(v=>v.l).length;
-return `<div class="kv" data-ban="${x.id}"><b>${esc(x.ten)}</b><p>${esc(tra(q,x.s[k]))}</p><button data-tim class="${c.l?'on':''}">❤️ <span>${t}</span></button> ${chonMau()}<input value="${esc(c.m)}" maxlength="200" placeholder="Nhận xét của em"><button data-goi>Gửi</button> <small></small></div>`}).join('')||'<p>Chưa có bạn nào nộp câu này.</p>');
+return `<div class="kv" data-ban="${x.id}"><b>${esc(x.ten)}</b><p>${esc(tra(q,x.s[k]))}</p><button data-tim class="${c.l?'on':''}">❤️ <span>${t}</span></button> <textarea rows="2" maxlength="200" placeholder="Em viết nhận xét cho bạn…">${esc(c.m)}</textarea><button data-goi>Gửi</button> <small></small></div>`}).join('')||'<p>Chưa có bạn nào nộp câu này.</p>');
 hopBan.onclick=async e=>{const b=e.target.closest('button');if(!b)return;if('dong' in b.dataset)return hopBan.close();const o=b.parentNode,tim=o.querySelector('[data-tim]');
 const l=tim.classList.contains('on')!==(b===tim)?1:0;
-try{await put(`phong/${ROOM}/dg/${o.dataset.ban}/${K}/${ID}`,{ten:TEN,l,m:o.querySelector('input').value.trim()});
+try{await put(`phong/${ROOM}/dg/${o.dataset.ban}/${K}/${ID}`,{ten:TEN,l,m:o.querySelector('textarea').value.trim()});
 if(b===tim){tim.classList.toggle('on');const n=tim.querySelector('span');n.textContent=+n.textContent+(l?1:-1)}else o.querySelector('small').textContent='Đã gửi ✅'}catch(x){o.querySelector('small').textContent='⚠️ Chưa gửi được.'}};
 if(!hopBan.open)hopBan.showModal()}
 // Điều khiển của giáo viên: MO=null là tự do, mảng là các phần được xem, false là đang chờ tải
