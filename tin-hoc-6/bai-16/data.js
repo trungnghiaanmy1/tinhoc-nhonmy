@@ -28,3 +28,7 @@ P[3].chot[0]="Cụm từ “nếu… thì” thường báo hiệu rẽ nhánh, 
 P[4].chot[0]="Các cấu trúc có thể lồng vào nhau, ví dụ trong một vòng lặp lại có bước kiểm tra điều kiện.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Giờ sinh hoạt, lớp chơi trò đoán từ: một bạn đọc phiếu, cả đội chỉ được gật hoặc lắc đầu. Trò chơi diễn ra theo “luật” nào?";
+themTL(1,"Nêu một việc hằng ngày có cấu trúc rẽ nhánh (Nếu… thì…).");
+themTL(2,"Nêu một việc hằng ngày có cấu trúc lặp và điều kiện dừng.");
+themTL(3,"Tuần tự và rẽ nhánh khác nhau thế nào?");
+themTL(3,"Viết các bước tưới 10 chậu cây, có dùng cấu trúc lặp.");

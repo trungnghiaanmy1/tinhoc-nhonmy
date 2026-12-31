@@ -28,3 +28,7 @@ P[4].chot[0]="Em nên xác định chủ đề chính trước, rồi mới lầ
 P[5].chot[0]="Dùng sơ đồ tư duy để hệ thống lại bài học sẽ giúp việc ôn tập nhẹ nhàng và hiệu quả hơn.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Một người 50 tuổi mở cuốn sổ lưu niệm thời đi học và xúc động khi nhớ lại bạn bè. Lớp mình cũng muốn làm một cuốn sổ như thế.";
+themTL(1,"Sơ đồ tư duy giúp ích gì so với cách ghi chép thông thường?");
+themTL(2,"Nêu các bước vẽ một sơ đồ tư duy.");
+themTL(3,"Em sẽ dùng sơ đồ tư duy cho môn học nào? Vì sao?");
+themTL(4,"So sánh vẽ sơ đồ trên giấy và bằng phần mềm.");

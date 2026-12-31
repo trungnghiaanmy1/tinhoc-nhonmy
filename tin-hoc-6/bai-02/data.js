@@ -44,3 +44,7 @@ P[1].chot[2]="Thu nhận, lưu trữ, xử lí và truyền thông tin diễn ra
 P[3].chot[0]="Muốn biết đó là hoạt động nào, em hãy xem mình đang làm gì với thông tin: nhận vào, giữ lại, biến đổi hay chia sẻ.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Trận đấu còn đúng một quả phạt đền quyết định thắng thua. Cầu thủ chỉ có vài giây trước khi sút. Trong đầu bạn ấy đang diễn ra điều gì?";
+themTL(1,"Khi qua đường, em thu nhận, xử lí thông tin và hành động thế nào?");
+themTL(2,"Máy tính làm việc nào tốt hơn con người? Vì sao?");
+themTL(3,"Cho ví dụ có đủ bốn bước: thu nhận, lưu trữ, xử lí, truyền thông tin.");
+themTL(3,"Máy tính giúp việc học của em như thế nào?");

@@ -17,10 +17,9 @@ if(q.k==='m')return q.r.map(x=>`<div class="dong"><span>${x[0]}</span><span>${q.
 if(q.k==='o')return '<div class="xep">'+q.d.map(i=>`<div><span>${q.o[i]}</span></div>`).join('')+'</div>';
 return '<textarea rows="2" disabled placeholder="Học sinh viết câu trả lời…"></textarea>'}
 bai.innerHTML=P.map((p,i)=>`<section id="m${i}"><h2>${p.n}. ${p.t}</h2>${p.dan?`<p class="dan">💬 ${p.dan}</p>`:''}${p.b.map((q,j)=>{if(!q.k){if(q[0]==='§')return `<div class="chot">✎ ${q.slice(1)}</div>`;return q.startsWith('<h3')?q.replace('class="muccon"',`class="muccon" id="m${i}-${j}"`):`<div class="kv">${q}</div>`}
-return `<div class="kv" id="m${i}-${j}"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${xem(q)}<button class="send" data-tk="${i}.${j}">📊 Thống kê</button></div>`}).join('')}<details class="chot"><summary>📌 Chốt kiến thức</summary><ul><li>${p.chot.join('<li>')}</ul></details></section>`).join('');
+return `<div class="kv" id="m${i}-${j}"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${xem(q)}<button class="send" data-tk="${i}.${j}">📊 Thống kê</button><button data-cheo="${i}_${j}">🤝 Mở đánh giá chéo</button></div>`}).join('')}<details class="chot"><summary>📌 Chốt kiến thức</summary><ul><li>${p.chot.join('<li>')}</ul></details></section>`).join('');
 chieu.innerHTML=P.filter(p=>p.n.startsWith('2')).map((p,i)=>`<div class="tt"><b>${i+1}</b><div><h3>${p.t}</h3>${p.chot.map(c=>`<p>${c}</p>`).join('')}</div></div>`).join('');to.onclick=()=>chieu.requestFullscreen();
 tab.innerHTML='<a href="#link">🔗 Link lớp học</a><a href="#bc">📥 Tải báo cáo</a>'+P.map((p,i)=>`<a href="#m${i}">${p.n}. ${p.t}</a>`+p.b.map((q,j)=>typeof q==='string'&&q.startsWith('<h3')?`<a class="phu" href="#m${i}-${j}">${q.replace(/<[^>]*>/g,'')}</a>`:q.k?`<a class="phu hoi" href="#m${i}-${j}">${q.t}</a>`:'').join('')).join('')+'<a href="#tc">📘 Tóm tắt bài học</a><a href="#" id="tk">📈 Thống kê tiến trình</a>';
-const tra=(q,v)=>v==null?'':q.k==='o'?v.map(i=>q.o[i]).join(' → '):q.k==='c'?v.map(n=>'ABCDEF'[n]+'. '+q.o[n]).join(', '):q.k==='m'?q.r.map((x,a)=>x[0]+' → '+q.cols.map((c,b)=>v[a*q.cols.length+b]||'?').join(', ')).join('; '):v;
 const nx=(h,k)=>r.nx?.[h]?.[k.replace('.','_')]||{};
 const gui=(h,k,them)=>put(`phong/${ROOM}/nx/${h}/${k.replace('.','_')}`,Object.assign(nx(h,k),them,{t:Date.now()}));
 async function cua(k){await tai();dang=k;const x=Q.find(y=>y.k===k),q=x.q,tl=q.k==='f',N=hs.length;
@@ -28,21 +27,28 @@ const nop=hs.filter(h=>st(h,x)[0]),d=nop.filter(h=>st(h,x)[0]==='v').length,sai=
 hop.innerHTML=`<div style="text-align:right"><button data-a="moi">↻ Cập nhật</button><button data-a="dong">✕ Đóng</button></div><h2>📊 ${q.t}</h2><p>${q.q||''}</p><p>Phòng ${esc(ROOM)} · Đã nộp ${nop.length}/${N} học sinh</p>
 <div class="dong"><div class="tron" style="background:conic-gradient(${tl?`#ffd54f 0 ${pt(nop.length)}%,#ddd 0`:`#188038 0 ${pt(d)}%,#d93025 0 ${pt(d+sai)}%,#ddd 0`})"><b>${pt(tl?nop.length:d)}%</b></div><div>${tl?`🟨 Đã làm: ${nop.length}/${N}`:`🟩 Đúng: ${d}/${N} (${pt(d)}%)<br>🟥 Sai: ${sai}/${N} (${pt(sai)}%)`}<br>⬜ Chưa nộp: ${N-nop.length}</div></div>
 ${tl?'':'<button data-a="khen">⭐ Khen cả nhóm làm đúng</button><button data-a="lai">🔁 Yêu cầu em làm sai làm lại</button>'}
-<table class="bang"><tr><th>Học sinh</th><th>Câu trả lời</th><th>Nhận xét của thầy cô</th></tr>${hs.map(h=>{const[c,t]=st(h,x),n=nx(h.id,k);return `<tr><th>${esc(h.ten)}</th><td>${t} ${c?esc(tra(q,h.s[k])):'<i>Chưa nộp</i>'}</td><td><input data-i="${h.id}" value="${esc(n.m)}"><button data-g="${h.id}">Gửi</button>${tl?`<button data-l="${h.id}">${n.l?'❤️ Đã thích':'👍 Thích'}</button>`:''}</td></tr>`}).join('')}</table><p id="kqg" class="ok"></p>`;
+<table class="bang"><tr><th>Học sinh</th><th>Câu trả lời</th><th>Nhận xét của thầy cô</th><th>Bạn bè</th></tr>${hs.map(h=>{const[c,t]=st(h,x),n=nx(h.id,k);return `<tr><th>${esc(h.ten)}</th><td>${t} ${c?esc(tra(q,h.s[k])):'<i>Chưa nộp</i>'}</td><td>${chonMau()}<input data-i="${h.id}" value="${esc(n.m)}"><button data-g="${h.id}">Gửi</button>${tl?`<button data-l="${h.id}">${n.l?'❤️ Đã thích':'👍 Thích'}</button>`:''}</td><td>${Object.entries(r.dg?.[h.id]?.[k.replace('.','_')]||{}).map(([ai,v])=>`<div>${v.l?'❤️ ':''}<b>${esc(v.ten)}</b> ${esc(v.m||'')} <button data-bo="${h.id}/${k.replace('.','_')}/${ai}" title="Xoá">✕</button></div>`).join('')}</td></tr>`}).join('')}</table><p id="kqg" class="ok"></p>`;
 if(!hop.open)hop.showModal()}
-bai.onclick=e=>{const k=e.target.dataset.tk;if(!k)return;if(!mo_)return alert('Thầy cô mở buổi học trước nhé.');cua(k)};
+let CH={};
+const veCheo=()=>bai.querySelectorAll('[data-cheo]').forEach(b=>{const on=CH[b.dataset.cheo];b.textContent=on?'✅ Đang mở đánh giá chéo (bấm để đóng)':'🤝 Mở đánh giá chéo';b.classList.toggle('on',!!on)});
+bai.onclick=async e=>{const c=e.target.dataset.cheo;if(c){if(!mo_)return alert('Thầy cô mở buổi học trước nhé.');CH[c]?delete CH[c]:CH[c]=1;veCheo();try{await put(`phong/${ROOM}/cheo`,CH)}catch(x){alert('Chưa gửi được, thầy cô bấm lại.')}return}const k=e.target.dataset.tk;if(!k)return;if(!mo_)return alert('Thầy cô mở buổi học trước nhé.');cua(k)};
 hop.onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,k=dang,x=Q.find(y=>y.k===k);
-if(d.a==='dong')return hop.close();if(d.a==='moi')return cua(k);
+if(d.a==='dong')return hop.close();if(d.a==='moi')return o?xemO(o.h,o.k):cua(k);
+if(d.bo){try{await tho(`phong/${ROOM}/dg/${d.bo}`,'DELETE');b.parentNode.remove()}catch(e){alert('Chưa xoá được.')}return}
 try{if(d.g)await gui(d.g,k,{m:hop.querySelector(`input[data-i="${d.g}"]`).value});
 else if(d.l){await gui(d.l,k,{l:1});b.textContent='❤️ Đã thích'}
 else{const c=d.a==='khen'?'v':'x';for(const h of hs.filter(h=>st(h,x)[0]===c))await gui(h.id,k,c==='v'?{m:'Thầy cô khen em làm đúng! 👏',l:1}:{m:'Em hãy làm lại nhé!',lai:Date.now()})}
 kqg.textContent='Đã gửi ✅'}catch(e){kqg.textContent='⚠️ Chưa gửi được.'}};
 bc.onclick=async()=>{if(!mo_)return alert('Thầy cô mở buổi học trước nhé.');bc.disabled=true;bcs.textContent='Đang tạo báo cáo…';try{await taiBaoCao();ghiSheet({viec:'Tải báo cáo',bai:document.querySelector('main h1').textContent.slice(3),lop:ROOM,gv:r.info?.gv,so:hs.length,dung:hs.reduce((a,h)=>a+Q.filter(x=>st(h,x)[0]==='v').length,0),sai:hs.reduce((a,h)=>a+Q.filter(x=>st(h,x)[0]==='x').length,0),link:location.href});bcs.textContent='Đã tải ✅'}catch(e){console.error(e);bcs.textContent='⚠️ Chưa tạo được báo cáo, kiểm tra mạng rồi thử lại.'}bc.disabled=false};
-async function tienTrinh(){await tai();hop.innerHTML=`<div style="text-align:right"><button data-a="tt">↻ Cập nhật</button><button data-a="dong">✕ Đóng</button></div><b>📈 Tiến trình lớp ${esc(ROOM)} · ${hs.length} HS</b> <small>✔ đúng · ✘ sai · * tự luận · trắng: chưa làm. Bấm vào ô để xem bài.</small><div class="cuon"><table class="td"><tr><th rowspan="2">Học sinh</th>${P.map((p,i)=>`<th colspan="${Q.filter(x=>x.k.startsWith(i+'.')).length}">${p.n}</th>`).join('')}</tr><tr>${Q.map(x=>`<th title="${esc(x.q.t)}">${x.q.t.match(/\d+/)}</th>`).join('')}</tr>${hs.map(h=>`<tr><th>${esc(h.ten)}</th>${Q.map(x=>{const[c,t]=st(h,x);return `<td class="${c}" data-h="${h.id}" data-k="${x.k}">${t}</td>`}).join('')}</tr>`).join('')}</table></div>`;if(!hop.open)hop.showModal()}
-hop.addEventListener('click',async e=>{if(e.target.dataset.a==='tt')return tienTrinh();const td=e.target.closest('td[data-k]');if(!td)return;const{h,k}=td.dataset,q=Q.find(x=>x.k===k).q;await cua(k);
+async function tienTrinh(){await tai();hop.innerHTML=`<div style="text-align:right"><button data-a="tt">↻ Cập nhật</button><button data-a="dong">✕ Đóng</button></div><b class="giua">📈 Tiến trình lớp ${esc(ROOM)} · ${hs.length} HS</b> <small>✔ đúng · ✘ sai · * tự luận · trắng: chưa làm. Bấm vào ô để xem bài.</small><div class="cuon"><table class="td"><tr><th rowspan="2">Học sinh</th>${P.map((p,i)=>`<th colspan="${Q.filter(x=>x.k.startsWith(i+'.')).length}">${p.n}</th>`).join('')}</tr><tr>${Q.map(x=>`<th title="${esc(x.q.t)}">${x.q.t.match(/\d+/)}</th>`).join('')}</tr>${hs.map(h=>`<tr><th>${esc(h.ten)}</th>${Q.map(x=>{const[c,t]=st(h,x);return `<td class="${c}" data-h="${h.id}" data-k="${x.k}">${t}</td>`}).join('')}</tr>`).join('')}</table></div>`;if(!hop.open)hop.showModal()}
+// o khác null: đang xem một ô của bảng tiến trình, đóng thì quay về bảng
+let o=null;
+async function xemO(h,k){const q=Q.find(x=>x.k===k).q;await cua(k);o={h,k};
 hop.querySelectorAll('.bang input').forEach(i=>{if(i.dataset.i!==h)i.closest('tr').remove()});hop.querySelectorAll('[data-a="khen"],[data-a="lai"]').forEach(b=>b.remove());
 const dung=q.k==='c'?tra(q,q.a):q.k==='m'?tra(q,q.r.flatMap(x=>x.slice(1))):q.k==='o'?q.o.join(' → '):'';
-hop.querySelector('.bang').insertAdjacentHTML('beforebegin',`${dung?`<p class="loi">Đáp án đúng: ${dung}</p>`:''}<button data-a="tt">← Bảng tiến trình</button>`)});
+if(dung)hop.querySelector('.bang').insertAdjacentHTML('beforebegin',`<p class="loi">Đáp án đúng: ${dung}</p>`)}
+hop.addEventListener('click',e=>{if(e.target.dataset.a==='tt')return tienTrinh();const td=e.target.closest('td[data-k]');if(td)xemO(td.dataset.h,td.dataset.k)});
+hop.addEventListener('close',()=>{if(o){o=null;tienTrinh()}});
 tk.onclick=e=>{e.preventDefault();if(!mo_)return alert('Thầy cô mở buổi học trước nhé.');tienTrinh()};
 // Bảng điều khiển phần bài học sinh được xem
 async function dieuKhien(){const o=document.getElementById('dkhien');if(!o)return;
@@ -66,7 +72,7 @@ const u=new URL('index.html?phong='+ROOM,location.href).href;link.innerHTML=`<di
 if(window.QRCode){new QRCode(qr,{text:u,width:400,height:400});qr.onclick=()=>qr.classList.toggle('lon')}
 if(location.search.includes('tiendo'))document.querySelector('header')?.remove();
 if(location.search.includes('tiendo'))document.querySelector('.khung').outerHTML='<main><h1>📈 Thống kê tiến trình</h1><div id="TD"></div></main>';
-tai();setInterval(tai,5000);dieuKhien()}
+tai();setInterval(tai,5000);dieuKhien();get(`phong/${ROOM}/cheo`).then(x=>{CH=x||{};veCheo()}).catch(()=>{})}
 canh.hidden=!!DB;const dsLop=()=>lopCu(dslop,'../../');
 dsLop();
 mp.value=ROOM;moi.onclick=()=>mp.value='6A-'+Math.floor(1000+Math.random()*9000);

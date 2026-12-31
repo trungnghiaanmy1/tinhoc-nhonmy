@@ -27,3 +27,7 @@ P[3].chot[0]="Một thuật toán thường đi theo ba chặng: nhận đầu v
 P[4].chot[0]="Để biết thuật toán đúng hay chưa, em hãy chạy thử từng bước với vài con số cụ thể.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Trời nóng, em trai nhờ em pha giúp ly nước chanh nhưng em ấy chưa biết làm. Em cần hướng dẫn thế nào để em ấy làm đúng?";
+themTL(1,"Thuật toán là gì? Cho ví dụ trong đời sống.");
+themTL(2,"Mô tả các bước đánh răng bằng cách liệt kê.");
+themTL(3,"Đầu vào, đầu ra của việc tính trung bình hai số là gì?");
+themTL(3,"Vì sao thứ tự các bước trong thuật toán lại quan trọng?");

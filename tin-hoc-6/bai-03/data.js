@@ -46,3 +46,7 @@ P[2].chot[0]="Dung lượng thông tin được đo bằng byte (B), lớn hơn 
 P[2].chot[1]="Cứ 8 bit ghép lại thì được 1 byte, đây là đơn vị cơ bản để tính dung lượng của tệp và thiết bị nhớ.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Em gõ một chữ, chụp một bức ảnh, nghe một bài hát trên máy tính. Thế nhưng bên trong máy chỉ toàn mạch điện. Làm sao mạch điện “hiểu” được những thứ đó?";
+themTL(1,"Vì sao thông tin phải chuyển thành dãy bit để máy tính xử lí?");
+themTL(2,"Thẻ nhớ 2 GB chứa được khoảng bao nhiêu ảnh 1 MB? Trình bày cách tính.");
+themTL(3,"Dùng dãy bit để mã hoá bốn hướng Đông, Tây, Nam, Bắc.");
+themTL(3,"Khi điện thoại báo đầy bộ nhớ, em sẽ làm gì?");

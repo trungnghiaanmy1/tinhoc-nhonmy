@@ -34,3 +34,6 @@ P[3].chot[0]="Khi dùng thư, em đăng nhập, đọc hoặc soạn thư, gửi
 P[5].chot[0]="Gặp thư lạ hoặc tệp đính kèm không rõ nguồn gốc, em đừng mở vì chúng có thể chứa mã độc.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Ngày xưa muốn báo tin cho người ở xa phải chờ nhiều ngày, có khi nhiều tuần. Hôm nay Nam cần gửi ảnh cho cô ở nước ngoài ngay trong buổi tối.";
+themTL(1,"Địa chỉ thư điện tử gồm những phần nào? Cho ví dụ.");
+themTL(2,"Khi nào em chọn thư điện tử thay vì thư giấy?");
+themTL(3,"Em cần lưu ý gì trước khi bấm Gửi một bức thư?");

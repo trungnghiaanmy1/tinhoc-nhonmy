@@ -39,3 +39,6 @@ P[4].chot[0]="Internet có phạm vi toàn cầu, nghĩa là người ở bất 
 P[5].chot[0]="Khi dùng Internet và công cụ AI, em nên chọn lọc thông tin và chỉ dùng cho những mục đích đúng đắn.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Sắp đến Tết, mẹ An cần mua vé máy bay nhưng bận việc, phòng vé lại ở rất xa. Nếu là An, em giúp mẹ thế nào?";
+themTL(1,"Internet khác mạng máy tính trong phòng Tin ở điểm nào?");
+themTL(2,"Đặc điểm nào của Internet em thấy quan trọng nhất? Vì sao?");
+themTL(3,"Internet giúp em học tập ra sao? Nêu hai ví dụ.");

@@ -40,3 +40,7 @@ P[2].chot[0]="Thiết bị đầu cuối là những thiết bị em dùng trự
 P[2].chot[3]="Nhờ kết nối không dây, em có thể cầm thiết bị đi lại trong vùng phủ sóng mà vẫn giữ được mạng.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Trước đây xóm Lan đi lại khó khăn, ít người buôn bán. Từ khi có con đường mới, mọi thứ thay đổi hẳn. Việc kết nối đã đem lại điều gì?";
+themTL(1,"Nêu hai lợi ích của mạng máy tính đối với trường học.");
+themTL(2,"Kể các thiết bị có trong mạng ở nhà em và nhiệm vụ của chúng.");
+themTL(3,"Mạng có dây và không dây khác nhau thế nào?");
+themTL(3,"Nhà em mất mạng, em sẽ kiểm tra những gì?");

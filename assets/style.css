@@ -129,10 +129,11 @@ section{scroll-margin-top:60px}.kv{scroll-margin-top:60px}
 .banner>div{position:relative;z-index:1}.banner h1{font:800 clamp(21px,3vw,38px)/1.25 'Baloo 2',system-ui,sans-serif;color:#1c4da1;margin:4px 0;text-shadow:0 2px 0 #fff}
 .banner .truong{display:inline-block;background:#1c4da1;color:#fff;font-weight:800;border-radius:30px;padding:4px 22px;margin:4px}
 .banner em{display:block;font:700 clamp(20px,2.3vw,29px)/1.3 'Dancing Script',cursive;color:#0f6b5c;text-shadow:0 0 6px #fff}
-.banner .hsv{position:absolute;bottom:6px;width:240px}.hsv.t{left:6px}.hsv.p{right:6px;transform:scaleX(-1)}
+.banner .hsv{position:absolute;bottom:0;width:250px}.hsv.t{left:6px}.hsv.p{right:6px;transform:scaleX(-1)}
 .bt i{position:absolute;font:800 28px/1 system-ui;font-style:normal;color:#1565c0;background:#ffffffd9;border-radius:14px;padding:9px;animation:nhun 3s infinite}
 .bt i:nth-child(1){left:4%;top:14px}.bt i:nth-child(2){left:14%;top:40px;animation-delay:.5s}.bt i:nth-child(3){left:22%;top:12px;animation-delay:1s}.bt i:nth-child(4){right:22%;top:12px;animation-delay:.7s}.bt i:nth-child(5){right:13%;top:42px;animation-delay:1.2s}.bt i:nth-child(6){right:4%;top:14px;animation-delay:.3s}
 header.nha{padding-top:12px}header.nha .top{margin-top:12px}
 @media(max-width:900px){.banner{padding:14px 12px 40px}.banner .hsv,.bt{display:none}}
 [hidden]{display:none!important}
 .dk{border:2px solid #1565c0;border-radius:12px;padding:8px;margin:8px 0;display:flex;flex-direction:column;gap:4px}.dk button{margin:0;text-align:left;font-size:14px;padding:6px 10px}
+#hop .td{margin:0 auto}.giua,.giua+small{display:block;text-align:center}.mau{width:auto;max-width:90px;padding:4px;font-size:13px}button[data-bo]{padding:0 6px;font-size:12px}

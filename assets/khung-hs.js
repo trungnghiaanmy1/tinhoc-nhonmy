@@ -31,7 +31,23 @@ if(q.k==='f')h=`<textarea rows="2" data-f="${k}" placeholder="Viết câu trả 
 const xong=s['ok'+k],sai=!xong&&s['sai'+k];
 const nop=xong||sai,fb='';
 if(q.k==='o')h=xepHTML(q,k,s[k]||q.d);
-return `<div class="kv"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${h}<button class="send ${nop?'da':''}" data-nop="${k}">${nop?'ĐÃ NỘP ✓':'NỘP CÂU TRẢ LỜI'}</button><button data-lai="${k}">↻ LÀM LẠI</button>${fb}${loi(k)}</div>`}
+return `<div class="kv"><h3><span>❓ ${q.t}</span></h3><p>${q.q||''}</p>${h}<button class="send ${nop?'da':''}" data-nop="${k}">${nop?'ĐÃ NỘP ✓':'NỘP CÂU TRẢ LỜI'}</button><button data-lai="${k}">↻ LÀM LẠI</button>${fb}${loi(k)}${banBe(k,nop)}</div>`}
+// Đánh giá chéo: thầy cô mở câu nào, em đã nộp câu đó mới xem và nhận xét được bài bạn
+let CH={},DG={};
+function banBe(k,nop){const K=k.replace('.','_'),n=Object.values(DG[K]||{}),tim=n.filter(x=>x.l).length;
+const nhan=(tim?`<p>❤️ ${tim} bạn thích bài của em</p>`:'')+n.filter(x=>x.m).map(x=>`<p class="loi">💬 <b>${esc(x.ten)}</b>: ${esc(x.m)}</p>`).join('');
+return nhan+(ID&&CH[K]?nop?`<button data-xb="${k}">🤝 Xem và nhận xét bài bạn</button>`:'<p><small>🤝 Em nộp câu trả lời rồi mới xem được bài bạn.</small></p>':'')}
+const hopBan=document.body.appendChild(document.createElement('dialog'));
+async function moBan(k){const K=k.replace('.','_'),[i,j]=k.split('.'),q=P[i].b[j];let hs,dg;
+try{hs=await get(`phong/${ROOM}/hs`)||{};dg=await get(`phong/${ROOM}/dg`)||{}}catch(e){return alert('Chưa tải được, em thử lại.')}
+const ds=Object.entries(hs).filter(([id])=>id!==ID).map(([id,x])=>({id,ten:x.ten,s:JSON.parse(x.d||'{}')})).filter(x=>x.s['ok'+k]||x.s['sai'+k]);
+hopBan.innerHTML=`<div style="text-align:right"><button data-dong>✕ Đóng</button></div><b>${q.t}</b><p>${q.q||''}</p>`+(ds.map(x=>{const c=dg[x.id]?.[K]?.[ID]||{},t=Object.values(dg[x.id]?.[K]||{}).filter(v=>v.l).length;
+return `<div class="kv" data-ban="${x.id}"><b>${esc(x.ten)}</b><p>${esc(tra(q,x.s[k]))}</p><button data-tim class="${c.l?'on':''}">❤️ <span>${t}</span></button> ${chonMau()}<input value="${esc(c.m)}" maxlength="200" placeholder="Nhận xét của em"><button data-goi>Gửi</button> <small></small></div>`}).join('')||'<p>Chưa có bạn nào nộp câu này.</p>');
+hopBan.onclick=async e=>{const b=e.target.closest('button');if(!b)return;if('dong' in b.dataset)return hopBan.close();const o=b.parentNode,tim=o.querySelector('[data-tim]');
+const l=tim.classList.contains('on')!==(b===tim)?1:0;
+try{await put(`phong/${ROOM}/dg/${o.dataset.ban}/${K}/${ID}`,{ten:TEN,l,m:o.querySelector('input').value.trim()});
+if(b===tim){tim.classList.toggle('on');const n=tim.querySelector('span');n.textContent=+n.textContent+(l?1:-1)}else o.querySelector('small').textContent='Đã gửi ✅'}catch(x){o.querySelector('small').textContent='⚠️ Chưa gửi được.'}};
+if(!hopBan.open)hopBan.showModal()}
 // Điều khiển của giáo viên: MO=null là tự do, mảng là các phần được xem, false là đang chờ tải
 let MO=ROOM?false:null;
 const duocXem=i=>MO===null||!!MO&&MO.includes(i);
@@ -51,6 +67,7 @@ tien.max=all.length;tien.value=n;so_cau.textContent=`Đã làm ${n}/${all.length
 function ve2(){const y=scrollY;save();ve();scrollTo(0,y)}
 bai.onchange=e=>{const d=e.target.dataset;if(d.m){(s[d.m]=s[d.m]||[])[d.n]=e.target.value;delete s['ok'+d.m];delete s['sai'+d.m];ve2()}};
 bai.onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,n=+d.n;
+if(d.xb)return moBan(d.xb);
 if(d.mv){const[i,j]=d.mv.split('.');s[d.mv]=doi_cho(s[d.mv]||P[i].b[j].d,+d.i,+d.to);delete s['ok'+d.mv];delete s['sai'+d.mv];return ve2()}
 if(d.lat){b.classList.toggle('on');return}
 if(d.lai){delete s[d.lai];delete s['ok'+d.lai];delete s['sai'+d.lai]}
@@ -88,3 +105,5 @@ ve();thanhMuc();
 apMo();
 if(ROOM){let cu;const xemDK=async()=>{try{const d=await get(`phong/${ROOM}/dk`),moi=!d||d.che==='tu'?null:Object.values(d.ds||{}),j=JSON.stringify(moi);
 if(j!==cu){const dau=cu===undefined;cu=j;MO=moi;apMo();if(!dau&&MO&&MO.length)document.getElementById('m'+MO[0])?.scrollIntoView()}}catch(e){}setTimeout(xemDK,3000)};xemDK()}
+if(ROOM){let cu;const xemCheo=async()=>{try{if(ID){const c=await get(`phong/${ROOM}/cheo`)||{},d=await get(`phong/${ROOM}/dg/${ID}`)||{},j=JSON.stringify([ID,c,d]);
+if(j!==cu&&document.activeElement.tagName!=='TEXTAREA'){cu=j;CH=c;DG=d;ve2()}}}catch(e){}setTimeout(xemCheo,4000)};xemCheo()}

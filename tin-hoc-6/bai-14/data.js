@@ -30,3 +30,6 @@ P[4].chot[0]="Cả lớp cùng xem, góp ý và chỉnh sửa để thống nh�
 P[5].chot[0]="Khi làm và chia sẻ sản phẩm, em phải giữ gìn thông tin cá nhân của thầy cô và bạn bè.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Nhóm em đã có sơ đồ, bài cảm nghĩ và danh sách lớp, nhưng mỗi thứ nằm một tệp riêng. Làm sao ghép thành một cuốn sổ hoàn chỉnh?";
+themTL(1,"Nhóm em sẽ chọn những nội dung nào cho sổ lưu niệm? Vì sao?");
+themTL(2,"Khi đưa ảnh bạn bè vào sổ, em cần lưu ý gì?");
+themTL(3,"Trang bìa nên có những thông tin gì?");

@@ -37,3 +37,6 @@ P[4].chot[0]="Nhiều trang web liên quan hợp thành một website, còn tấ
 P[5].chot[0]="Trước khi tin hoặc chia sẻ một thông tin, em luôn cần xem nó đến từ đâu và có đáng tin cậy không.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Sáng sớm, em thấy mạng nhện đọng sương: từ một điểm có thể đi sang rất nhiều điểm khác. Trên Internet cũng có một “mạng nhện” như thế.";
+themTL(1,"Website, trang web và siêu liên kết liên quan với nhau thế nào?");
+themTL(2,"Nêu các bước mở một trang web bằng trình duyệt.");
+themTL(3,"Vì sao chỉ nên khai thác thông tin từ trang web đáng tin cậy?");

@@ -37,3 +37,9 @@ if(k==='C'||k==='X'){const o=r.map(x=>x.replace(/^!/,'')),dung=k==='C'?[0]:r.fla
 else if(k==='O')q={k:'o',t:so+'Kéo thả sắp xếp',q:hoi,o:r,d:tron(r.length)};
 else{const c=r.map(x=>x.split('='));q={k:'m',t:so+'Ghép đôi',q:hoi,cols:[[...new Set(c.map(x=>x[1]))].sort()],r:tron(c.length).map(i=>c[i]),h:''}}
 p.b.push(q)})}
+// Thêm câu tự luận vào CUỐI phần i (không làm lệch bài đã lưu)
+function themTL(i,q){P[i].b.push({k:'f',t:`Câu ${P[i].b.filter(x=>x.k).length+1}. Tự luận`,q})}
+const tra=(q,v)=>v==null?'':q.k==='o'?v.map(i=>q.o[i]).join(' → '):q.k==='c'?v.map(n=>'ABCDEF'[n]+'. '+q.o[n]).join(', '):q.k==='m'?q.r.map((x,a)=>x[0]+' → '+q.cols.map((c,b)=>v[a*q.cols.length+b]||'?').join(', ')).join('; '):v;
+const MAU=['Em làm đúng rồi! 👏','Câu trả lời của em rất hay! 🌟','Em xem lại câu trả lời của mình nhé!','Em đọc kĩ câu hỏi rồi bổ sung nhé!'];
+const chonMau=()=>`<select class="mau" title="Câu mẫu"><option value="">💬 Mẫu</option>${MAU.map(m=>`<option>${m}</option>`).join('')}</select>`;
+addEventListener('change',e=>{if(e.target.className==='mau'){e.target.parentNode.querySelector('input').value=e.target.value;e.target.value=''}});

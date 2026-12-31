@@ -33,3 +33,6 @@ P[4].chot[0]="Trước khi chia sẻ điều gì lên mạng, em hãy dừng l�
 P[5].chot[0]="Khi gặp chuyện khiến em lo sợ trên mạng, hãy kể ngay với bố mẹ, thầy cô hoặc người lớn tin cậy.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Thấy một trò chơi lạ quảng cáo “miễn phí”, Minh tải về ngay. Máy hiện cảnh báo nhưng bạn bấm bỏ qua. Chuyện gì đã xảy ra sau đó?";
+themTL(1,"Kể một nguy cơ trên Internet mà em hoặc người quen từng gặp.");
+themTL(1,"Vì sao không nên tin ngay mọi thông tin trên mạng?");
+themTL(3,"Em đặt mật khẩu thế nào để an toàn?");

@@ -26,3 +26,7 @@ P[1].chot[1]="Một chương trình thường nhận dữ liệu đầu vào, x�
 P[3].chot[0]="Em nên thử chương trình với nhiều bộ số khác nhau và so kết quả với điều mình dự đoán.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Trong trò “Bạn tả, tôi vẽ”, người vẽ không được nhìn tranh gốc, chỉ nghe tả rồi làm theo. Máy tính cũng “nghe lời” y như vậy.";
+themTL(1,"Chương trình và thuật toán khác nhau thế nào?");
+themTL(1,"Vì sao máy tính cần chương trình mới làm việc được?");
+themTL(2,"Chương trình tính lãi, lỗ cần nhập gì và cho ra gì?");
+themTL(3,"Em muốn viết chương trình làm việc gì? Mô tả ngắn.");

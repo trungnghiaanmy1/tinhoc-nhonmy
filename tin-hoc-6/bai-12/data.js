@@ -31,3 +31,7 @@ P[5].chot[0]="Trước khi chèn hàng hoặc cột, em đặt con trỏ đúng 
 P[6].chot[0]="Bảng giúp ta so sánh các số liệu và tra cứu thông tin nhanh hơn nhiều so với viết thành đoạn dài.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Lớp trưởng ghi thông tin của hơn ba mươi bạn thành một đoạn dài. Cô hỏi ngày sinh của một bạn, lớp trưởng dò mãi chưa ra.";
+themTL(1,"Khi nào nên trình bày thông tin dưới dạng bảng? Cho ví dụ.");
+themTL(2,"Nêu cách tạo một bảng gồm 4 cột, 5 hàng.");
+themTL(3,"Vì sao nên định dạng hàng tiêu đề khác các hàng còn lại?");
+themTL(5,"Bảng thiếu một cột, em làm thế nào?");

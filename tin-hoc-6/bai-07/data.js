@@ -33,3 +33,6 @@ P[3].chot[0]="Từ khoá càng cụ thể thì danh sách kết quả càng gầ
 P[4].chot[0]="Câu trả lời do AI tạo ra có thể sai, vì vậy em nên so sánh với nguồn uy tín trước khi sử dụng.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Em nghe được một bài hát rất hay ở quán gần nhà nhưng không biết tên, chỉ nhớ vài câu. Tối về, em muốn nghe lại cả bài.";
+themTL(1,"Em chọn từ khoá nào để tìm cách bảo vệ mắt khi dùng máy tính? Vì sao?");
+themTL(2,"Làm sao biết một kết quả tìm kiếm có đáng tin cậy?");
+themTL(3,"Đặt từ khoá trong dấu ngoặc kép có tác dụng gì?");

@@ -28,3 +28,7 @@ P[3].chot[0]="Em thực hiện lần lượt từng bước: mở lệnh, gõ t�
 P[4].chot[0]="Gợi ý sửa lỗi của máy không phải lúc nào cũng đúng, em hãy đọc kĩ trước khi chấp nhận.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="An đã gõ xong công thức kem dưa hấu rất dài. Đến lúc làm thì nhà chỉ có xoài, mà chữ “dưa hấu” lại xuất hiện ở khắp nơi.";
+themTL(1,"Tìm và thay thế giúp em tiết kiệm thời gian ra sao?");
+themTL(2,"Khi nào không nên dùng “Thay thế tất cả”?");
+themTL(3,"Muốn đổi “lớp 5” thành “lớp 6” trong văn bản dài, em làm thế nào?");
+themTL(4,"Nêu một rủi ro khi thay thế tự động và cách khắc phục.");

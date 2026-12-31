@@ -28,3 +28,7 @@ P[4].chot[0]="Văn bản trình bày đúng thể thức sẽ gọn gàng, dễ 
 P[5].chot[0]="Khi nhờ AI hỗ trợ viết, em không đưa họ tên, địa chỉ hay chuyện riêng của mình và bạn bè vào.";
 // Tình huống mở đầu (không làm lệch bài đã lưu)
 P[0].dan="Lớp quyết định làm sổ lưu niệm. Bạn thì muốn viết tay, bạn lại muốn làm trên máy tính cho đẹp. Em đứng về phía nào?";
+themTL(1,"Phần mềm soạn thảo hơn viết tay ở những điểm nào?");
+themTL(2,"Vì sao cần xem trước khi in?");
+themTL(3,"Em định dạng tiêu đề và nội dung khác nhau thế nào?");
+themTL(4,"Trình bày một văn bản đẹp cần chú ý gì?");
