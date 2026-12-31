@@ -27,3 +27,7 @@ Chỉ thêm câu ở cuối mục bằng `bo(...)`; chèn hay đổi thứ tự 
 
 ## Điều khiển hiển thị
 - `phong/<bài>/<mã lớp>/dk` = `{che:"tu"|"thay"|"chon", ds:[số thứ tự phần]}`. Trang học sinh đọc lại mỗi 3 giây.
+
+## Đánh giá chéo và câu tự luận thêm
+- `phong/<bài>/<mã>/cheo` = `{"<phần>_<câu>":1}` câu đang mở đánh giá chéo; `dg/<id bạn>/<phần>_<câu>/<id mình>` = `{ten,l,m}`.
+- Thêm câu tự luận bằng `themTL(số phần, câu hỏi)` ở cuối data.js.
