@@ -40,3 +40,4 @@ P[0].dan="Sáng sớm, em thấy mạng nhện đọng sương: từ một đi�
 themTL(1,"Website, trang web và siêu liên kết liên quan với nhau thế nào?");
 themTL(2,"Nêu các bước mở một trang web bằng trình duyệt.");
 themTL(3,"Vì sao chỉ nên khai thác thông tin từ trang web đáng tin cậy?");
+(P[1].h=P[1].h||[]).push('b06');

@@ -32,3 +32,14 @@ themTL(1,"Phần mềm soạn thảo hơn viết tay ở những điểm nào?")
 themTL(2,"Vì sao cần xem trước khi in?");
 themTL(3,"Em định dạng tiêu đề và nội dung khác nhau thế nào?");
 themTL(4,"Trình bày một văn bản đẹp cần chú ý gì?");
+(P[2].h=P[2].h||[]).push('b11');
+P[3].th={"b": ["Mở Word, nhập nội dung bài viết", "Chọn Insert → Picture để chèn ảnh", "Chọn tiêu đề, ảnh, tên", " ở thẻ Home bấm Căn giữa (Center)", "Chọn các đoạn còn lại, bấm Căn đều hai bên (Justify)", "Page Layout → Orientation → Portrait", " Margins → Normal", "File → Save, lưu tên CamNghiVeBan.docx"], "d": "Soạn một bài khoảng 5 câu “Cảm nghĩ về nhóm bạn thân”, chèn một ảnh, định dạng như hướng dẫn.", "h": true};
+themTL(3,"Lệnh chèn ảnh nằm ở thẻ nào?");
+themTL(3,"Đoạn văn của em được căn lề kiểu gì? Vì sao?");
+themTL(3,"Em chọn hướng trang nào?");
+themTL(3,"Vì sao nên xem trước khi in?");
+P[1].chot=P[1].kt=["Chức năng cơ bản: tạo và định dạng, biên tập, lưu trữ, in văn bản.", "Chức năng nâng cao: theo dõi thay đổi, lưu trên đám mây, cộng tác."];
+P[2].chot=P[2].kt=["Định dạng đoạn (thẻ Home, nhóm Paragraph): căn lề, tăng giảm lề, khoảng cách dòng và đoạn.", "Định dạng trang (Page Layout, nhóm Page Setup): hướng trang, lề trang, khổ giấy (thường A4).", "In: File → Print, xem trước rồi mới in."];
+P[3].chot=P[3].kt=["Bài viết mẫu: tiêu đề, ảnh, tên căn giữa; các đoạn còn lại căn đều hai bên.", "Trang đứng (Portrait), lề Normal; lưu tệp CamNghiVeBan.docx."];
+themTN(P.findIndex(p=>p.n==='3'),"Các đoạn văn bản được phân cách bởi","Dấu ngắt đoạn khi nhấn Enter|Dấu chấm cuối câu|Dấu cách giữa hai chữ");
+gonCau(["0.1", "3.4", "3.5", "3.6", "3.7", "5.1", "1.1", "2.1", "2.2", "2.4", "3.1", "4.0", "4.2", "4.4", "5.0"],["Nghĩ đến việc sửa, in nhiều bản và lưu giữ.", "Tìm thẻ có chữ “chèn” trong tiếng Anh.", "Nhìn hai mép đoạn văn rồi nêu cảm nhận.", "Trang giấy em đang dựng hay đang nằm ngang?", "Điều gì xảy ra nếu in xong mới thấy lỗi?", "Nghĩ đến tiêu đề, ảnh, đoạn văn và lề."]);

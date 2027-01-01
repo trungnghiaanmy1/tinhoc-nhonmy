@@ -50,3 +50,5 @@ themTL(1,"Vì sao thông tin phải chuyển thành dãy bit để máy tính x�
 themTL(2,"Thẻ nhớ 2 GB chứa được khoảng bao nhiêu ảnh 1 MB? Trình bày cách tính.");
 themTL(3,"Dùng dãy bit để mã hoá bốn hướng Đông, Tây, Nam, Bắc.");
 themTL(3,"Khi điện thoại báo đầy bộ nhớ, em sẽ làm gì?");
+(P[1].h=P[1].h||[]).push('b03-1');
+(P[2].h=P[2].h||[]).push('b03-2');

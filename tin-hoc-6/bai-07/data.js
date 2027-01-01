@@ -36,3 +36,4 @@ P[0].dan="Em nghe được một bài hát rất hay ở quán gần nhà nhưng
 themTL(1,"Em chọn từ khoá nào để tìm cách bảo vệ mắt khi dùng máy tính? Vì sao?");
 themTL(2,"Làm sao biết một kết quả tìm kiếm có đáng tin cậy?");
 themTL(3,"Đặt từ khoá trong dấu ngoặc kép có tác dụng gì?");
+(P[1].h=P[1].h||[]).push('b07');

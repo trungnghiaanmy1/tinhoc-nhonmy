@@ -33,3 +33,13 @@ P[0].dan="Nhóm em đã có sơ đồ, bài cảm nghĩ và danh sách lớp, nh
 themTL(1,"Nhóm em sẽ chọn những nội dung nào cho sổ lưu niệm? Vì sao?");
 themTL(2,"Khi đưa ảnh bạn bè vào sổ, em cần lưu ý gì?");
 themTL(3,"Trang bìa nên có những thông tin gì?");
+(P[3].h=P[3].h||[]).push('b14');
+P[4].th={"b": ["Tạo tệp Soluuniem.docx", "Insert → Object → Text from File để gộp các tệp đã làm", "Bổ sung nội dung, ảnh, bảng", " định dạng chữ và trang", "Insert → Cover Page, chọn mẫu bìa, sửa nội dung", "Lưu tệp và trình bày trước lớp"], "d": "Nhóm 3–5 em hoàn thiện sổ lưu niệm của lớp có trang bìa, danh sách và bài cảm nghĩ.", "h": false};
+themTL(4,"Lệnh nào gộp nội dung từ tệp khác?");
+themTL(4,"Lệnh tạo trang bìa nằm ở thẻ nào?");
+themTL(4,"Nhóm em đã phân công thế nào?");
+themTL(4,"Em thích nhất trang nào trong sổ? Vì sao?");
+P[1].chot=P[1].kt=["Gộp các tệp đã làm vào Soluuniem.docx: Insert → Object → Text from File."];
+P[2].chot=P[2].kt=["Rà soát theo sơ đồ tư duy ở Bài 10, phân công bổ sung thông tin, hình ảnh.", "Định dạng chữ, đoạn, trang; chèn ảnh, bảng; dùng Tìm kiếm và Thay thế khi cần."];
+P[3].chot=P[3].kt=["Insert → Cover Page, chọn mẫu, sửa nội dung và thay hình.", "Chia sẻ sản phẩm với cả lớp để góp ý, hoàn thiện."];
+gonCau(["0.1", "2.4", "4.3", "4.4", "4.5", "4.6", "0.2", "1.1", "2.1", "2.2", "3.1", "3.2", "4.0", "5.0", "5.1"],["Liệt kê tệp đã làm ở Bài 10, 11, 12 và người làm.", "Người trong ảnh có quyền gì?", "Lệnh này nằm ở thẻ Insert, nhóm Text.", "Xem lại hình hướng dẫn tạo bìa.", "Kể từng bạn và việc bạn ấy nhận.", "Chọn một trang và nói điều nó gợi cho em."]);

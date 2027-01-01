@@ -42,4 +42,12 @@ function themTL(i,q){P[i].b.push({k:'f',t:`Câu ${P[i].b.filter(x=>x.k).length+1
 const tra=(q,v)=>v==null?'':q.k==='o'?v.map(i=>q.o[i]).join(' → '):q.k==='c'?v.map(n=>'ABCDEF'[n]+'. '+q.o[n]).join(', '):q.k==='m'?q.r.map((x,a)=>x[0]+' → '+q.cols.map((c,b)=>v[a*q.cols.length+b]||'?').join(', ')).join('; '):v;
 const MAU=['Em làm đúng rồi! 👏','Câu trả lời của em rất hay! 🌟','Em xem lại câu trả lời của mình nhé!','Em đọc kĩ câu hỏi rồi bổ sung nhé!'];
 const chonMau=()=>`<select class="mau" title="Câu mẫu"><option value="">💬 Mẫu</option>${MAU.map(m=>`<option>${m}</option>`).join('')}</select>`;
-addEventListener('change',e=>{if(e.target.className==='mau'){e.target.closest('.nx').querySelector('textarea').value=e.target.value;e.target.value=''}});
+addEventListener('change',e=>{if(e.target.className==='mau'){e.target.closest('.nx').querySelector('textarea').value=e.target.value;e.target.closest('.nx').querySelector('textarea').dispatchEvent(new Event('input',{bubbles:true}));e.target.value=''}});
+// Hình SGK và khung thực hành của một mục
+const anh=n=>`<img class="sgk" src="../../assets/sgk/${n}.jpg" alt="Hình trong SGK Tin học 6" onerror="this.remove()">`;
+const themSGK=(p,bai)=>(p.kt?`<details class="chot"><summary>📘 Kiến thức theo SGK (bấm để xem)</summary><ul>${p.kt.map(x=>`<li>${x}</li>`).join('')}</ul></details>`:'')+(p.h?p.h.map(anh).join('')+'<p class="nguon">Hình: SGK Tin học 6, NXB Giáo dục Việt Nam</p>':'')+(p.th?`<div class="th"><b>🖥️ Hướng dẫn thao tác</b><ol>${p.th.b.map(x=>`<li>${x}</li>`).join('')}</ol>${p.th.h?anh('b'+bai+'t'):''}<b>✍️ Yêu cầu thực hành</b><p>${p.th.d}</p></div>`:'');
+// Thêm câu trắc nghiệm vào cuối phần i; phương án ĐẦU là đáp án đúng, được xoay vị trí khi hiển thị
+function themTN(i,q,s){const o=s.split('|'),k=q.length%o.length,moi=[...o.slice(k),...o.slice(0,k)];
+P[i].b.push({k:'c',t:`Câu ${P[i].b.filter(x=>x.k).length+1}. Củng cố`,q,o:moi,a:[moi.indexOf(o[0])]})}
+// Tinh gọn câu hỏi: chỉ giữ câu có trong danh sách (thay bằng chuỗi rỗng để bài đã lưu không lệch), thêm gợi ý tự luận
+function gonCau(giu,goiY){let n=0;P.forEach((p,i)=>{let so=0;p.b.forEach((q,j)=>{if(!q.k)return;if(giu&&!giu.includes(i+'.'+j)){p.b[j]='';return}q.t=q.t.replace(/^Câu \d+/,'Câu '+ ++so);if(q.k==='f')q.g=goiY[n++]})})}

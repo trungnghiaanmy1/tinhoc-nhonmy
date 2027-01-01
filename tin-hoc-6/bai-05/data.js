@@ -42,3 +42,4 @@ P[0].dan="Sắp đến Tết, mẹ An cần mua vé máy bay nhưng bận việc
 themTL(1,"Internet khác mạng máy tính trong phòng Tin ở điểm nào?");
 themTL(2,"Đặc điểm nào của Internet em thấy quan trọng nhất? Vì sao?");
 themTL(3,"Internet giúp em học tập ra sao? Nêu hai ví dụ.");
+(P[3].h=P[3].h||[]).push('b05');

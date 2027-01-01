@@ -142,3 +142,6 @@ header.nha{padding-top:12px}header.nha .top{margin-top:12px}
 .nx{min-width:220px;text-align:left}.nx textarea{margin:0;padding:6px 8px;font-size:14px;resize:vertical}.nx>div{display:flex;gap:6px;margin-top:4px}.nx button,.nx .mau{margin:0;padding:5px 10px;font-size:13px}.nx .mau{flex:1;max-width:none;min-width:0}.nx .gui{background:#1565c0;color:#fff;font-weight:700}
 button.xemban{background:#ffc1da;color:#6d002b;border:2px solid #e91e63;font-weight:800;font-size:1.2em;padding:10px 18px;box-shadow:0 3px 8px #e91e6355}
 .chan{display:flex;justify-content:center;align-items:center;gap:10px;padding:10px;margin-top:20px;background:#0b3d91;color:#fff;font-size:13px}.chan img{width:42px;height:42px;border-radius:50%;background:#fff;padding:2px;object-fit:contain}.chan p{margin:0}
+.sgk{display:block;max-width:min(100%,620px);margin:8px auto;border-radius:8px;border:1px solid #cfe0ff;background:#fff}.nguon{text-align:center;font-size:12px;opacity:.7;margin:0}.th{margin:10px;padding:12px 16px;border:2px solid #0f766e;border-radius:12px;background:#f0fdfa}.th li{margin:4px 0}
+.nx .gui.da{background:#188038;border-color:#188038}
+.goiy{margin:4px}.goiy summary{cursor:pointer;display:inline-block;background:#fff8e1;border:1px solid #f59e0b;border-radius:10px;padding:5px 14px;font-weight:700;color:#7a4a00}.goiy p{margin:6px 0;font-style:italic}

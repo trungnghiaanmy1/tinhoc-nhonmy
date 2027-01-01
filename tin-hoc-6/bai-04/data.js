@@ -44,3 +44,4 @@ themTL(1,"Nêu hai lợi ích của mạng máy tính đối với trường h�
 themTL(2,"Kể các thiết bị có trong mạng ở nhà em và nhiệm vụ của chúng.");
 themTL(3,"Mạng có dây và không dây khác nhau thế nào?");
 themTL(3,"Nhà em mất mạng, em sẽ kiểm tra những gì?");
+(P[2].h=P[2].h||[]).push('b04');

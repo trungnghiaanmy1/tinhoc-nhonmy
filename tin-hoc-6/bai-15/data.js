@@ -31,3 +31,8 @@ themTL(1,"Thuật toán là gì? Cho ví dụ trong đời sống.");
 themTL(2,"Mô tả các bước đánh răng bằng cách liệt kê.");
 themTL(3,"Đầu vào, đầu ra của việc tính trung bình hai số là gì?");
 themTL(3,"Vì sao thứ tự các bước trong thuật toán lại quan trọng?");
+(P[2].h=P[2].h||[]).push('b15');
+P[1].chot=P[1].kt=["Thuật toán là dãy chỉ dẫn rõ ràng, có trình tự; thực hiện theo thì giải quyết được nhiệm vụ.", "Đầu vào (Input) là dữ liệu ban đầu; đầu ra (Output) là kết quả.", "Bỏ bước hoặc đổi thứ tự thì kết quả có thể sai."];
+P[2].chot=P[2].kt=["Hai cách mô tả: liệt kê bằng ngôn ngữ tự nhiên, hoặc sơ đồ khối.", "Hình bầu dục: bắt đầu, kết thúc; hình bình hành: đầu vào, đầu ra; hình chữ nhật: xử lí; hình thoi: kiểm tra điều kiện; mũi tên: hướng thực hiện."];
+themTN(P.findIndex(p=>p.n==='3'),"Hai cách mô tả thuật toán là","Liệt kê bằng ngôn ngữ tự nhiên và sơ đồ khối|Vẽ tranh và kể chuyện|Bảng tính và biểu đồ");
+gonCau(null,["Thử làm đúng như thế ngoài đời xem có gì khác.", "Nhớ ba ý: chỉ dẫn, trình tự, mục đích.", "Bắt đầu từ lúc lấy bàn chải, mỗi bước một việc.", "Em cần có gì trước khi tính, và muốn biết gì?", "Thử đảo hai bước bất kì rồi dự đoán kết quả.", "Thử với số nhỏ mà em tự tính được."]);

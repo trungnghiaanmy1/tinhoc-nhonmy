@@ -48,3 +48,5 @@ themTL(1,"Khi qua đường, em thu nhận, xử lí thông tin và hành độn
 themTL(2,"Máy tính làm việc nào tốt hơn con người? Vì sao?");
 themTL(3,"Cho ví dụ có đủ bốn bước: thu nhận, lưu trữ, xử lí, truyền thông tin.");
 themTL(3,"Máy tính giúp việc học của em như thế nào?");
+(P[1].h=P[1].h||[]).push('b02-1');
+(P[2].h=P[2].h||[]).push('b02-2');

@@ -37,3 +37,14 @@ P[0].dan="Ngày xưa muốn báo tin cho người ở xa phải chờ nhiều ng
 themTL(1,"Địa chỉ thư điện tử gồm những phần nào? Cho ví dụ.");
 themTL(2,"Khi nào em chọn thư điện tử thay vì thư giấy?");
 themTL(3,"Em cần lưu ý gì trước khi bấm Gửi một bức thư?");
+(P[1].h=P[1].h||[]).push('b08');
+P[3].th={"b": ["Vào mail.google.com, đăng nhập (chưa có tài khoản thì nhờ phụ huynh giúp tạo)", "Bấm Soạn thư (Compose)", "Nhập Người nhận (To), Chủ đề (Subject), nội dung", "Bấm biểu tượng kẹp giấy để đính kèm tệp", "Bấm Gửi (Send), rồi Đăng xuất (Sign out)"], "d": "Gửi cho một bạn trong lớp thư chúc mừng có kèm một ảnh. Chủ đề: “Lời chúc của …”.", "h": true};
+themTL(3,"Để gửi được thư em cần nhập những gì?");
+themTL(3,"Nút nào dùng để đính kèm tệp?");
+themTL(3,"Vì sao dùng xong phải đăng xuất?");
+themTL(3,"Em làm gì khi nhận thư lạ có tệp đính kèm?");
+P[1].chot=P[1].kt=["Thư điện tử (email) là thư gửi và nhận bằng phương tiện điện tử.", "Đăng kí với nhà cung cấp dịch vụ (Google, Yahoo, Microsoft…) để có tài khoản, hộp thư, mật khẩu.", "Địa chỉ có dạng tên đăng nhập@địa chỉ máy chủ thư; tên đăng nhập do em chọn, địa chỉ máy chủ do nhà cung cấp quy định.", "Dịch vụ thư điện tử giúp soạn, gửi, nhận, chuyển tiếp, lưu trữ và quản lí thư."];
+P[2].chot=P[2].kt=["Ưu điểm: nhanh; gửi cùng lúc cho nhiều người; kèm được tệp; dễ lưu và tìm lại; chi phí thấp.", "Nhược điểm: phải có mạng; có thể kèm virus, gặp thư rác, thư giả mạo lừa đảo."];
+P[3].chot=P[3].kt=["Tạo tài khoản tại mail.google.com; trẻ vị thành niên cần phụ huynh đồng ý, hỗ trợ.", "Đăng nhập → xem thư trong Hộp thư đến hoặc Soạn thư → Gửi → Đăng xuất."];
+themTN(P.findIndex(p=>p.n==='3'),"Tệp đính kèm nào em có thể mở?","Tệp từ người em biết và tin tưởng, đúng nội dung chờ nhận|Mọi tệp được gửi đến|Tệp trong thư báo trúng thưởng");
+gonCau(["0.1", "3.6", "3.7", "3.8", "3.9", "5.2", "0.2", "1.2", "1.3", "2.1", "3.1", "3.4", "4.0", "4.3", "5.1"],["So sánh thời gian, chi phí và cách gửi của ba hình.", "Nghĩ xem thư cần đến ai, nói về điều gì, viết gì.", "Quan sát các biểu tượng ở cuối khung soạn thư.", "Nghĩ đến người dùng máy tính sau em.", "Hãy xét người gửi và điều có thể ẩn trong tệp.", "Viết: gửi ai, dịp gì, em muốn chúc điều gì."]);

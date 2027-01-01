@@ -44,3 +44,5 @@ P[0].dan="Trên đường đi học, Minh nhặt được một mảnh giấy ch
 themTL(1,"Cho một ví dụ về dữ liệu và thông tin em nhận được từ dữ liệu đó.");
 themTL(2,"Kể một lần thông tin giúp em quyết định đúng.");
 themTL(3,"Nếu thông tin sai, điều gì có thể xảy ra? Nêu ví dụ.");
+(P[1].h=P[1].h||[]).push('b01-1');
+(P[2].h=P[2].h||[]).push('b01-2');

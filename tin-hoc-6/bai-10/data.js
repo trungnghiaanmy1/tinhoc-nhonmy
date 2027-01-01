@@ -32,3 +32,14 @@ themTL(1,"Sơ đồ tư duy giúp ích gì so với cách ghi chép thông thư�
 themTL(2,"Nêu các bước vẽ một sơ đồ tư duy.");
 themTL(3,"Em sẽ dùng sơ đồ tư duy cho môn học nào? Vì sao?");
 themTL(4,"So sánh vẽ sơ đồ trên giấy và bằng phần mềm.");
+(P[1].h=P[1].h||[]).push('b10');
+P[3].th={"b": ["Mở MindMaple Lite, chọn File → New, chọn mẫu, bấm Create", "Bấm vào khung giữa, nhập tên chủ đề chính", "Chọn chủ đề chính, chọn Insert → Subtopic để thêm nhánh", "Bấm vào nhánh để nhập tên, đổi màu, thêm hình", "Chọn File → Save, lưu tên SoLuuNiem"], "d": "Tạo sơ đồ tư duy “Sổ lưu niệm lớp 6A” có ít nhất 4 nhánh, mỗi nhánh 2 ý.", "h": true};
+themTL(3,"Lệnh nào tạo chủ đề nhánh?");
+themTL(3,"Muốn tạo nhánh con em phải chọn gì trước?");
+themTL(3,"Sơ đồ của em có những nhánh nào?");
+themTL(3,"Vẽ trên máy hơn vẽ trên giấy ở điểm nào?");
+P[1].chot=P[1].kt=["Sơ đồ tư duy trình bày thông tin trực quan bằng văn bản, hình ảnh và đường nối.", "Nó giúp ghi nhớ, tổng hợp, phân tích vấn đề và sáng tạo."];
+P[2].chot=P[2].kt=["Viết chủ đề chính ở giữa → vẽ các chủ đề nhánh → phát triển ý chi tiết bằng từ khoá, hình ảnh → thêm nhánh con khi cần.", "Có thể vẽ trên giấy hoặc bằng phần mềm; nên dùng màu sắc."];
+P[3].chot=P[3].kt=["Một số phần mềm: MindMaple Lite, FreeMind, iMindMap.", "Vẽ bằng phần mềm thì nhanh, dễ sửa, dễ chia sẻ và in."];
+themTN(P.findIndex(p=>p.n==='3'),"Nhược điểm của vẽ sơ đồ tư duy trên giấy là","Khó sửa, khó mở rộng và chia sẻ|Không dùng được màu|Không thể vẽ khi thiếu máy tính");
+gonCau(["0.1", "3.4", "3.5", "3.6", "3.7", "5.1", "1.1", "1.3", "2.1", "2.3", "3.1", "3.2", "4.0", "4.4", "5.0"],["Nhớ về những người, sự việc em muốn lưu giữ.", "Mở thẻ Insert và đọc tên các lệnh.", "Nhánh con phải gắn vào một chỗ nào đó.", "Nhìn các nhánh xuất phát từ khung giữa.", "Thử nghĩ khi em muốn sửa hoặc gửi cho bạn.", "Bắt đầu bằng các ý lớn của môn học em chọn."]);

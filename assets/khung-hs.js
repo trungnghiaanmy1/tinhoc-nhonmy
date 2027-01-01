@@ -27,7 +27,7 @@ if(!q.k)return q.startsWith('<h3')?q:`<div class="kv">${q}</div>`;
 const k=i+'.'+j,v=s[k]??(q.k==='f'?'':[]);let h='';
 if(q.k==='c')h=`<div class="abcd ${q.o.every(o=>o.length<22)?'ngan':''}">`+q.o.map((o,n)=>`<button data-c="${k}" data-n="${n}" class="${v.includes(n)?'on':''}"><b>${'ABCDEF'[n]}</b>${o}</button>`).join('')+'</div>';
 if(q.k==='m')h=q.r.map((r,a)=>`<div class="dong"><span>${r[0]}</span><span>${q.cols.map((col,b)=>{const n=a*q.cols.length+b;return col.every(o=>o.length<16)?col.map(o=>`<button data-seg="${k}" data-n="${n}" data-v="${o}" class="${v[n]===o?'on':''}">${o}</button>`).join(''):`<select data-m="${k}" data-n="${n}"><option value="">Chọn…</option>${col.map(o=>`<option ${v[n]===o?'selected':''}>${o}</option>`).join('')}</select>`}).join('')}</span></div>`).join('');
-if(q.k==='f')h=`<textarea rows="2" data-f="${k}" placeholder="Viết câu trả lời của em…"></textarea>`;
+if(q.k==='f')h=`<textarea rows="2" data-f="${k}" placeholder="Viết câu trả lời của em…"></textarea>${q.g?`<details class="goiy"><summary>💡 Gợi ý</summary><p>${q.g}</p></details>`:''}`;
 const xong=s['ok'+k],sai=!xong&&s['sai'+k];
 const nop=xong||sai,fb='';
 if(q.k==='o')h=xepHTML(q,k,s[k]||q.d);
@@ -58,7 +58,7 @@ let t=document.getElementById('cho');if(!t){t=document.createElement('p');t.id='
 t.hidden=MO===null;t.textContent=MO===false?'⏳ Đang tải bài…':MO&&MO.length?'👨‍🏫 Em đang học theo phần thầy cô mở.':'⏳ Em chờ thầy cô mở bài nhé.'}
 function ve(){
 const mo=[...document.querySelectorAll('details[open]')].map(x=>x.id),ic=P.map(p=>({'1':'🚀','2.1':'📘','2.2':'💡','2.3':'🔍','2.4':'🛠️','3':'✏️','4':'🌍'})[p.n]);
-bai.innerHTML=P.map((p,i)=>(i===1?'<h1>📚 2. Hình thành kiến thức</h1>':'')+`<section id="m${i}"><h2>${ic[i]} ${p.n}. ${p.t}</h2>${p.dan?`<p class="dan">💬 ${p.dan}</p>`:''}${p.b.map((q,j)=>khoi(q,j,i).replace('class="muccon"',`class="muccon" id="m${i}-${j}"`).replace('class="kv"',`class="kv" id="m${i}-${j}"`)).join('')}<details class="chot" id="c${i}"><summary>📌 Chốt kiến thức (bấm để xem)</summary><ul><li>${p.chot.join('<li>')}</ul></details></section>`).join('');
+bai.innerHTML=P.map((p,i)=>(i===1?'<h1>📚 2. Hình thành kiến thức</h1>':'')+`<section id="m${i}"><h2>${ic[i]} ${p.n}. ${p.t}</h2>${themSGK(p,location.pathname.match(/bai-(\d+)/)?.[1])}${p.dan?`<p class="dan">💬 ${p.dan}</p>`:''}${p.b.map((q,j)=>khoi(q,j,i).replace('class="muccon"',`class="muccon" id="m${i}-${j}"`).replace('class="kv"',`class="kv" id="m${i}-${j}"`)).join('')}<details class="chot" id="c${i}"><summary>📌 Chốt kiến thức (bấm để xem)</summary><ul><li>${p.chot.join('<li>')}</ul></details></section>`).join('');
 mo.forEach(id=>{const x=id&&document.getElementById(id);if(x)x.open=true});
 bai.querySelectorAll('[data-f]').forEach(t=>{t.value=s[t.dataset.f]||'';t.oninput=()=>{s[t.dataset.f]=t.value;save()}});
 tab.innerHTML=P.map((p,i)=>`<a href="#m${i}">${ic[i]} ${p.n}. ${p.t}${full(i)?' ✅':''}</a>`+p.b.map((q,j)=>typeof q==='string'&&q.startsWith('<h3')?`<a class="phu" href="#m${i}-${j}">${q.replace(/<[^>]*>/g,'')}</a>`:q.k?`<a class="phu hoi" href="#m${i}-${j}">${q.t}</a>`:'').join('')).join('');

@@ -32,3 +32,9 @@ themTL(1,"Nêu một việc hằng ngày có cấu trúc rẽ nhánh (Nếu… t
 themTL(2,"Nêu một việc hằng ngày có cấu trúc lặp và điều kiện dừng.");
 themTL(3,"Tuần tự và rẽ nhánh khác nhau thế nào?");
 themTL(3,"Viết các bước tưới 10 chậu cây, có dùng cấu trúc lặp.");
+(P[1].h=P[1].h||[]).push('b16');
+P[1].chot=P[1].kt=["Tuần tự: thực hiện lần lượt các lệnh từ đầu đến cuối.", "Rẽ nhánh dạng thiếu: nếu điều kiện đúng thì thực hiện lệnh.", "Rẽ nhánh dạng đủ: đúng thì làm lệnh 1, sai thì làm lệnh 2."];
+P[2].chot=P[2].kt=["Cấu trúc lặp mô tả các bước được làm nhiều lần, luôn có kiểm tra điều kiện kết thúc.", "Ba cấu trúc tuần tự, rẽ nhánh, lặp đủ để mô tả mọi thuật toán."];
+themTN(P.findIndex(p=>p.n==='3'),"Nếu điểm từ 8 trở lên thì chúc mừng, ngược lại thì động viên. Đây là","Rẽ nhánh dạng đủ|Rẽ nhánh dạng thiếu|Cấu trúc lặp");
+themTN(P.findIndex(p=>p.n==='3'),"Muốn lặp một việc, thuật toán luôn cần","Điều kiện để kết thúc việc lặp|Hai lệnh giống hệt nhau|Một hình ảnh minh hoạ");
+gonCau(P.flatMap((p,i)=>p.b.map((q,j)=>i+'.'+j)).filter(x=>x!=='4.1'),["Tìm chữ “nếu” và “đến khi” trong luật chơi.", "Nghĩ đến thời tiết hoặc giờ giấc quyết định việc em làm.", "Việc nào em làm đi làm lại, khi nào thì thôi?", "So xem có bước nào phải chọn hay không.", "Xác định việc lặp và lúc nào dừng."]);

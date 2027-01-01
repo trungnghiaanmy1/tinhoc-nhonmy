@@ -36,3 +36,10 @@ P[0].dan="Thấy một trò chơi lạ quảng cáo “miễn phí”, Minh tả
 themTL(1,"Kể một nguy cơ trên Internet mà em hoặc người quen từng gặp.");
 themTL(1,"Vì sao không nên tin ngay mọi thông tin trên mạng?");
 themTL(3,"Em đặt mật khẩu thế nào để an toàn?");
+(P[2].h=P[2].h||[]).push('b09');
+P[1].chot=P[1].kt=["Thông tin cá nhân bị lộ hoặc bị đánh cắp.", "Máy tính nhiễm virus, mã độc.", "Bị lừa đảo, dụ dỗ, đe doạ, bắt nạt trên mạng.", "Tiếp nhận thông tin không chính xác.", "Nghiện Internet, nghiện trò chơi."];
+P[2].chot=P[2].kt=["Giữ an toàn: không tiết lộ thông tin cá nhân, gia đình.", "Không gặp gỡ một mình người chỉ quen qua mạng.", "Đừng chấp nhận thư, tin nhắn, lời mời từ người không biết.", "Kiểm tra độ tin cậy của thông tin.", "Hãy nói ra với người tin cậy khi gặp chuyện."];
+P[3].chot=P[3].kt=["Thông tin cá nhân và tập thể được pháp luật bảo vệ.", "Cài và cập nhật phần mềm chống virus; đặt mật khẩu mạnh; đăng xuất khi dùng xong; tránh mạng công cộng.", "Không mở liên kết, tệp lạ; cảnh giác thư và tin nhắn giả mạo.", "Chỉ chia sẻ thông tin đã kiểm chứng, không lan truyền tin giả."];
+themTN(P.findIndex(p=>p.n==='3'),"Bạn thân muốn mượn mật khẩu tài khoản của em, em nên","Không cho mượn, hướng dẫn bạn tạo tài khoản riêng|Cho mượn ngay|Cho mượn rồi đổi lại sau một tháng");
+themTN(P.findIndex(p=>p.n==='3'),"Khi bị bạn nhắn tin đe doạ trên mạng, em nên","Lưu lại tin nhắn và nói với thầy cô, cha mẹ|Nhắn lại lời đe doạ|Giấu kín một mình");
+gonCau(null,["Nhớ lại Minh đã làm gì và bỏ qua điều gì.", "Xem lại các nhóm nguy cơ, chọn một chuyện gần gũi.", "Ai viết thông tin đó? Có ai kiểm tra chưa?", "Nghĩ về độ dài, loại kí tự và độ khó đoán.", "Thông tin nào của em không nên cho người lạ biết?", "Chọn trong năm quy tắc và nêu việc làm cụ thể."]);
