@@ -20,7 +20,7 @@ const done=([q,k])=>!!(s['ok'+k]||s['sai'+k]);
 const full=i=>tasks(i).length&&tasks(i).every(done);
 const mix=n=>[...Array(n).keys()].sort((a,b)=>(a*7+3)%n-(b*7+3)%n||a-b);
 let NX={};
-const loi=k=>{const n=NX[k.replace('.','_')];return n&&(n.m||n.l)?`<p class="loi">${n.l?'❤️ ':''}💬 ${esc(n.m||'Thầy cô thích câu trả lời của em!')}</p>`:''};
+const loi=k=>{const n=NX[k.replace('.','_')];return n&&(n.m||n.l)?`<p class="loi nxgv">👩‍🏫 Thầy cô: ${n.l?'❤️ ':''}💬 ${esc(n.m||'Thầy cô thích câu trả lời của em!')}</p>`:''};
 function khoi(q,j,i){
 if(q[0]==='§')return `<details class="chot" id="d${i}-${j}"><summary>✎ Ghi nhớ (bấm để xem)</summary><p>${q.slice(1)}</p></details>`;
 if(!q.k)return q.startsWith('<h3')?q:`<div class="kv">${q}</div>`;

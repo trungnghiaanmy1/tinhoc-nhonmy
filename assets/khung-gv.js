@@ -39,7 +39,7 @@ bai.onclick=async e=>{const c=e.target.dataset.cheo;if(c){if(!mo_)return alert('
 // Sửa lại nhận xét thì nút trở về “Gửi”
 hop.addEventListener('input',e=>{const b=e.target.tagName==='TEXTAREA'&&e.target.closest('.nx')?.querySelector('.gui');if(b){b.textContent='Gửi';b.classList.remove('da')}});
 hop.onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,k=dang,x=Q.find(y=>y.k===k);
-if(d.a==='dong')return hop.close();if(d.a==='tong'||d.a==='tt')return;if(d.a==='moi')return o?xemO(o.h,o.k):cua(k);
+if(d.a==='dong')return hop.close();if(d.a==='tong'||d.a==='tt'||d.a==='in')return;if(d.a==='moi')return o?xemO(o.h,o.k):cua(k);
 if(d.bo){try{await tho(`phong/${ROOM}/dg/${d.bo}`,'DELETE');bao(d.bo.split('/')[0]);b.parentNode.remove()}catch(e){alert('Chưa xoá được.')}return}
 try{if(d.g){await gui(d.g,k,{m:hop.querySelector(`textarea[data-i="${d.g}"]`).value});b.textContent='✅ Đã gửi';b.classList.add('da');kqg.textContent='';return}
 else if(d.l){await gui(d.l,k,{l:1});b.textContent='❤️ Đã thích'}
@@ -53,7 +53,7 @@ async function xemO(h,k){const q=Q.find(x=>x.k===k).q;await cua(k);o={h,k};
 hop.querySelectorAll('.bang textarea').forEach(i=>{if(i.dataset.i!==h)i.closest('tr').remove()});hop.querySelectorAll('[data-a="khen"],[data-a="lai"]').forEach(b=>b.remove());
 const dung=q.k==='c'?tra(q,q.a):q.k==='m'?tra(q,q.r.flatMap(x=>x.slice(1))):q.k==='o'?q.o.join(' → '):'';
 if(dung)hop.querySelector('.bang').insertAdjacentHTML('beforebegin',`<p class="loi">Đáp án đúng: ${dung}</p>`)}
-hop.addEventListener('click',e=>{if(e.target.dataset.a==='tt')return tienTrinh();if(e.target.dataset.a==='tong')return toanBai();const td=e.target.closest('td[data-k]');if(td)xemO(td.dataset.h,td.dataset.k)});
+hop.addEventListener('click',e=>{if(e.target.dataset.a==='tt')return tienTrinh();if(e.target.dataset.a==='tong')return toanBai();if(e.target.dataset.a==='in')return inBaoCao();const td=e.target.closest('td[data-k]');if(td)xemO(td.dataset.h,td.dataset.k)});
 hop.addEventListener('close',()=>{if(o){o=null;tienTrinh()}});
 tk.onclick=e=>{e.preventDefault();if(!mo_)return alert('Thầy cô mở buổi học trước nhé.');tienTrinh()};
 // Bảng điều khiển phần bài học sinh được xem
@@ -92,12 +92,25 @@ baoSheet();
 // Menu môn Giáo dục AI
 document.querySelector('header nav')?.insertAdjacentHTML('beforeend',`<a class="${BAI_HOC.mon?'on':''}" href="../../giao-duc-ai.html">Giáo dục AI</a>`);
 if(BAI_HOC.mon)document.querySelector(`nav a[href="../../tin-hoc-${BAI_HOC.khoi}/index.html"]`)?.classList.remove('on');
-// Thống kê toàn bài
-async function toanBai(){await tai();const N=hs.length,pt=(a,b)=>b?Math.round(a*100/b):0;
-const cau=Q.map(x=>{const k=x.k,lam=hs.filter(h=>h.s['ok'+k]||h.s['sai'+k]).length,dung=hs.filter(h=>h.s['ok'+k]).length;return{x,lam,dung}});
-const tn=cau.filter(c=>c.x.q.k!=='f'),tl=pt(cau.reduce((a,c)=>a+c.lam,0),N*Q.length),td=pt(tn.reduce((a,c)=>a+c.dung,0),tn.reduce((a,c)=>a+c.lam,0));
-const thanh=v=>`<div class="thanh"><i style="width:${v}%;background:${v<50?'#d93025':v<80?'#f59e0b':'#188038'}"></i><span>${v}%</span></div>`;
-hop.className='vua';hop.innerHTML=`<div class="hd"><b>📊 Toàn bài · lớp ${esc(ROOM)}</b><span><button data-a="tt">← Tiến trình</button><button data-a="dong">✕</button></span></div>
-<div class="tong"><span><b>${N}</b>học sinh</span><span><b>${tl}%</b>hoàn thành</span><span><b>${td}%</b>trắc nghiệm đúng</span></div>
-<div class="hai"><table class="td"><tr><th>Phần · Câu</th><th>Đã làm</th><th>Tỉ lệ đúng</th></tr>${cau.map(c=>`<tr><th title="${esc(c.x.q.t)}">${P[c.x.k.split('.')[0]].n} · ${c.x.q.t.match(/\d+/)}</th><td>${c.lam}/${N}</td><td>${c.x.q.k==='f'?'Tự luận':thanh(pt(c.dung,c.lam))}</td></tr>`).join('')}</table>
-<table class="td"><tr><th>Học sinh</th><th>Đã làm</th><th>Trắc nghiệm đúng</th></tr>${hs.map(h=>`<tr><th>${esc(h.ten)}</th><td>${Q.filter(x=>h.s['ok'+x.k]||h.s['sai'+x.k]).length}/${Q.length}</td><td>${tn.filter(c=>h.s['ok'+c.x.k]).length}/${tn.length}</td></tr>`).join('')}</table></div>`;if(!hop.open)hop.showModal()}
+// Thống kê toàn bài: trình bày dạng báo cáo kết quả, in hoặc lưu PDF được
+async function toanBai(){await tai();const N=hs.length,pt=(a,b)=>b?Math.round(a*100/b):0,chu=t=>String(t||'').replace(/<[^>]+>/g,' ').trim();
+const ten=k=>{const p=P[k.split('.')[0]],n=Q.find(x=>x.k===k).q.t.match(/\d+/);return`${p.n==='1'?'Khởi động':p.n==='3'?'Luyện tập':p.n==='4'?'Vận dụng':'Mục '+p.n} – Câu ${n}`};
+const da=(h,k)=>h.s['ok'+k]||h.s['sai'+k];
+const cau=Q.map(x=>{const tl=x.q.k==='f',lam=hs.filter(h=>da(h,x.k)).length,dung=tl?0:hs.filter(h=>h.s['ok'+x.k]).length;return{x,tl,lam,dung,sai:tl?0:lam-dung}});
+const em=hs.map(h=>{const lam=Q.filter(x=>da(h,x.k)),tn=lam.filter(x=>x.q.k!=='f'),d=tn.filter(x=>h.s['ok'+x.k]).length,a=lam.length/(Q.length||1),b=tn.length?d/tn.length:1;
+return{h,lam:lam.length,tn:tn.length,d,tl:lam.length-tn.length,nx:Q.filter(x=>nx(h.id,x.k).m).length,khen:Q.filter(x=>nx(h.id,x.k).l).length,muc:a>=.8&&b>=.7?0:a>=.5&&b>=.5?1:2}});
+const MUC=['Hoàn thành tốt','Hoàn thành','Chưa hoàn thành'],MAU=['#188038','#1565c0','#d93025'];
+const yeu=cau.filter(c=>!c.tl&&c.lam&&c.dung/c.lam<.75).sort((a,b)=>a.dung/a.lam-b.dung/b.lam).slice(0,3);
+const doan=(v,m)=>v?`<i style="width:${v*100/N}%;background:${m}">${v}</i>`:'';
+hop.className='bc';hop.innerHTML=`<div class="hd"><span></span><span><button data-a="tt">← Tiến trình</button><button data-a="in">🖨️ In / Lưu PDF</button><button data-a="dong">✕</button></span></div>
+<div id="baocao"><h2>Báo cáo kết quả: Bài ${BAI_HOC.so}. ${BAI_HOC.ten}</h2><p>Buổi học: <b>${esc(ROOM)}</b> · Lúc: ${new Date().toLocaleString('vi-VN')} · Đánh giá theo mức hoàn thành (CV 5588), không phải điểm số.</p>
+<div class="tong"><span><b>${N}</b>nhóm / học sinh</span><span><b>${pt(cau.reduce((a,c)=>a+c.lam,0),N*Q.length)}%</b>câu đã nộp (trung bình)</span>${MUC.map((m,i)=>`<span><b style="color:${MAU[i]}">${em.filter(e=>e.muc===i).length}</b>${m}</span>`).join('')}</div>
+${yeu.length?`<p class="canh">⚠️ Câu nhiều em làm chưa đúng: ${yeu.map(c=>`${ten(c.x.k)} (${c.dung}/${c.lam} đúng)`).join('; ')} → nên giảng lại.</p>`:''}
+<h3>Biểu đồ đúng / sai theo từng câu</h3><table class="bd">${cau.map(c=>`<tr><th>${ten(c.x.k)}</th><td><div class="chong">${doan(c.dung,'#188038')}${doan(c.sai,'#d93025')}${doan(c.tl?c.lam:0,'#1565c0')}${doan(N-c.lam,'#c9ced6')}</div></td><td>${c.tl||!c.lam?'–':pt(c.dung,c.lam)+'%'}</td></tr>`).join('')}</table>
+<p class="chu"><span style="background:#188038"></span>Đúng <span style="background:#d93025"></span>Chưa đúng <span style="background:#1565c0"></span>Tự luận đã nộp <span style="background:#c9ced6"></span>Chưa nộp</p>
+<h3>1. Kết quả theo nhóm / học sinh</h3><table class="td"><tr><th>#</th><th>Nhóm / Học sinh</th><th>Đã nộp</th><th>Câu chấm được: đúng</th><th>Câu tự luận</th><th>Nhận xét / Khen</th><th>Mức</th></tr>${em.map((e,i)=>`<tr><td>${i+1}</td><th>${esc(e.h.ten)}</th><td>${e.lam}/${Q.length}</td><td>${e.tn?e.d+'/'+e.tn:'–'}</td><td>${e.tl}</td><td>${e.nx} / ${e.khen}</td><td style="color:${MAU[e.muc]};font-weight:700">${MUC[e.muc]}</td></tr>`).join('')}</table>
+<h3>2. Kết quả theo câu hỏi</h3><table class="td"><tr><th>Câu</th><th>Nội dung</th><th>Số đã nộp</th><th>Tỉ lệ đúng</th></tr>${cau.map(c=>`<tr><th>${ten(c.x.k)}</th><td style="text-align:left">${esc(chu(c.x.q.q))}</td><td>${c.lam}/${N}</td><td>${c.tl?'tự luận':c.lam?`${pt(c.dung,c.lam)}% (${c.dung}/${c.lam})`:'–'}</td></tr>`).join('')}</table>
+<p><small>Quy ước mức: <b>Hoàn thành tốt</b> – nộp ≥ 80% số câu và đúng ≥ 70% câu chấm được; <b>Hoàn thành</b> – nộp ≥ 50% và đúng ≥ 50%; còn lại <b>Chưa hoàn thành</b>. Giáo viên điều chỉnh khi nhận xét.</small></p></div>`;if(!hop.open)hop.showModal();hop.scrollTop=0}
+// In trong cửa sổ riêng để ra đủ nhiều trang
+function inBaoCao(){const w=window.open('','_blank');if(!w)return alert('Trình duyệt đang chặn cửa sổ mới, thầy cô cho phép rồi bấm lại.');
+w.document.write(`<!doctype html><meta charset="utf-8"><title>Báo cáo ${esc(ROOM)}</title><link rel="stylesheet" href="${new URL('../../assets/style.css',location.href)}"><body class="in">${document.getElementById('baocao').outerHTML}</body>`);w.document.close();w.onload=()=>w.print()}
