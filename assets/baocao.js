@@ -20,11 +20,11 @@ const cot=ve_anh(1200,460,g=>{const w=1100/(auto.length||1);[0,50,100].forEach(v
 const em=hs.map(h=>{const l=Q.map(x=>st(h,x)[0]),n=v=>l.filter(y=>y===v).length;return{h,d:n('v'),s:n('x'),l:n('s'),c:n(''),p:pt(n('v'),n('v')+n('x')),cham:n('v')+n('x')}}).sort((a,b)=>a.h.ten.localeCompare(b.h.ten,'vi'));
 const sai=auto.filter(q=>q.s).sort((a,b)=>pt(b.s,b.d+b.s)-pt(a.s,a.d+a.s)).slice(0,3);
 const loi=({x})=>{const ds=hs.filter(h=>st(h,x)[0]==='x').map(h=>tra(x.q,h.s[x.k])),m={};ds.forEach(t=>m[t]=(m[t]||0)+1);const top=Object.entries(m).sort((a,b)=>b[1]-a[1])[0];return top?`${top[0]} (${top[1]} em)`:'–'};
-const nay=new Date(),khoi=location.pathname.match(/tin-hoc-(\d)/)?.[1]||'6',bai=document.querySelector('main h1').textContent.replace(/^[^B]*/,'');
+const nay=new Date(),khoi=location.pathname.match(/(?:tin-hoc|gd-ai)-(\d)/)?.[1]||'6',bai=document.querySelector('main h1').textContent.replace(/^[^B]*/,'');
 const gv=r.info?.gv||document.getElementById('tgv')?.value||'';
 const body=[
 bang([[[giua('UBND XÃ NHƠN MỸ',{sz:12}),giua('TRƯỜNG THCS NHƠN MỸ',{sz:12,b:1}),giua('───────',{sz:10}),giua('Số:       /BC-THCSNM',{sz:13})],[giua('CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',{sz:12,b:1}),giua('Độc lập - Tự do - Hạnh phúc',{sz:13,b:1}),giua('───────────────',{sz:10}),giua(`Nhơn Mỹ, ngày ${nay.getDate()} tháng ${nay.getMonth()+1} năm ${nay.getFullYear()}`,{sz:13,i:1})]]],[68,97],true),
-giua('BÁO CÁO',{b:1,tr:360}),giua(`Kết quả buổi học Tin học ${khoi}, ${bai}`,{b:1}),giua('──────────',{sz:10}),
+giua('BÁO CÁO',{b:1,tr:360}),giua(`Kết quả buổi học ${location.pathname.includes('gd-ai')?'Giáo dục AI':'Tin học'} ${khoi}, ${bai}`,{b:1}),giua('──────────',{sz:10}),
 P_(`Lớp (mã phòng): ${ROOM}. Giáo viên dạy: ${gv||'........................'}. Số liệu tính đến ${nay.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})} ngày ${nay.toLocaleDateString('vi-VN')}.`),
 H('1. Tổng quan'),P_(`Có ${N} học sinh vào lớp, hoàn thành ${pt(all-c,all)}% lượt câu hỏi. Ở các câu chấm tự động, tỷ lệ trả lời đúng là ${pt(d,d+s)}% (${d} lượt), tỷ lệ sai là ${pt(s,d+s)}% (${s} lượt). Câu tự luận được thống kê riêng.`),anh(tron,300,192),
 H('2. Thống kê từng câu'),bang([['Câu','Đúng','Sai','Chưa làm','Tỷ lệ đúng'],...tk.map((q,i)=>[`${i+1}. ${ten(q.x)}`,q.x.q.k==='f'?'–':q.d,q.x.q.k==='f'?'–':q.s,q.c,q.x.q.k==='f'?`Tự luận: ${q.l} bài`:q.d+q.s?pt(q.d,q.d+q.s)+'%':'–'])],[68,18,18,23,38]),anh(cot,600,230),

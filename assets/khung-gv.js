@@ -84,3 +84,6 @@ if(ROOM&&localStorage.getItem('gv')===ROOM)chay();
 // Báo cho giáo viên biết link Google Sheet đã được lưu (không hiện link)
 const baoSheet=()=>tho('phong/_cauhinh/sheet').then(u=>{if(!u)return;lsh.placeholder='✅ Đã lưu link Google Sheet';lsh.title='Để trống nếu không đổi. Dán link mới để thay.'}).catch(()=>{});
 baoSheet();
+// Menu môn Giáo dục AI
+document.querySelector('header nav')?.insertAdjacentHTML('beforeend',`<a class="${BAI_HOC.mon?'on':''}" href="../../giao-duc-ai.html">Giáo dục AI</a>`);
+if(BAI_HOC.mon)document.querySelector(`nav a[href="../../tin-hoc-${BAI_HOC.khoi}/index.html"]`)?.classList.remove('on');

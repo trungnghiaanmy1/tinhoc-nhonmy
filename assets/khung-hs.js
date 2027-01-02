@@ -107,3 +107,6 @@ if(ROOM){let cu;const xemDK=async()=>{try{const d=await get(`phong/${ROOM}/dk`),
 if(j!==cu){const dau=cu===undefined;cu=j;MO=moi;apMo();if(!dau&&MO&&MO.length)document.getElementById('m'+MO[0])?.scrollIntoView()}}catch(e){}setTimeout(xemDK,3000)};xemDK()}
 if(ROOM){let cu;const xemCheo=async()=>{try{if(ID){const c=await get(`phong/${ROOM}/cheo`)||{},d=await get(`phong/${ROOM}/dg/${ID}`)||{},j=JSON.stringify([ID,c,d]);
 if(j!==cu&&document.activeElement.tagName!=='TEXTAREA'){cu=j;CH=c;DG=d;ve2()}}}catch(e){}setTimeout(xemCheo,4000)};xemCheo()}
+// Menu môn Giáo dục AI
+document.querySelector('header nav')?.insertAdjacentHTML('beforeend',`<a class="${BAI_HOC.mon?'on':''}" href="../../giao-duc-ai.html">Giáo dục AI</a>`);
+if(BAI_HOC.mon)document.querySelector(`nav a[href="../../tin-hoc-${BAI_HOC.khoi}/index.html"]`)?.classList.remove('on');
