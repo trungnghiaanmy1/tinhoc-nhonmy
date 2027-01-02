@@ -34,3 +34,6 @@ Chỉ thêm câu ở cuối mục bằng `bo(...)`; chèn hay đổi thứ tự 
 
 ## Môn Giáo dục AI
 - Bài nằm ở `gd-ai-<khối>/bai-<khối>1<số>/`, `BAI_HOC.mon='ai'`; mã thư mục không được trùng với Tin học.
+
+## Đồng bộ
+- Ghi `nx`, `dk`, `cheo`, `dg` xong phải gọi `bao(id học sinh | 'all')`; học sinh chỉ nghe `phong/<bài>/<mã>/tin`.
