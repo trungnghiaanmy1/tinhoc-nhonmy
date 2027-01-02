@@ -11,7 +11,7 @@ bo(`2.1 C AI nói người lãnh đạo trận Bạch Đằng năm 938 là Lý T
 2.1 C AI tính chu vi hình chữ nhật 8 cm × 5 cm là 40 cm. Kết quả này|Sai, cần sửa|Đúng|Không thể kiểm tra
 2.1 X Nguồn dùng để đối chiếu là (chọn nhiều)|Sách giáo khoa|Thầy cô|!Lời đồn trên mạng
 2.2 O Sắp xếp các bước ra quyết định với AI|Nêu lại gợi ý|Cân nhắc|Lựa chọn và nói lí do
-2.2 M Ghép tình huống với điều cần cân nhắc|Bản đồ gợi ý đường ngắn=Ngập nước, đường cấm|Ứng dụng đề xuất bài luyện=Phần em còn yếu|Dự báo có mưa=Trời thực tế
+2.2 M AI đưa ra gợi ý, em cần xem thêm điều gì trước khi làm theo? Hãy ghép mỗi gợi ý với điều phù hợp.|Bản đồ gợi ý đường ngắn=Ngập nước, đường cấm|Ứng dụng đề xuất bài luyện=Phần em còn yếu|Dự báo có mưa=Trời thực tế
 2.2 C Ứng dụng đề xuất bài luyện tiếng Anh, ai quyết định học bài nào?|Người học|Ứng dụng|Máy chủ
 2.3 C Câu hỏi nào rõ mục đích nhất?|Giải thích cho học sinh lớp 6 vì sao có ngày và đêm|Nói gì đi|Trái Đất
 2.3 C Khi hỏi AI, em không nên đưa|Họ tên, địa chỉ của mình|Tên môn học|Nội dung bài
@@ -23,3 +23,8 @@ themTL(1,"Vì sao phải kiểm tra cả khi AI trả lời rất trôi chảy?"
 themTL(2,"Nêu một ví dụ AI gợi ý còn em là người quyết định.");P[2].b.at(-1).g="Nghĩ đến lúc đi đường, học bài hoặc giải trí.";
 themTL(3,"Sau khi AI giải thích, em làm gì để biết mình đã hiểu?");P[3].b.at(-1).g="Thử nghĩ cách em giảng lại cho bạn.";
 themTL(5,"Nhật kí học cùng AI: em hỏi gì, đối chiếu ở đâu, dùng, sửa hay bỏ, vì sao?");P[5].b.at(-1).g="Chọn một nội dung đang học rồi đi lần lượt từng ý.";
+bo(`2.1 C AI có thể học từ hình ảnh, chữ viết và âm thanh. Đúng hay sai?|Đúng|Sai
+2.2 C Dữ liệu càng sai thì AI đoán càng đúng. Đúng hay sai?|Sai|Đúng
+2.2 C Trước khi chụp ảnh bạn để làm dữ liệu, em phải|Xin phép bạn|Chụp lén|Đổi tên bạn
+3 C Muốn máy nhận ra chữ viết tay của nhiều người, nên thu thập|Chữ của nhiều người khác nhau|Chữ của một người|Ảnh con mèo
+3 C Mật khẩu là thông tin nên giữ kín, không đưa vào ứng dụng lạ. Đúng hay sai?|Đúng|Sai`);

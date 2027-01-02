@@ -18,3 +18,5 @@ themTL(3,"Tuần này em định dùng AI vào việc gì? Trả lời ba câu h
 bo(`2.1 C Câu hỏi “Sai thì hậu quả thế nào?” giúp em|Cân nhắc rủi ro trước khi dùng|Chọn màu máy|Làm bài nhanh hơn
 2.1 C Tình huống nào nên dùng AI?|Gợi ý cách luyện đọc rồi tự luyện|Nhờ làm bài thi hộ|Nhờ viết lời nói dối
 2.1 C Khi không chắc có nên dùng AI, em nên|Hỏi thầy cô hoặc người lớn|Cứ dùng thử với thông tin riêng|Làm theo bạn bè`);
+bo(`3 C Dùng AI gợi ý ý tưởng rồi tự chọn lọc là cần cân nhắc khi dùng. Đúng hay sai?|Đúng|Sai
+3 C Gửi địa chỉ nhà cho ứng dụng lạ để được trả lời nhanh là nên làm. Đúng hay sai?|Sai|Đúng`);

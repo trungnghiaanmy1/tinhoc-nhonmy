@@ -6,7 +6,7 @@ const P=[
 {n:"3",t:"Luyện tập",b:[canh([["🔍", "Tìm lỗi"]])],chot:[]},
 {n:"4",t:"Vận dụng",b:[canh([["📥", "Đầu vào"], ["⚙️", "Xử lí"], ["📤", "Đầu ra"]])],chot:[]}
 ];
-bo(`2.1 M Dạy máy phân loại quả, ghép đúng vai trò|Ảnh quả có tên=Dữ liệu|Cách tìm đặc điểm chung=Thuật toán|Tên quả máy đoán=Kết quả
+bo(`2.1 M Em đang dạy máy nhận biết các loại quả. Mỗi thứ dưới đây đóng vai trò gì?|Ảnh quả có tên=Dữ liệu|Cách tìm đặc điểm chung=Thuật toán|Tên quả máy đoán=Kết quả
 2.1 C Hai thành phần chính để huấn luyện AI là|Dữ liệu và thuật toán|Màn hình và loa|Chuột và bàn phím
 2.1 C Để máy đoán táo tốt hơn, ta nên|Thêm ảnh táo nhiều màu, nhiều cỡ|Bớt ảnh|Chỉ giữ táo đỏ
 2.2 O Sắp xếp các bước hoạt động của trợ lí ảo|Nhận giọng nói|Chuyển thành văn bản|Hiểu yêu cầu|Tìm câu trả lời|Đưa ra câu trả lời
@@ -19,3 +19,11 @@ themTL(0,"Vì sao trợ lí làm sai yêu cầu của Hà?");P[0].b.at(-1).g="Ng
 themTL(1,"Dữ liệu và thuật toán khác nhau thế nào?");P[1].b.at(-1).g="Liên hệ việc học: tài liệu học và cách học.";
 themTL(2,"Em làm gì để trợ lí ảo ít nghe nhầm hơn?");P[2].b.at(-1).g="Xét người nói và môi trường xung quanh.";
 themTL(4,"Chọn công cụ dịch hoặc nhận biết cây: mô tả đầu vào, xử lí, đầu ra và điều cần kiểm tra.");P[4].b.at(-1).g="Đi lần lượt theo mũi tên từ thứ em đưa vào.";
+bo(`2.1 C Thuật toán là cách để máy học từ dữ liệu. Đúng hay sai?|Đúng|Sai
+2.1 C Dữ liệu dạy máy nhận tiếng nói là|Các đoạn ghi âm|Ảnh phong cảnh|Bàn phím
+2.1 C Chỉ cho máy xem một quả chuối thì máy đã đủ giỏi. Đúng hay sai?|Sai|Đúng
+2.2 C Bước đầu tiên khi em hỏi trợ lí ảo bằng lời là|Nhận giọng nói|Đưa ra câu trả lời|Tìm câu trả lời
+2.2 C Trợ lí ảo cần hiểu yêu cầu trước khi tìm câu trả lời. Đúng hay sai?|Đúng|Sai
+3 C Máy nghe nhầm vì quạt quá ồn. Em nên|Nói rõ ở nơi yên tĩnh hơn|Đập vào máy|Bỏ qua
+3 X Một công cụ AI hoạt động gồm những phần nào? (chọn nhiều)|Đầu vào|Xử lí|Đầu ra|!Màu vỏ
+3 C Công cụ AI không bao giờ trả lời sai. Đúng hay sai?|Sai|Đúng`);

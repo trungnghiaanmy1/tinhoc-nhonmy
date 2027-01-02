@@ -45,7 +45,7 @@ hopBan.innerHTML=`<div style="text-align:right"><button data-dong>✕ Đóng</bu
 return `<div class="kv" data-ban="${x.id}"><b>${esc(x.ten)}</b><p>${esc(tra(q,x.s[k]))}</p><button data-tim class="${c.l?'on':''}">❤️ <span>${t}</span></button> <textarea rows="2" maxlength="200" placeholder="Em viết nhận xét cho bạn…">${esc(c.m)}</textarea><button data-goi>Gửi</button> <small></small></div>`}).join('')||'<p>Chưa có bạn nào nộp câu này.</p>');
 hopBan.onclick=async e=>{const b=e.target.closest('button');if(!b)return;if('dong' in b.dataset)return hopBan.close();const o=b.parentNode,tim=o.querySelector('[data-tim]');
 const l=tim.classList.contains('on')!==(b===tim)?1:0;
-try{await put(`phong/${ROOM}/dg/${o.dataset.ban}/${K}/${ID}`,{ten:TEN,l,m:o.querySelector('textarea').value.trim()});
+try{await put(`phong/${ROOM}/dg/${o.dataset.ban}/${K}/${ID}`,{ten:TEN,l,m:o.querySelector('textarea').value.trim()});bao(o.dataset.ban);
 if(b===tim){tim.classList.toggle('on');const n=tim.querySelector('span');n.textContent=+n.textContent+(l?1:-1)}else o.querySelector('small').textContent='Đã gửi ✅'}catch(x){o.querySelector('small').textContent='⚠️ Chưa gửi được.'}};
 if(!hopBan.open)hopBan.showModal()}
 // Điều khiển của giáo viên: MO=null là tự do, mảng là các phần được xem, false là đang chờ tải
@@ -95,18 +95,31 @@ const vaoLop=async t=>{TEN=t;sessionStorage.setItem('ten'+ROOM,t);KEY+=ROOM+maHS
 try{cu=await get(`phong/${ROOM}/hs/${id}`)}catch(e){so_cau.textContent='⚠️ Chưa kết nối được, đang thử lại…';KEY=KEY.slice(0,-(ROOM+id).length);return setTimeout(()=>vaoLop(t),3000)}
 ID=id;s=cu?.d?JSON.parse(cu.d):{};
 phong.textContent=`Phòng ${ROOM} · ${TEN}`;doi.hidden=false;doi.onclick=async()=>{await gui();if(chua)return alert('Bài chưa gửi được, em đợi một chút.');sessionStorage.removeItem('ten'+ROOM);location.reload()};
-ve();gui();setInterval(async()=>{try{const x=await get(`phong/${ROOM}/nx/${ID}`)||{};if(document.activeElement.tagName==='TEXTAREA')return;const truoc=s._nx||{};NX=x;if(JSON.stringify(x)===JSON.stringify(truoc))return;
-baoHS(x,truoc,s);for(const a in x){const k=a.replace('_','.');if(x[a].lai&&s['lai'+k]!==x[a].lai){delete s[k];delete s['ok'+k];delete s['sai'+k];s['lai'+k]=x[a].lai}}s._nx=x;ve2()}catch(e){}},4000)};
+ve();gui();dongBo()};
 if(ROOM){const t=sessionStorage.getItem('ten'+ROOM);t?vaoLop(t):hoiTen(ROOM).then(vaoLop)}
 vao.hidden=!!ROOM;vp.onclick=async()=>{const R=ma.value.trim().toUpperCase().replace(/[^A-Z0-9-]/g,'');try{if(R&&await get(`phong/${R}/info`))location.search='?phong='+R;else bao.textContent='Chưa có phòng này.'}catch(e){bao.textContent='Không kết nối được.'}};
 let keo;bai.ondragstart=e=>{keo=e.target.closest('[data-drag]')};bai.ondragover=e=>{if(e.target.closest('[data-drag]'))e.preventDefault()};
 bai.ondrop=e=>{const t=e.target.closest('[data-drag]');if(!t||!keo||t.dataset.drag!==keo.dataset.drag)return;e.preventDefault();const k=t.dataset.drag,[i,j]=k.split('.');s[k]=doi_cho(s[k]||P[i].b[j].d,+keo.dataset.i,+t.dataset.i);delete s['ok'+k];delete s['sai'+k];ve2()};
 ve();thanhMuc();
 apMo();
-if(ROOM){let cu;const xemDK=async()=>{try{const d=await get(`phong/${ROOM}/dk`),moi=!d||d.che==='tu'?null:Object.values(d.ds||{}),j=JSON.stringify(moi);
-if(j!==cu){const dau=cu===undefined;cu=j;MO=moi;apMo();if(!dau&&MO&&MO.length)document.getElementById('m'+MO[0])?.scrollIntoView()}}catch(e){}setTimeout(xemDK,3000)};xemDK()}
-if(ROOM){let cu;const xemCheo=async()=>{try{if(ID){const c=await get(`phong/${ROOM}/cheo`)||{},d=await get(`phong/${ROOM}/dg/${ID}`)||{},j=JSON.stringify([ID,c,d]);
-if(j!==cu&&document.activeElement.tagName!=='TEXTAREA'){cu=j;CH=c;DG=d;ve2()}}}catch(e){}setTimeout(xemCheo,4000)};xemCheo()}
+// Đồng bộ với giáo viên: nhận xét, phần được xem, đánh giá chéo
+let cuDK,cuCheo,dangGo=false,choVe=false;
+bai.addEventListener('compositionstart',()=>dangGo=true);bai.addEventListener('compositionend',()=>{dangGo=false;if(choVe){choVe=false;veGiu()}});
+// Vẽ lại mà giữ nguyên ô đang gõ và vị trí con trỏ
+function veGiu(){if(dangGo){choVe=true;return}const a=document.activeElement,k=a?.dataset?.f,v=a?.value,b=a?.selectionStart,c=a?.selectionEnd;ve2();
+const n=k&&bai.querySelector(`textarea[data-f="${k}"]`);if(n){n.value=v;n.focus({preventScroll:true});n.setSelectionRange(b,c)}}
+async function capNx(){if(!ID)return;const x=await get(`phong/${ROOM}/nx/${ID}`)||{},truoc=s._nx||{};NX=x;if(JSON.stringify(x)===JSON.stringify(truoc))return;
+baoHS(x,truoc,s);for(const a in x){const k=a.replace('_','.');if(x[a].lai&&s['lai'+k]!==x[a].lai){delete s[k];delete s['ok'+k];delete s['sai'+k];s['lai'+k]=x[a].lai}}s._nx=x;veGiu()}
+async function capDK(){const d=await get(`phong/${ROOM}/dk`),moi=!d||d.che==='tu'?null:Object.values(d.ds||{}),j=JSON.stringify(moi);
+if(j!==cuDK){const dau=cuDK===undefined;cuDK=j;MO=moi;apMo();if(!dau&&MO&&MO.length)document.getElementById('m'+MO[0])?.scrollIntoView()}}
+async function capCheo(){if(!ID)return;const c=await get(`phong/${ROOM}/cheo`)||{},d=await get(`phong/${ROOM}/dg/${ID}`)||{},j=JSON.stringify([ID,c,d]);if(j!==cuCheo){cuCheo=j;CH=c;DG=d;veGiu()}}
+const thu=(...f)=>f.forEach(x=>x().catch(()=>{}));
+let es;
+function dongBo(){thu(capNx,capDK,capCheo)}
+if(ROOM){es=nghe(`phong/${ROOM}/tin`,(path,data)=>{if(path==='/'&&data&&typeof data==='object')return dongBo();const k=path.slice(1);if(k==='all')thu(capDK,capCheo);else if(k===ID)thu(capNx,capCheo)});
+// Dự phòng: kết nối tốt thì 30 giây rà một lần, mất kết nối thì 4 giây
+const vong=()=>{dongBo();setTimeout(vong,es?.readyState===1?30000:4000)};vong();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)dongBo()})}
 // Menu môn Giáo dục AI
 document.querySelector('header nav')?.insertAdjacentHTML('beforeend',`<a class="${BAI_HOC.mon?'on':''}" href="../../giao-duc-ai.html">Giáo dục AI</a>`);
 if(BAI_HOC.mon)document.querySelector(`nav a[href="../../tin-hoc-${BAI_HOC.khoi}/index.html"]`)?.classList.remove('on');

@@ -19,3 +19,5 @@ themTL(0,"Theo em, cái nào “biết đoán”? Vì sao?");P[0].b.at(-1).g="So
 themTL(1,"Nêu dấu hiệu giúp em biết một công cụ có AI.");P[1].b.at(-1).g="Nhớ lại sự khác nhau giữa đèn hẹn giờ và ứng dụng ảnh.";
 themTL(2,"Kể một công cụ AI em biết và chức năng chính của nó.");P[2].b.at(-1).g="Nghĩ đến thiết bị trong nhà hoặc em thấy người lớn dùng.";
 themTL(4,"Kể một thiết bị ở nhà có AI và một thiết bị không có AI, giải thích.");P[4].b.at(-1).g="Dùng dấu hiệu đã học làm căn cứ.";
+bo(`3 C Thiết bị nào có chữ “thông minh” trên hộp cũng đều có AI. Đúng hay sai?|Sai|Đúng
+3 C Công cụ dịch thuật là một công cụ AI thường gặp. Đúng hay sai?|Đúng|Sai`);

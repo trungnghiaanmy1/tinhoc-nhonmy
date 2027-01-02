@@ -11,7 +11,7 @@ bo(`2.1 X Đâu là dữ liệu cá nhân? (chọn nhiều)|Ảnh khuôn mặt e
 2.1 C Ai có quyền cho phép dùng ảnh của em?|Em, cùng cha mẹ hoặc người giám hộ|Bất kì ai chụp được|Chủ ứng dụng lạ
 2.1 C “Sở thích đá bóng” trở thành dữ liệu cá nhân khi|Gắn với một người cụ thể|Đứng một mình trong từ điển|Viết bằng chữ in
 2.2 O Sắp xếp chuỗi dữ liệu khi An tải ảnh lên ứng dụng|Thu thập|Lưu trữ|Sử dụng|Chia sẻ
-2.2 M Ghép tác hại với điều bị ảnh hưởng|Bị giả giọng lừa người thân=An toàn|Ảnh bị ghép, chế giễu=Danh dự|Bị theo dõi, làm phiền=Tự do
+2.2 M Khi dữ liệu cá nhân bị lợi dụng, mỗi chuyện dưới đây làm hại đến điều gì của em?|Bị giả giọng lừa người thân=An toàn|Ảnh bị ghép, chế giễu=Danh dự|Bị theo dõi, làm phiền=Tự do
 2.2 C Quyền riêng tư là quyền|Quyết định ai được dùng thông tin của mình|Xem điện thoại người khác|Đăng mọi thứ
 2.3 C Ứng dụng đòi ảnh mặt, danh bạ, vị trí và không rõ cách xoá nên xếp|Đỏ|Xanh|Không cần xếp
 2.3 C Câu nào giúp kiểm tra độ an toàn của ứng dụng?|Em có xoá được dữ liệu không?|Biểu tượng màu gì?|Tên có vui không?
@@ -23,3 +23,8 @@ themTL(1,"Vì sao muốn đăng ảnh chung phải hỏi các bạn trong ảnh?
 themTL(2,"Vì sao ảnh và giọng nói đã tải lên thì khó lấy lại?");P[2].b.at(-1).g="Nghĩ xem chúng có thể được sao chép tới đâu.";
 themTL(3,"Viết hai câu em sẽ hỏi trước khi dùng một ứng dụng AI.");P[3].b.at(-1).g="Một câu về dữ liệu bị lấy, một câu về quyền của em.";
 themTL(5,"Em sẽ làm một việc gì để bảo vệ dữ liệu của mình và người thân?");P[5].b.at(-1).g="Chọn việc làm được ngay tuần này.";
+bo(`2.1 C AI có thể giúp người nông dân phát hiện sâu bệnh trên lá. Đúng hay sai?|Đúng|Sai
+2.2 C Giọng nói nghe giống người quen thì chắc chắn là người quen. Đúng hay sai?|Sai|Đúng
+2.2 C Một bạn dùng AI giải hết bài tập, lâu dần bạn ấy sẽ|Khó tự suy nghĩ|Giỏi hơn hẳn|Không thay đổi gì
+3 C AI trả lời về thuốc men, em nên|Hỏi người lớn hoặc bác sĩ|Tự làm theo|Chia sẻ cho bạn làm theo
+3 C AI có cả lợi ích và rủi ro, nên dùng cẩn thận. Đúng hay sai?|Đúng|Sai`);
