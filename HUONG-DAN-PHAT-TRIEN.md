@@ -31,3 +31,6 @@ Chỉ thêm câu ở cuối mục bằng `bo(...)`; chèn hay đổi thứ tự 
 ## Đánh giá chéo và câu tự luận thêm
 - `phong/<bài>/<mã>/cheo` = `{"<phần>_<câu>":1}` câu đang mở đánh giá chéo; `dg/<id bạn>/<phần>_<câu>/<id mình>` = `{ten,l,m}`.
 - Thêm câu tự luận bằng `themTL(số phần, câu hỏi)` ở cuối data.js.
+
+## Môn Giáo dục AI
+- Bài nằm ở `gd-ai-<khối>/bai-<khối>1<số>/`, `BAI_HOC.mon='ai'`; mã thư mục không được trùng với Tin học.
